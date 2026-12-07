@@ -4,34 +4,101 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Hosting web: dónde y cómo desplegar tu proyecto | La Caja Dev</title>
-    <meta name="description" content="Aprende qué valorar al elegir hosting y cuáles son los pasos generales para desplegar una web estática o una aplicación." />
+    <meta
+      name="description"
+      content="Aprende qué valorar al elegir hosting y cuáles son los pasos generales para desplegar una web estática o una aplicación."
+    />
     <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body class="min-h-screen bg-slate-950 text-slate-100">
-    <header class="border-b border-slate-800"><nav aria-label="Navegación principal" class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-5"><a class="text-xl font-black text-white" href="/">La Caja <span class="text-violet-400">Dev</span></a><ul class="flex flex-wrap gap-5 text-sm text-slate-300"><li><a href="/editores-de-codigo/">Editores</a></li><li><a href="/ides/">IDEs</a></li><li><a href="/herramientas/">Herramientas</a></li></ul></nav></header>
+    <header class="border-b border-slate-800">
+      <nav
+        aria-label="Navegación principal"
+        class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-5"
+      >
+        <a class="text-xl font-black text-white" href="/"
+          >La Caja <span class="text-violet-400">Dev</span></a
+        >
+        <ul class="flex flex-wrap gap-5 text-sm text-slate-300">
+          <li><a href="/editores-de-codigo/">Editores</a></li>
+          <li><a href="/ides/">IDEs</a></li>
+          <li><a href="/herramientas/">Herramientas</a></li>
+        </ul>
+      </nav>
+    </header>
     <main class="mx-auto max-w-4xl px-6 py-12">
-      <nav aria-label="Migas de pan" class="text-sm text-slate-400"><a href="/">Inicio</a> <span aria-hidden="true">/</span> <a href="/herramientas/">Herramientas</a> <span aria-hidden="true">/</span> <span aria-current="page">Hosting</span></nav>
+      <nav aria-label="Migas de pan" class="text-sm text-slate-400">
+        <a href="/">Inicio</a> <span aria-hidden="true">/</span>
+        <a href="/herramientas/">Herramientas</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Hosting</span>
+      </nav>
       <article class="mt-8">
-        <p class="text-sm font-bold uppercase tracking-[0.2em] text-emerald-300">Publicación web</p>
-        <h1 class="mt-3 text-4xl font-black text-white">Hosting: dónde y cómo desplegar una web</h1>
-        <p class="mt-5 text-lg leading-8 text-slate-300">El hosting almacena y sirve los archivos o servicios que componen una web. La opción adecuada depende de si tu proyecto es estático, necesita un servidor o utiliza una base de datos.</p>
+        <p
+          class="text-sm font-bold uppercase tracking-[0.2em] text-emerald-300"
+        >
+          Publicación web
+        </p>
+        <h1 class="mt-3 text-4xl font-black text-white">
+          Hosting: dónde y cómo desplegar una web
+        </h1>
+        <p class="mt-5 text-lg leading-8 text-slate-300">
+          El hosting almacena y sirve los archivos o servicios que componen una
+          web. La opción adecuada depende de si tu proyecto es estático,
+          necesita un servidor o utiliza una base de datos.
+        </p>
         <section class="mt-10" aria-labelledby="elegir-hosting">
-          <h2 id="elegir-hosting" class="text-2xl font-bold text-white">Qué tener en cuenta al elegir hosting</h2>
+          <h2 id="elegir-hosting" class="text-2xl font-bold text-white">
+            Qué tener en cuenta al elegir hosting
+          </h2>
           <ul class="mt-4 list-disc space-y-2 pl-6 leading-7 text-slate-300">
-            <li>Compatibilidad con el stack, proceso de compilación y salida de producción.</li>
-            <li>Dominio, HTTPS, límites de uso, costes y condiciones del plan.</li>
-            <li>Copias de seguridad, registros y facilidad para actualizar la aplicación.</li>
+            <li>
+              Compatibilidad con el stack, proceso de compilación y salida de
+              producción.
+            </li>
+            <li>
+              Dominio, HTTPS, límites de uso, costes y condiciones del plan.
+            </li>
+            <li>
+              Copias de seguridad, registros y facilidad para actualizar la
+              aplicación.
+            </li>
           </ul>
         </section>
         <section class="mt-8" aria-labelledby="despliegue">
-          <h2 id="despliegue" class="text-2xl font-bold text-white">Pasos generales para desplegar</h2>
-          <p class="mt-3 leading-7 text-slate-300">Sube el código al repositorio, configura el proveedor con el comando de compilación y la carpeta de salida, y verifica la versión publicada. Revisa los registros del despliegue y prueba las rutas principales tras cada cambio.</p>
+          <h2 id="despliegue" class="text-2xl font-bold text-white">
+            Pasos generales para desplegar
+          </h2>
+          <p class="mt-3 leading-7 text-slate-300">
+            Sube el código al repositorio, configura el proveedor con el comando
+            de compilación y la carpeta de salida, y verifica la versión
+            publicada. Revisa los registros del despliegue y prueba las rutas
+            principales tras cada cambio.
+          </p>
         </section>
-        <p class="mt-8"><a class="font-semibold text-emerald-300 underline" href="/herramientas/git/">Prepara tu proyecto con Git antes de desplegar</a></p>
+        <p class="mt-8">
+          <a
+            class="font-semibold text-emerald-300 underline"
+            href="/herramientas/git/"
+            >Prepara tu proyecto con Git antes de desplegar</a
+          >
+        </p>
       </article>
     </main>
-    <footer class="border-t border-slate-800"><div class="mx-auto max-w-4xl px-6 py-6 text-sm text-slate-400"><a href="/herramientas/" class="hover:text-white">Volver a Herramientas</a></div>
-      <nav aria-label="Información legal" class="mx-auto flex max-w-6xl flex-wrap gap-5 px-6 pb-6 text-sm text-slate-400"><a href="/aviso-legal/" class="hover:text-white">Aviso legal</a><a href="/privacidad/" class="hover:text-white">Privacidad</a><a href="/cookies/" class="hover:text-white">Cookies</a></nav>
+    <footer class="border-t border-slate-800">
+      <div class="mx-auto max-w-4xl px-6 py-6 text-sm text-slate-400">
+        <a href="/herramientas/" class="hover:text-white"
+          >Volver a Herramientas</a
+        >
+      </div>
+      <nav
+        aria-label="Información legal"
+        class="mx-auto flex max-w-6xl flex-wrap gap-5 px-6 pb-6 text-sm text-slate-400"
+      >
+        <a href="/aviso-legal/" class="hover:text-white">Aviso legal</a
+        ><a href="/privacidad/" class="hover:text-white">Privacidad</a
+        ><a href="/cookies/" class="hover:text-white">Cookies</a>
+      </nav>
     </footer>
   </body>
 </html>
