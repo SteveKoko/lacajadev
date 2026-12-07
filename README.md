@@ -66,6 +66,12 @@ lacajadev/
 │   │   └── index.html
 │   └── hosting/
 │       └── index.html
+├── aviso-legal/
+│   └── index.html
+├── privacidad/
+│   └── index.html
+├── cookies/
+│   └── index.html
 ├── public/
 │   ├── favicon.svg
 │   ├── icons.svg
@@ -109,6 +115,11 @@ Completar la columna «Responsable» para que coincida exactamente con la Pesta�
 | Ollama | `/herramientas/ia/ollama/` | [Completar] |
 | Git | `/herramientas/git/` | [Completar] |
 | Hosting | `/herramientas/hosting/` | [Completar] |
+| Aviso legal | `/aviso-legal/` | [Completar] |
+| Privacidad | `/privacidad/` | [Completar] |
+| Cookies | `/cookies/` | [Completar] |
+
+Las páginas legales son borradores y contienen datos pendientes de confirmar. No deben considerarse listas para publicación hasta que el titular y las prácticas reales del sitio hayan sido revisados.
 
 ## Desarrollo local
 
