@@ -12,8 +12,8 @@ Recursos y guías para desarrolladores sobre editores de código, entornos de de
 
 - Iker Díaz-Maroto Moral
 - David García Del Saz
-- Adrián
-- Marcos Antonio
+- Adrián García Urbano
+- Marcos Antonio Ebere
 
 ## Estructura del proyecto
 
