@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-mode="paper">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,96 +8,142 @@
       name="description"
       content="Información sobre la titularidad, el propósito y las condiciones de uso de La Caja Dev."
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      try{var m=localStorage.getItem('lacajadev-mode');if(m==='phosphor')document.documentElement.setAttribute('data-mode','phosphor');}catch(e){}
+    </script>
     <link rel="stylesheet" href="/src/style.css" />
+    <script type="module" src="/src/main.js"></script>
   </head>
-  <body class="min-h-screen bg-slate-950 text-slate-100">
-    <header class="border-b border-slate-800">
-      <nav
-        aria-label="Navegación principal"
-        class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-5"
-      >
-        <a class="text-xl font-black text-white" href="/"
-          >La Caja <span class="text-violet-400">Dev</span></a
-        >
-        <ul class="flex flex-wrap gap-5 text-sm text-slate-300">
-          <li><a href="/editores-de-codigo/">Editores</a></li>
-          <li><a href="/ides/">IDEs</a></li>
-          <li><a href="/herramientas/">Herramientas</a></li>
-        </ul>
-      </nav>
+  <body class="tone-ochre">
+    <header class="masthead">
+      <div class="wrap masthead-top">
+        <div class="masthead-meta">
+          <span>ARCHIVO LEGAL</span>
+          <span aria-hidden="true">·</span>
+          <span>DOCUMENTO 01</span>
+        </div>
+        <div class="masthead-brand-wrap">
+          <a class="masthead-title" href="/">
+            <span>La Caja Dev</span>
+            <span class="rev-tag">REV.26</span>
+          </a>
+        </div>
+        <div class="masthead-right">
+          <nav aria-label="Navegación principal">
+            <ul class="masthead-nav">
+              <li><a href="/editores-de-codigo/">Editores</a></li>
+              <li><a href="/ides/">IDEs</a></li>
+              <li><a href="/herramientas/">Herramientas</a></li>
+            </ul>
+          </nav>
+          <div class="masthead-controls">
+            <button
+              type="button"
+              class="mono-btn"
+              data-mode-toggle
+              aria-pressed="false"
+            >
+              [ FÓSFORO ]
+            </button>
+          </div>
+        </div>
+      </div>
     </header>
-    <main class="mx-auto max-w-4xl px-6 py-12">
-      <nav aria-label="Migas de pan" class="text-sm text-slate-400">
-        <a href="/">Inicio</a> <span aria-hidden="true">/</span>
+
+    <main class="wrap-narrow dossier-wrap">
+      <nav aria-label="Migas de pan" class="breadcrumbs">
+        <a href="/">Inicio</a>
+        <span aria-hidden="true">/</span>
         <span aria-current="page">Aviso legal</span>
       </nav>
-      <article class="mt-8">
-        <p class="text-sm font-bold uppercase tracking-[0.2em] text-violet-300">
-          Información del sitio
-        </p>
-        <h1 class="mt-3 text-4xl font-black text-white">Aviso legal</h1>
-        <p class="mt-5 leading-8 text-slate-300">
-          Este texto es un borrador para el proyecto académico La Caja Dev. Debe
-          completarse con los datos reales del titular y revisarse antes de
-          publicar el sitio.
-        </p>
-        <section class="mt-8" aria-labelledby="titular">
-          <h2 id="titular" class="text-2xl font-bold text-white">
-            Titular del sitio
-          </h2>
-          <p class="mt-3 leading-7 text-slate-300">
-            Titular o entidad responsable: [COMPLETAR CON EL TITULAR REAL].
+
+      <article class="dossier-article">
+        <header class="dossier-header">
+          <div class="dossier-meta-bar">
+            <p class="kicker" style="margin: 0">Información del sitio</p>
+            <span class="entry-tag">BORRADOR</span>
+          </div>
+          <h1 class="dossier-title">Aviso legal</h1>
+          <p class="dossier-lead">
+            Este texto es un borrador para el proyecto académico La Caja Dev.
+            Debe completarse con los datos reales del titular y revisarse antes
+            de publicar el sitio.
           </p>
-          <p class="mt-2 leading-7 text-slate-300">
-            Identificación fiscal, si corresponde: [COMPLETAR]. Domicilio
-            profesional, si corresponde: [COMPLETAR].
-          </p>
-          <p class="mt-2 leading-7 text-slate-300">
-            Contacto: [AÑADIR UN MEDIO DE CONTACTO AUTORIZADO]. No publicar
-            datos personales del alumnado sin permiso.
-          </p>
-        </section>
-        <section class="mt-8" aria-labelledby="proposito">
-          <h2 id="proposito" class="text-2xl font-bold text-white">
-            Propósito y uso
-          </h2>
-          <p class="mt-3 leading-7 text-slate-300">
-            La Caja Dev ofrece contenido informativo y educativo sobre
-            herramientas de desarrollo de software. El usuario debe utilizar el
-            sitio conforme a la legislación aplicable y evitar usos que dañen el
-            sitio o perjudiquen a otras personas.
-          </p>
-        </section>
-        <section class="mt-8" aria-labelledby="contenidos">
-          <h2 id="contenidos" class="text-2xl font-bold text-white">
-            Contenidos y enlaces
-          </h2>
-          <p class="mt-3 leading-7 text-slate-300">
-            La información se ofrece con fines generales y puede quedar
-            desactualizada. Los enlaces a servicios externos conducen a sitios
-            gestionados por terceros; revisa sus condiciones y políticas antes
-            de utilizarlos.
-          </p>
-        </section>
-        <p
-          class="mt-8 rounded-xl border border-amber-700/60 bg-amber-950/30 p-4 text-sm leading-6 text-amber-100"
-        >
-          Pendiente antes de publicar: sustituir todos los campos entre
-          corchetes y confirmar con el centro o el titular qué datos de contacto
-          pueden hacerse públicos.
-        </p>
+        </header>
+
+        <div class="dossier-body">
+          <section class="dossier-section" aria-labelledby="titular">
+            <h2 id="titular">
+              <span class="sec-index">01 //</span>
+              Titular del sitio
+            </h2>
+            <p>
+              Titular o entidad responsable: [COMPLETAR CON EL TITULAR REAL].
+            </p>
+            <p>
+              Identificación fiscal, si corresponde: [COMPLETAR]. Domicilio
+              profesional, si corresponde: [COMPLETAR].
+            </p>
+            <p>
+              Contacto: [AÑADIR UN MEDIO DE CONTACTO AUTORIZADO]. No publicar
+              datos personales del alumnado sin permiso.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="proposito">
+            <h2 id="proposito">
+              <span class="sec-index">02 //</span>
+              Propósito y uso
+            </h2>
+            <p>
+              La Caja Dev ofrece contenido informativo y educativo sobre
+              herramientas de desarrollo de software. El usuario debe utilizar
+              el sitio conforme a la legislación aplicable y evitar usos que
+              dañen el sitio o perjudiquen a otras personas.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="contenidos">
+            <h2 id="contenidos">
+              <span class="sec-index">03 //</span>
+              Contenidos y enlaces
+            </h2>
+            <p>
+              La información se ofrece con fines generales y puede quedar
+              desactualizada. Los enlaces a servicios externos conducen a sitios
+              gestionados por terceros; revisa sus condiciones y políticas antes
+              de utilizarlos.
+            </p>
+            <div class="notice-box">
+              <span class="notice-box-label">[ AVISO DE REVISIÓN ]</span>
+              <p>
+                Pendiente antes de publicar: sustituir todos los campos entre
+                corchetes y confirmar con el centro o el titular qué datos de
+                contacto pueden hacerse públicos.
+              </p>
+            </div>
+          </section>
+        </div>
       </article>
     </main>
-    <footer class="border-t border-slate-800">
-      <nav
-        aria-label="Información legal"
-        class="mx-auto flex max-w-4xl flex-wrap gap-5 px-6 py-6 text-sm text-slate-400"
-      >
-        <a href="/aviso-legal/" aria-current="page" class="hover:text-white"
-          >Aviso legal</a
-        ><a href="/privacidad/" class="hover:text-white">Privacidad</a
-        ><a href="/cookies/" class="hover:text-white">Cookies</a>
-      </nav>
+
+    <footer class="editorial-footer">
+      <div class="wrap-narrow">
+        <div class="footer-legal" style="border-top: 0">
+          <nav aria-label="Información legal" class="footer-legal-links">
+            <a href="/aviso-legal/" aria-current="page">Aviso legal</a>
+            <a href="/privacidad/">Privacidad</a>
+            <a href="/cookies/">Cookies</a>
+          </nav>
+          <span class="footer-stamp">LA CAJA DEV · ARCHIVO LEGAL</span>
+        </div>
+      </div>
     </footer>
   </body>
 </html>

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-mode="paper">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,81 +8,135 @@
       name="description"
       content="Descubre Visual Studio para desarrollar con C# y .NET, y revisa las cargas de trabajo, versiones y requisitos de tu proyecto."
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      try{var m=localStorage.getItem('lacajadev-mode');if(m==='phosphor')document.documentElement.setAttribute('data-mode','phosphor');}catch(e){}
+    </script>
     <link rel="stylesheet" href="/src/style.css" />
+    <script type="module" src="/src/main.js"></script>
   </head>
-  <body class="min-h-screen bg-slate-950 text-slate-100">
-    <header class="border-b border-slate-800">
-      <nav
-        aria-label="Navegación principal"
-        class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-5"
-      >
-        <a class="text-xl font-black text-white" href="/"
-          >La Caja <span class="text-violet-400">Dev</span></a
-        >
-        <ul class="flex flex-wrap gap-5 text-sm text-slate-300">
-          <li><a href="/editores-de-codigo/">Editores</a></li>
-          <li><a href="/ides/">IDEs</a></li>
-          <li><a href="/herramientas/">Herramientas</a></li>
-        </ul>
-      </nav>
+  <body class="tone-cobalt">
+    <header class="masthead">
+      <div class="wrap masthead-top">
+        <div class="masthead-meta">
+          <span>EXPEDIENTE 02.E</span>
+          <span aria-hidden="true">·</span>
+          <span>IDE PARA C#</span>
+        </div>
+        <div class="masthead-brand-wrap">
+          <a class="masthead-title" href="/">
+            <span>La Caja Dev</span>
+            <span class="rev-tag">REV.26</span>
+          </a>
+        </div>
+        <div class="masthead-right">
+          <nav aria-label="Navegación principal">
+            <ul class="masthead-nav">
+              <li><a href="/editores-de-codigo/">Editores</a></li>
+              <li><a href="/ides/">IDEs</a></li>
+              <li><a href="/herramientas/">Herramientas</a></li>
+            </ul>
+          </nav>
+          <div class="masthead-controls">
+            <button
+              type="button"
+              class="mono-btn"
+              data-mode-toggle
+              aria-pressed="false"
+            >
+              [ FÓSFORO ]
+            </button>
+          </div>
+        </div>
+      </div>
     </header>
-    <main class="mx-auto max-w-4xl px-6 py-12">
-      <nav aria-label="Migas de pan" class="text-sm text-slate-400">
-        <a href="/">Inicio</a> <span aria-hidden="true">/</span>
-        <a href="/ides/">IDEs</a> <span aria-hidden="true">/</span>
+
+    <main class="wrap-narrow dossier-wrap">
+      <nav aria-label="Migas de pan" class="breadcrumbs">
+        <a href="/">Inicio</a>
+        <span aria-hidden="true">/</span>
+        <a href="/ides/">IDEs</a>
+        <span aria-hidden="true">/</span>
         <span aria-current="page">Visual Studio</span>
       </nav>
-      <article class="mt-8">
-        <p class="text-sm font-bold uppercase tracking-[0.2em] text-sky-300">
-          IDE para C#
-        </p>
-        <h1 class="mt-3 text-4xl font-black text-white">
-          Visual Studio para C#: guía del IDE
-        </h1>
-        <p class="mt-5 text-lg leading-8 text-slate-300">
-          Visual Studio es un entorno de desarrollo integrado que incluye
-          herramientas para trabajar con C# y .NET. Sus capacidades dependen de
-          la versión y las cargas de trabajo seleccionadas durante la
-          instalación.
-        </p>
-        <section class="mt-10" aria-labelledby="instalacion">
-          <h2 id="instalacion" class="text-2xl font-bold text-white">
-            Elige las herramientas que necesitas
-          </h2>
-          <p class="mt-3 leading-7 text-slate-300">
-            Antes de instalarlo, identifica el tipo de aplicación y los
-            componentes que requiere. Comprueba los requisitos oficiales y
-            selecciona solo las cargas de trabajo adecuadas para el proyecto.
+
+      <article class="dossier-article">
+        <header class="dossier-header">
+          <div class="dossier-meta-bar">
+            <p class="kicker" style="margin: 0">IDE para C#</p>
+            <span class="entry-tag">FICHA 02.E</span>
+          </div>
+          <h1 class="dossier-title">Visual Studio para C#: guía del IDE</h1>
+          <p class="dossier-lead">
+            Visual Studio es un entorno de desarrollo integrado que incluye
+            herramientas para trabajar con C# y .NET. Sus capacidades dependen de
+            la versión y las cargas de trabajo seleccionadas durante la
+            instalación.
           </p>
-        </section>
-        <section class="mt-8" aria-labelledby="alternativas">
-          <h2 id="alternativas" class="text-2xl font-bold text-white">
-            Otros IDEs por lenguaje
-          </h2>
-          <p class="mt-3 leading-7 text-slate-300">
-            Para Java puedes revisar
-            <a class="text-sky-300 underline" href="/ides/intellij-idea/"
-              >IntelliJ IDEA</a
-            >, y para Python,
-            <a class="text-sky-300 underline" href="/ides/pycharm/">PyCharm</a>.
-            Vuelve al índice para ver todas las
-            <a class="text-sky-300 underline" href="/ides/">guías de IDEs</a>.
-          </p>
-        </section>
+        </header>
+
+        <div class="dossier-body">
+          <section class="dossier-section" aria-labelledby="instalacion">
+            <h2 id="instalacion">
+              <span class="sec-index">01 //</span>
+              Elige las herramientas que necesitas
+            </h2>
+            <p>
+              Antes de instalarlo, identifica el tipo de aplicación y los
+              componentes que requiere. Comprueba los requisitos oficiales y
+              selecciona solo las cargas de trabajo adecuadas para el proyecto.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="alternativas">
+            <h2 id="alternativas">
+              <span class="sec-index">02 //</span>
+              Otros IDEs por lenguaje
+            </h2>
+            <p>
+              Para Java puedes revisar
+              <a class="editorial-link" href="/ides/intellij-idea/">
+                IntelliJ IDEA
+              </a>
+              , y para Python,
+              <a class="editorial-link" href="/ides/pycharm/">PyCharm</a>. Vuelve
+              al índice para ver todas las
+              <a class="editorial-link" href="/ides/">guías de IDEs</a>.
+            </p>
+          </section>
+        </div>
+
+        <div class="dossier-next">
+          <a class="entry-action" href="/ides/">
+            Ver todos los IDEs →
+          </a>
+          <a class="mono-btn" href="/ides/pycharm/">
+            PyCharm →
+          </a>
+        </div>
       </article>
     </main>
-    <footer class="border-t border-slate-800">
-      <div class="mx-auto max-w-4xl px-6 py-6 text-sm text-slate-400">
-        <a href="/ides/" class="hover:text-white">Volver a IDEs</a>
+
+    <footer class="editorial-footer">
+      <div class="wrap-narrow">
+        <div class="footer-top">
+          <a href="/ides/">← Volver a IDEs</a>
+          <a href="/herramientas/">Ver herramientas →</a>
+        </div>
+        <div class="footer-legal">
+          <nav aria-label="Información legal" class="footer-legal-links">
+            <a href="/aviso-legal/">Aviso legal</a>
+            <a href="/privacidad/">Privacidad</a>
+            <a href="/cookies/">Cookies</a>
+          </nav>
+          <span class="footer-stamp">EXPEDIENTE 02.E · VISUAL STUDIO</span>
+        </div>
       </div>
-      <nav
-        aria-label="Información legal"
-        class="mx-auto flex max-w-6xl flex-wrap gap-5 px-6 pb-6 text-sm text-slate-400"
-      >
-        <a href="/aviso-legal/" class="hover:text-white">Aviso legal</a
-        ><a href="/privacidad/" class="hover:text-white">Privacidad</a
-        ><a href="/cookies/" class="hover:text-white">Cookies</a>
-      </nav>
     </footer>
   </body>
 </html>

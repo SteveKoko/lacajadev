@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-mode="paper">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,164 +8,382 @@
       name="description"
       content="Guías y comparativas para elegir editores de código, IDEs y herramientas de desarrollo."
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      try{var m=localStorage.getItem('lacajadev-mode');if(m==='phosphor')document.documentElement.setAttribute('data-mode','phosphor');}catch(e){}
+    </script>
     <link rel="stylesheet" href="/src/style.css" />
+    <script type="module" src="/src/main.js"></script>
   </head>
-  <body class="min-h-screen bg-slate-950 text-slate-100">
-    <header class="border-b border-slate-800 bg-slate-950/95">
-      <nav
-        aria-label="Navegación principal"
-        class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-5"
-      >
-        <a class="text-xl font-black tracking-tight text-white" href="/"
-          >La Caja <span class="text-violet-400">Dev</span></a
-        >
-        <ul class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-300">
-          <li>
-            <a class="hover:text-violet-300" href="/editores-de-codigo/"
-              >Editores</a
+  <body>
+    <header class="masthead">
+      <div class="wrap masthead-top">
+        <div class="masthead-meta">
+          <span>EDICIÓN N.º 01</span>
+          <span aria-hidden="true">·</span>
+          <span>ARCHIVO TÉCNICO DE SOFTWARE</span>
+        </div>
+        <div class="masthead-brand-wrap">
+          <a class="masthead-title" href="/">
+            <span>La Caja Dev</span>
+            <span class="rev-tag">REV.26</span>
+          </a>
+        </div>
+        <div class="masthead-right">
+          <nav aria-label="Navegación principal">
+            <ul class="masthead-nav">
+              <li><a href="/editores-de-codigo/">Editores</a></li>
+              <li><a href="/ides/">IDEs</a></li>
+              <li><a href="/herramientas/">Herramientas</a></li>
+            </ul>
+          </nav>
+          <div class="masthead-controls">
+            <button
+              type="button"
+              class="mono-btn"
+              data-mode-toggle
+              aria-pressed="false"
             >
-          </li>
-          <li><a class="hover:text-violet-300" href="/ides/">IDEs</a></li>
-          <li>
-            <a class="hover:text-violet-300" href="/herramientas/"
-              >Herramientas</a
-            >
-          </li>
-        </ul>
-      </nav>
+              [ FÓSFORO ]
+            </button>
+            <a class="mono-btn is-accent" href="/editores-de-codigo/comparativas/">
+              COMPARAR →
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span class="ticker-item"><span class="ticker-dot"></span>01 // EDITORES: VS CODE · CURSOR · NEOVIM · ZED · VIM · SUBLIME TEXT</span>
+          <span class="ticker-item"><span class="ticker-dot"></span>02 // IDES: PYCHARM · INTELLIJ IDEA · WEBSTORM · SQL DEVELOPER · VISUAL STUDIO</span>
+          <span class="ticker-item"><span class="ticker-dot"></span>03 // FLUJO DE TRABAJO: GITHUB COPILOT · CLAUDE CODE · OLLAMA · GIT · HOSTING</span>
+          <span class="ticker-item"><span class="ticker-dot"></span>01 // EDITORES: VS CODE · CURSOR · NEOVIM · ZED · VIM · SUBLIME TEXT</span>
+          <span class="ticker-item"><span class="ticker-dot"></span>02 // IDES: PYCHARM · INTELLIJ IDEA · WEBSTORM · SQL DEVELOPER · VISUAL STUDIO</span>
+          <span class="ticker-item"><span class="ticker-dot"></span>03 // FLUJO DE TRABAJO: GITHUB COPILOT · CLAUDE CODE · OLLAMA · GIT · HOSTING</span>
+        </div>
+      </div>
     </header>
-    <main class="mx-auto max-w-6xl px-6 py-16">
-      <section class="max-w-3xl">
-        <p
-          class="mb-4 text-sm font-bold uppercase tracking-[0.2em] text-violet-300"
-        >
-          Recursos para programar mejor
-        </p>
-        <h1 class="text-4xl font-black leading-tight text-white sm:text-6xl">
-          Encuentra las herramientas que encajan contigo.
-        </h1>
-        <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
-          Explora guías de editores de código, entornos de desarrollo integrados
-          y herramientas para tu flujo de trabajo.
-        </p>
-      </section>
-      <section aria-labelledby="secciones" class="mt-16">
-        <h2 id="secciones" class="mb-6 text-2xl font-bold text-white">
-          Explora por categoría
-        </h2>
-        <div class="grid gap-5 md:grid-cols-3">
-          <article class="rounded-2xl border border-slate-800 bg-slate-900 p-6">
-            <p class="text-sm font-semibold text-violet-300">01 / Editores</p>
-            <h3 class="mt-3 text-xl font-bold text-white">
-              <a class="hover:text-violet-300" href="/editores-de-codigo/"
-                >Editores de código</a
-              >
-            </h3>
-            <p class="mt-3 leading-7 text-slate-300">
-              Conoce opciones ligeras, personalizables y adaptadas a distintos
-              estilos de programación.
+
+    <main>
+      <section class="cover-section tone-vermilion">
+        <div class="wrap cover-grid">
+          <div class="cover-left">
+            <p class="kicker">Recursos para programar mejor</p>
+            <h1 class="cover-headline">
+              Encuentra las herramientas que <em>encajan</em> contigo.
+            </h1>
+            <p class="cover-lead">
+              Explora guías de editores de código, entornos de desarrollo
+              integrados y herramientas para tu flujo de trabajo.
             </p>
-            <a
-              class="mt-5 inline-block font-semibold text-violet-300"
-              href="/editores-de-codigo/comparativas/"
-              >Ver comparativas <span aria-hidden="true">→</span></a
+            <div class="quick-box">
+              <div class="quick-box-head">
+                <span>ACCESOS DIRECTOS // ÍNDICE DE CONSULTA</span>
+                <span>27 FICHAS</span>
+              </div>
+              <ul class="quick-links">
+                <li>
+                  <a class="mono-btn" href="/editores-de-codigo/visual-studio-code/">VS Code</a>
+                </li>
+                <li>
+                  <a class="mono-btn" href="/editores-de-codigo/cursor/">Cursor</a>
+                </li>
+                <li>
+                  <a class="mono-btn" href="/editores-de-codigo/neovim/">Neovim</a>
+                </li>
+                <li>
+                  <a class="mono-btn" href="/ides/pycharm/">PyCharm</a>
+                </li>
+                <li>
+                  <a class="mono-btn" href="/herramientas/git/">Git</a>
+                </li>
+                <li>
+                  <a class="mono-btn is-accent" href="/editores-de-codigo/comparativas/">Comparativas →</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <figure class="cover-right blueprint-frame" style="margin: 0">
+            <svg
+              class="blueprint-art"
+              viewBox="0 0 460 320"
+              role="img"
+              aria-label="Esquema modular de La Caja Dev con tres bloques: Editores, IDEs y Flujo de trabajo"
             >
-          </article>
-          <article class="rounded-2xl border border-slate-800 bg-slate-900 p-6">
-            <p class="text-sm font-semibold text-sky-300">02 / Entornos</p>
-            <h3 class="mt-3 text-xl font-bold text-white">
-              <a class="hover:text-sky-300" href="/ides/"
-                >IDEs para cada lenguaje</a
-              >
-            </h3>
-            <p class="mt-3 leading-7 text-slate-300">
-              Revisa entornos de desarrollo para Python, Java, JavaScript, SQL y
-              C#.
-            </p>
-            <a
-              class="mt-5 inline-block font-semibold text-sky-300"
-              href="/ides/"
-              >Explorar IDEs <span aria-hidden="true">→</span></a
-            >
-          </article>
-          <article class="rounded-2xl border border-slate-800 bg-slate-900 p-6">
-            <p class="text-sm font-semibold text-emerald-300">
-              03 / Flujo de trabajo
-            </p>
-            <h3 class="mt-3 text-xl font-bold text-white">
-              <a class="hover:text-emerald-300" href="/herramientas/"
-                >Herramientas de desarrollo</a
-              >
-            </h3>
-            <p class="mt-3 leading-7 text-slate-300">
-              Descubre recursos de IA, control de versiones con Git y opciones
-              de hosting.
-            </p>
-            <a
-              class="mt-5 inline-block font-semibold text-emerald-300"
-              href="/herramientas/"
-              >Ver herramientas <span aria-hidden="true">→</span></a
-            >
-          </article>
+              <rect class="svg-bg" x="0" y="0" width="460" height="320" />
+              <!-- Gridlines -->
+              <path class="svg-grid" stroke-width="1" d="M0 40H460 M0 80H460 M0 120H460 M0 160H460 M0 200H460 M0 240H460 M0 280H460 M40 0V320 M80 0V320 M120 0V320 M160 0V320 M200 0V320 M240 0V320 M280 0V320 M320 0V320 M360 0V320 M400 0V320 M440 0V320" />
+              <!-- Outer spec border -->
+              <rect class="svg-ink" fill="none" stroke-width="1.5" x="18" y="18" width="424" height="284" />
+              <!-- Module 01: Editores -->
+              <rect class="svg-card svg-ink" stroke-width="2" x="38" y="42" width="180" height="118" />
+              <rect class="svg-vermilion" stroke-width="0" x="38" y="42" width="180" height="8" />
+              <text class="svg-ink-fill" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" x="50" y="68">01 // EDITORES</text>
+              <line class="svg-ink" stroke-width="1" stroke-dasharray="3 3" x1="50" y1="76" x2="206" y2="76" />
+              <rect class="svg-bg svg-ink" stroke-width="1.2" x="50" y="88" width="156" height="16" />
+              <rect class="svg-bg svg-ink" stroke-width="1.2" x="50" y="110" width="112" height="16" />
+              <rect class="svg-vermilion" stroke-width="0" x="50" y="134" width="60" height="12" />
+              <!-- Module 02: IDEs -->
+              <rect class="svg-card svg-ink" stroke-width="2" x="242" y="42" width="180" height="118" />
+              <rect class="svg-cobalt" stroke-width="0" x="242" y="42" width="180" height="8" />
+              <text class="svg-ink-fill" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" x="254" y="68">02 // ENTORNOS IDE</text>
+              <line class="svg-ink" stroke-width="1" stroke-dasharray="3 3" x1="254" y1="76" x2="410" y2="76" />
+              <circle class="svg-cobalt" fill="none" stroke-width="2" cx="276" cy="112" r="18" />
+              <circle class="svg-ink" fill="none" stroke-width="1.5" cx="276" cy="112" r="7" />
+              <line class="svg-ink" stroke-width="1.5" x1="308" y1="98" x2="404" y2="98" />
+              <line class="svg-ink" stroke-width="1.5" x1="308" y1="112" x2="390" y2="112" />
+              <line class="svg-ink" stroke-width="1.5" x1="308" y1="126" x2="376" y2="126" />
+              <!-- Connector lines -->
+              <path class="svg-ink" fill="none" stroke-width="1.5" d="M128 160V184H332V160 M230 184V202" />
+              <!-- Module 03: Workflow -->
+              <rect class="svg-card svg-ink" stroke-width="2" x="38" y="202" width="384" height="78" />
+              <rect class="svg-pine" stroke-width="0" x="38" y="202" width="384" height="8" />
+              <text class="svg-ink-fill" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" x="50" y="228">03 // FLUJO: IA · GIT · HOSTING</text>
+              <rect class="svg-bg svg-ink" stroke-width="1.2" x="50" y="240" width="106" height="24" />
+              <rect class="svg-bg svg-ink" stroke-width="1.2" x="176" y="240" width="106" height="24" />
+              <rect class="svg-bg svg-ink" stroke-width="1.2" x="302" y="240" width="106" height="24" />
+              <text class="svg-ink-fill" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700" x="64" y="256">ASISTENCIA</text>
+              <text class="svg-ink-fill" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700" x="193" y="256">VERSIONADO</text>
+              <text class="svg-ink-fill" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700" x="319" y="256">DESPLIEGUE</text>
+              <!-- Crosshairs -->
+              <path class="svg-ink" stroke-width="1.2" d="M14 18H22 M18 14V22 M438 18H446 M442 14V22 M14 302H22 M18 298V306 M438 302H446 M442 298V306" />
+            </svg>
+            <figcaption class="blueprint-caption">
+              <span>FIG. 00 // MAPA DE HERRAMIENTAS Y ENTORNOS</span>
+              <span>ESC. 1:1</span>
+            </figcaption>
+          </figure>
         </div>
       </section>
-      <section aria-labelledby="editores-recomendados" class="mt-16">
-        <h2
-          id="editores-recomendados"
-          class="mb-5 text-2xl font-bold text-white"
-        >
-          Editores de código populares
-        </h2>
-        <ul class="flex flex-wrap gap-3">
-          <li>
-            <a
-              class="rounded-full border border-slate-700 px-4 py-2 text-slate-200 hover:border-violet-400"
-              href="/editores-de-codigo/visual-studio-code/"
-              >Visual Studio Code</a
-            >
-          </li>
-          <li>
-            <a
-              class="rounded-full border border-slate-700 px-4 py-2 text-slate-200 hover:border-violet-400"
-              href="/editores-de-codigo/cursor/"
-              >Cursor</a
-            >
-          </li>
-          <li>
-            <a
-              class="rounded-full border border-slate-700 px-4 py-2 text-slate-200 hover:border-violet-400"
-              href="/editores-de-codigo/neovim/"
-              >Neovim</a
-            >
-          </li>
-          <li>
-            <a
-              class="rounded-full border border-slate-700 px-4 py-2 text-slate-200 hover:border-violet-400"
-              href="/editores-de-codigo/sublime-text/"
-              >Sublime Text</a
-            >
-          </li>
-        </ul>
+
+      <section aria-labelledby="secciones" class="band-section">
+        <div class="wrap">
+          <div class="band-head">
+            <h2 id="secciones" class="band-title">Explora por categoría</h2>
+            <span class="band-code">SECCIÓN 01–03 // MOSAICO DE ARCHIVO</span>
+          </div>
+
+          <div class="mosaic-grid">
+            <article class="entry-card is-interactive span-7 tone-vermilion">
+              <div>
+                <div class="entry-head">
+                  <span class="entry-code">01 / Editores</span>
+                  <span class="entry-tag">8 GUÍAS + COMPARATIVA</span>
+                </div>
+                <h3 class="entry-name">
+                  <a href="/editores-de-codigo/">Editores de código</a>
+                </h3>
+                <p class="entry-body" style="margin-top: 0.65rem">
+                  Conoce opciones ligeras, personalizables y adaptadas a
+                  distintos estilos de programación.
+                </p>
+                <div class="chip-row" style="margin-top: 0.9rem">
+                  <a class="spec-chip" href="/editores-de-codigo/visual-studio-code/">VS Code</a>
+                  <a class="spec-chip" href="/editores-de-codigo/cursor/">Cursor</a>
+                  <a class="spec-chip" href="/editores-de-codigo/vim/">Vim</a>
+                  <a class="spec-chip" href="/editores-de-codigo/neovim/">Neovim</a>
+                  <a class="spec-chip" href="/editores-de-codigo/zed/">Zed</a>
+                  <a class="spec-chip" href="/editores-de-codigo/sublime-text/">Sublime Text</a>
+                </div>
+              </div>
+              <div class="entry-foot">
+                <a class="entry-action" href="/editores-de-codigo/comparativas/">
+                  Ver comparativas <span aria-hidden="true">→</span>
+                </a>
+                <a class="mono-btn" href="/editores-de-codigo/">Abrir sección</a>
+              </div>
+            </article>
+
+            <article class="entry-card is-interactive span-5 tone-cobalt">
+              <div>
+                <div class="entry-head">
+                  <span class="entry-code">02 / Entornos</span>
+                  <span class="entry-tag">5 LENGUAJES</span>
+                </div>
+                <h3 class="entry-name">
+                  <a href="/ides/">IDEs para cada lenguaje</a>
+                </h3>
+                <p class="entry-body" style="margin-top: 0.65rem">
+                  Revisa entornos de desarrollo para Python, Java, JavaScript,
+                  SQL y C#.
+                </p>
+                <div class="chip-row" style="margin-top: 0.9rem">
+                  <a class="spec-chip" href="/ides/pycharm/">Python</a>
+                  <a class="spec-chip" href="/ides/intellij-idea/">Java</a>
+                  <a class="spec-chip" href="/ides/webstorm/">JavaScript</a>
+                  <a class="spec-chip" href="/ides/sql-developer/">SQL</a>
+                  <a class="spec-chip" href="/ides/visual-studio/">C#</a>
+                </div>
+              </div>
+              <div class="entry-foot">
+                <a class="entry-action" href="/ides/">
+                  Explorar IDEs <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="entry-card is-interactive span-12 tone-pine">
+              <div class="mosaic-horizontal">
+                <div class="blueprint-frame" style="box-shadow: none">
+                  <svg
+                    class="blueprint-art"
+                    viewBox="0 0 320 150"
+                    aria-hidden="true"
+                  >
+                    <rect class="svg-bg" x="0" y="0" width="320" height="150" />
+                    <path class="svg-grid" stroke-width="1" d="M0 30H320 M0 60H320 M0 90H320 M0 120H320 M40 0V150 M80 0V150 M120 0V150 M160 0V150 M200 0V150 M240 0V150 M280 0V150" />
+                    <rect class="svg-card svg-ink" stroke-width="1.5" x="20" y="28" width="80" height="94" />
+                    <rect class="svg-card svg-ink" stroke-width="1.5" x="120" y="28" width="80" height="94" />
+                    <rect class="svg-card svg-ink" stroke-width="1.5" x="220" y="28" width="80" height="94" />
+                    <rect class="svg-pine" x="20" y="28" width="80" height="6" />
+                    <rect class="svg-pine" x="120" y="28" width="80" height="6" />
+                    <rect class="svg-pine" x="220" y="28" width="80" height="6" />
+                    <text class="svg-ink-fill" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" x="30" y="56">03.A IA</text>
+                    <text class="svg-ink-fill" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" x="130" y="56">03.B GIT</text>
+                    <text class="svg-ink-fill" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" x="230" y="56">03.C WEB</text>
+                    <line class="svg-ink" stroke-width="1.5" x1="100" y1="75" x2="120" y2="75" />
+                    <line class="svg-ink" stroke-width="1.5" x1="200" y1="75" x2="220" y2="75" />
+                  </svg>
+                </div>
+                <div class="mosaic-horizontal-content">
+                  <div class="entry-head">
+                    <span class="entry-code">03 / Flujo de trabajo</span>
+                    <span class="entry-tag">IA · GIT · HOSTING</span>
+                  </div>
+                  <h3 class="entry-name">
+                    <a href="/herramientas/">Herramientas de desarrollo</a>
+                  </h3>
+                  <p class="entry-body">
+                    Descubre recursos de IA, control de versiones con Git y
+                    opciones de hosting.
+                  </p>
+                  <div class="entry-foot">
+                    <div class="chip-row">
+                      <a class="spec-chip" href="/herramientas/ia/">Inteligencia artificial</a>
+                      <a class="spec-chip" href="/herramientas/git/">Git</a>
+                      <a class="spec-chip" href="/herramientas/hosting/">Hosting</a>
+                    </div>
+                    <a class="entry-action" href="/herramientas/">
+                      Ver herramientas <span aria-hidden="true">→</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="editores-recomendados" class="band-section">
+        <div class="wrap">
+          <div class="band-head">
+            <h2 id="editores-recomendados" class="band-title">
+              Editores de código populares
+            </h2>
+            <span class="band-code">SELECCIÓN DIRECTA // 01.A–01.D</span>
+          </div>
+
+          <ul class="mosaic-grid">
+            <li class="span-3">
+              <a
+                class="entry-card entry-card-link tone-vermilion"
+                href="/editores-de-codigo/visual-studio-code/"
+              >
+                <div class="entry-head">
+                  <span class="entry-code">01.A</span>
+                  <span class="entry-tag">EXTENSIBLE</span>
+                </div>
+                <div>
+                  <h3 class="entry-name">Visual Studio Code</h3>
+                  <p class="entry-body" style="margin-top: 0.45rem">
+                    Editor adaptable mediante extensiones, terminal y Git.
+                  </p>
+                </div>
+                <span class="entry-action">Leer ficha →</span>
+              </a>
+            </li>
+            <li class="span-3">
+              <a
+                class="entry-card entry-card-link tone-vermilion"
+                href="/editores-de-codigo/cursor/"
+              >
+                <div class="entry-head">
+                  <span class="entry-code">01.B</span>
+                  <span class="entry-tag">CON IA</span>
+                </div>
+                <div>
+                  <h3 class="entry-name">Cursor</h3>
+                  <p class="entry-body" style="margin-top: 0.45rem">
+                    Editor de código con asistencia de IA integrada.
+                  </p>
+                </div>
+                <span class="entry-action">Leer ficha →</span>
+              </a>
+            </li>
+            <li class="span-3">
+              <a
+                class="entry-card entry-card-link tone-vermilion"
+                href="/editores-de-codigo/neovim/"
+              >
+                <div class="entry-head">
+                  <span class="entry-code">01.C</span>
+                  <span class="entry-tag">TERMINAL</span>
+                </div>
+                <div>
+                  <h3 class="entry-name">Neovim</h3>
+                  <p class="entry-body" style="margin-top: 0.45rem">
+                    Modelo inspirado en Vim con configuración propia.
+                  </p>
+                </div>
+                <span class="entry-action">Leer ficha →</span>
+              </a>
+            </li>
+            <li class="span-3">
+              <a
+                class="entry-card entry-card-link tone-vermilion"
+                href="/editores-de-codigo/sublime-text/"
+              >
+                <div class="entry-head">
+                  <span class="entry-code">01.D</span>
+                  <span class="entry-tag">LIGERO</span>
+                </div>
+                <div>
+                  <h3 class="entry-name">Sublime Text</h3>
+                  <p class="entry-body" style="margin-top: 0.45rem">
+                    Edición rápida de texto y código con interfaz sobria.
+                  </p>
+                </div>
+                <span class="entry-action">Leer ficha →</span>
+              </a>
+            </li>
+          </ul>
+        </div>
       </section>
     </main>
-    <footer class="border-t border-slate-800">
-      <div
-        class="mx-auto flex max-w-6xl flex-wrap justify-between gap-3 px-6 py-6 text-sm text-slate-400"
-      >
-        <p>&copy; 2026 La Caja Dev. Recursos para desarrolladores.</p>
-        <a class="hover:text-white" href="/herramientas/"
-          >Todas las herramientas</a
-        >
-      </div>
 
-      <nav
-        aria-label="Información legal"
-        class="mx-auto flex max-w-6xl flex-wrap gap-5 px-6 pb-6 text-sm text-slate-400"
-      >
-        <a href="/aviso-legal/" class="hover:text-white">Aviso legal</a
-        ><a href="/privacidad/" class="hover:text-white">Privacidad</a
-        ><a href="/cookies/" class="hover:text-white">Cookies</a>
-      </nav>
+    <footer class="editorial-footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <p style="margin: 0">
+            &copy; 2026 La Caja Dev. Recursos para desarrolladores.
+          </p>
+          <a href="/herramientas/">Todas las herramientas →</a>
+        </div>
+        <div class="footer-legal">
+          <nav aria-label="Información legal" class="footer-legal-links">
+            <a href="/aviso-legal/">Aviso legal</a>
+            <a href="/privacidad/">Privacidad</a>
+            <a href="/cookies/">Cookies</a>
+          </nav>
+          <span class="footer-stamp">LA CAJA DEV · EDICIÓN TÉCNICA 2026</span>
+        </div>
+      </div>
     </footer>
   </body>
 </html>

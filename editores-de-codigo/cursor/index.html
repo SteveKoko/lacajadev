@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-mode="paper">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,90 +8,134 @@
       name="description"
       content="Conoce Cursor, un editor de código con funciones de inteligencia artificial, y revisa aspectos de privacidad, uso y configuración."
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      try{var m=localStorage.getItem('lacajadev-mode');if(m==='phosphor')document.documentElement.setAttribute('data-mode','phosphor');}catch(e){}
+    </script>
     <link rel="stylesheet" href="/src/style.css" />
+    <script type="module" src="/src/main.js"></script>
   </head>
-  <body class="min-h-screen bg-slate-950 text-slate-100">
-    <header class="border-b border-slate-800">
-      <nav
-        aria-label="Navegación principal"
-        class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-5"
-      >
-        <a class="text-xl font-black text-white" href="/"
-          >La Caja <span class="text-violet-400">Dev</span></a
-        >
-        <ul class="flex flex-wrap gap-5 text-sm text-slate-300">
-          <li><a href="/editores-de-codigo/">Editores</a></li>
-          <li><a href="/ides/">IDEs</a></li>
-          <li><a href="/herramientas/">Herramientas</a></li>
-        </ul>
-      </nav>
+  <body class="tone-vermilion">
+    <header class="masthead">
+      <div class="wrap masthead-top">
+        <div class="masthead-meta">
+          <span>EXPEDIENTE 01.B</span>
+          <span aria-hidden="true">·</span>
+          <span>EDITOR CON IA</span>
+        </div>
+        <div class="masthead-brand-wrap">
+          <a class="masthead-title" href="/">
+            <span>La Caja Dev</span>
+            <span class="rev-tag">REV.26</span>
+          </a>
+        </div>
+        <div class="masthead-right">
+          <nav aria-label="Navegación principal">
+            <ul class="masthead-nav">
+              <li><a href="/editores-de-codigo/">Editores</a></li>
+              <li><a href="/ides/">IDEs</a></li>
+              <li><a href="/herramientas/">Herramientas</a></li>
+            </ul>
+          </nav>
+          <div class="masthead-controls">
+            <button
+              type="button"
+              class="mono-btn"
+              data-mode-toggle
+              aria-pressed="false"
+            >
+              [ FÓSFORO ]
+            </button>
+          </div>
+        </div>
+      </div>
     </header>
-    <main class="mx-auto max-w-4xl px-6 py-12">
-      <nav aria-label="Migas de pan" class="text-sm text-slate-400">
-        <a href="/">Inicio</a> <span aria-hidden="true">/</span>
+
+    <main class="wrap-narrow dossier-wrap">
+      <nav aria-label="Migas de pan" class="breadcrumbs">
+        <a href="/">Inicio</a>
+        <span aria-hidden="true">/</span>
         <a href="/editores-de-codigo/">Editores de código</a>
         <span aria-hidden="true">/</span>
         <span aria-current="page">Cursor</span>
       </nav>
-      <article class="mt-8">
-        <p class="text-sm font-bold uppercase tracking-[0.2em] text-violet-300">
-          Editor con IA
-        </p>
-        <h1 class="mt-3 text-4xl font-black text-white">
-          Cursor: guía del editor de código con IA
-        </h1>
-        <p class="mt-5 text-lg leading-8 text-slate-300">
-          Cursor es un editor de código que integra funciones de inteligencia
-          artificial en el flujo de desarrollo. Revisa qué tareas delega, cómo
-          se controla el contexto y qué datos se procesan antes de incorporarlo
-          a un proyecto.
-        </p>
-        <section class="mt-10" aria-labelledby="evaluar">
-          <h2 id="evaluar" class="text-2xl font-bold text-white">
-            Qué evaluar antes de usarlo
-          </h2>
-          <p class="mt-3 leading-7 text-slate-300">
-            Comprueba los planes y límites vigentes, las opciones de privacidad,
-            la compatibilidad con tu proyecto y cómo revisar los cambios
-            propuestos. La asistencia automatizada no sustituye la lectura ni
-            las pruebas del código.
+
+      <article class="dossier-article">
+        <header class="dossier-header">
+          <div class="dossier-meta-bar">
+            <p class="kicker" style="margin: 0">Editor con IA</p>
+            <span class="entry-tag">FICHA 01.B</span>
+          </div>
+          <h1 class="dossier-title">
+            Cursor: guía del editor de código con IA
+          </h1>
+          <p class="dossier-lead">
+            Cursor es un editor de código que integra funciones de inteligencia
+            artificial en el flujo de desarrollo. Revisa qué tareas delega, cómo
+            se controla el contexto y qué datos se procesan antes de
+            incorporarlo a un proyecto.
           </p>
-        </section>
-        <section class="mt-8" aria-labelledby="otras-ia">
-          <h2 id="otras-ia" class="text-2xl font-bold text-white">
-            Más herramientas de IA para programar
-          </h2>
-          <p class="mt-3 leading-7 text-slate-300">
-            Compara su enfoque con
-            <a
-              class="text-violet-300 underline"
-              href="/herramientas/ia/github-copilot/"
-              >GitHub Copilot</a
-            >
-            y
-            <a
-              class="text-violet-300 underline"
-              href="/herramientas/ia/claude-code/"
-              >Claude Code</a
-            >.
-          </p>
-        </section>
+        </header>
+
+        <div class="dossier-body">
+          <section class="dossier-section" aria-labelledby="evaluar">
+            <h2 id="evaluar">
+              <span class="sec-index">01 //</span>
+              Qué evaluar antes de usarlo
+            </h2>
+            <p>
+              Comprueba los planes y límites vigentes, las opciones de
+              privacidad, la compatibilidad con tu proyecto y cómo revisar los
+              cambios propuestos. La asistencia automatizada no sustituye la
+              lectura ni las pruebas del código.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="otras-ia">
+            <h2 id="otras-ia">
+              <span class="sec-index">02 //</span>
+              Más herramientas de IA para programar
+            </h2>
+            <p>
+              Compara su enfoque con
+              <a class="editorial-link" href="/herramientas/ia/github-copilot/">GitHub Copilot</a>
+              y
+              <a class="editorial-link" href="/herramientas/ia/claude-code/">Claude Code</a>.
+            </p>
+          </section>
+        </div>
+
+        <div class="dossier-next">
+          <a class="entry-action" href="/herramientas/ia/">
+            Ver asistentes de IA →
+          </a>
+          <a class="mono-btn" href="/editores-de-codigo/">
+            ← Todos los editores
+          </a>
+        </div>
       </article>
     </main>
-    <footer class="border-t border-slate-800">
-      <div class="mx-auto max-w-4xl px-6 py-6 text-sm text-slate-400">
-        <a href="/editores-de-codigo/" class="hover:text-white"
-          >Volver a Editores de código</a
-        >
+
+    <footer class="editorial-footer">
+      <div class="wrap-narrow">
+        <div class="footer-top">
+          <a href="/editores-de-codigo/">← Volver a Editores de código</a>
+          <a href="/editores-de-codigo/comparativas/">Comparativas →</a>
+        </div>
+        <div class="footer-legal">
+          <nav aria-label="Información legal" class="footer-legal-links">
+            <a href="/aviso-legal/">Aviso legal</a>
+            <a href="/privacidad/">Privacidad</a>
+            <a href="/cookies/">Cookies</a>
+          </nav>
+          <span class="footer-stamp">EXPEDIENTE 01.B · CURSOR</span>
+        </div>
       </div>
-      <nav
-        aria-label="Información legal"
-        class="mx-auto flex max-w-6xl flex-wrap gap-5 px-6 pb-6 text-sm text-slate-400"
-      >
-        <a href="/aviso-legal/" class="hover:text-white">Aviso legal</a
-        ><a href="/privacidad/" class="hover:text-white">Privacidad</a
-        ><a href="/cookies/" class="hover:text-white">Cookies</a>
-      </nav>
     </footer>
   </body>
 </html>

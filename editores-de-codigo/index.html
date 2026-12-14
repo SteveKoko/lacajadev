@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-mode="paper">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,140 +8,347 @@
       name="description"
       content="Explora editores de código como Visual Studio Code, Vim, Cursor y Sublime Text, con guías para conocer sus características."
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      try{var m=localStorage.getItem('lacajadev-mode');if(m==='phosphor')document.documentElement.setAttribute('data-mode','phosphor');}catch(e){}
+    </script>
     <link rel="stylesheet" href="/src/style.css" />
+    <script type="module" src="/src/main.js"></script>
   </head>
-  <body class="min-h-screen bg-slate-950 text-slate-100">
-    <header class="border-b border-slate-800">
-      <nav
-        aria-label="Navegación principal"
-        class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-5"
-      >
-        <a class="text-xl font-black text-white" href="/"
-          >La Caja <span class="text-violet-400">Dev</span></a
-        >
-        <ul class="flex flex-wrap gap-5 text-sm text-slate-300">
-          <li>
-            <a href="/editores-de-codigo/" aria-current="page">Editores</a>
-          </li>
-          <li><a href="/ides/">IDEs</a></li>
-          <li><a href="/herramientas/">Herramientas</a></li>
-        </ul>
-      </nav>
-    </header>
-    <main class="mx-auto max-w-6xl px-6 py-12">
-      <nav aria-label="Migas de pan" class="text-sm text-slate-400">
-        <a href="/" class="hover:text-white">Inicio</a>
-        <span aria-hidden="true">/</span>
-        <span aria-current="page">Editores de código</span>
-      </nav>
-      <article class="mt-8">
-        <p class="text-sm font-bold uppercase tracking-[0.2em] text-violet-300">
-          Editores
-        </p>
-        <h1 class="mt-3 text-4xl font-black text-white">
-          Editores de código: encuentra el adecuado para ti
-        </h1>
-        <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-300">
-          Un editor de código es una herramienta para escribir y modificar
-          archivos de programación. Aquí puedes consultar guías de distintas
-          opciones y comparar sus enfoques antes de elegir.
-        </p>
-        <section
-          aria-labelledby="comparativas"
-          class="mt-10 rounded-2xl border border-slate-800 bg-slate-900 p-6"
-        >
-          <h2 id="comparativas" class="text-2xl font-bold text-white">
-            <a
-              class="hover:text-violet-300"
-              href="/editores-de-codigo/comparativas/"
-              >Comparativas de editores de código</a
+  <body class="tone-vermilion">
+    <header class="masthead">
+      <div class="wrap masthead-top">
+        <div class="masthead-meta">
+          <span>CAPÍTULO 01</span>
+          <span aria-hidden="true">·</span>
+          <span>EDITORES DE CÓDIGO</span>
+        </div>
+        <div class="masthead-brand-wrap">
+          <a class="masthead-title" href="/">
+            <span>La Caja Dev</span>
+            <span class="rev-tag">REV.26</span>
+          </a>
+        </div>
+        <div class="masthead-right">
+          <nav aria-label="Navegación principal">
+            <ul class="masthead-nav">
+              <li>
+                <a href="/editores-de-codigo/" aria-current="page">Editores</a>
+              </li>
+              <li><a href="/ides/">IDEs</a></li>
+              <li><a href="/herramientas/">Herramientas</a></li>
+            </ul>
+          </nav>
+          <div class="masthead-controls">
+            <button
+              type="button"
+              class="mono-btn"
+              data-mode-toggle
+              aria-pressed="false"
             >
-          </h2>
-          <p class="mt-3 leading-7 text-slate-300">
-            Consulta criterios y diferencias entre editores para valorar cuál se
-            adapta mejor a tu sistema, lenguaje y forma de trabajar.
-          </p>
+              [ FÓSFORO ]
+            </button>
+            <a class="mono-btn is-accent" href="/editores-de-codigo/comparativas/">
+              COMPARAR →
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span class="ticker-item"><span class="ticker-dot"></span>01.A VS CODE · 01.B NOTEPAD++ · 01.C VIM · 01.D CURSOR</span>
+          <span class="ticker-item"><span class="ticker-dot"></span>01.E NEOVIM · 01.F GNU NANO · 01.G ZED · 01.H SUBLIME TEXT</span>
+          <span class="ticker-item"><span class="ticker-dot"></span>01.A VS CODE · 01.B NOTEPAD++ · 01.C VIM · 01.D CURSOR</span>
+          <span class="ticker-item"><span class="ticker-dot"></span>01.E NEOVIM · 01.F GNU NANO · 01.G ZED · 01.H SUBLIME TEXT</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="wrap">
+        <nav aria-label="Migas de pan" class="breadcrumbs">
+          <a href="/">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Editores de código</span>
+        </nav>
+      </div>
+
+      <article>
+        <header class="chapter-hero">
+          <div class="wrap chapter-grid">
+            <div class="chapter-main">
+              <div class="chapter-num-row">
+                <span class="chapter-num" aria-hidden="true">01</span>
+                <p class="kicker" style="margin: 0">Editores</p>
+              </div>
+              <h1 class="chapter-title">
+                Editores de código: encuentra el <em>adecuado</em> para ti
+              </h1>
+              <p class="chapter-lead">
+                Un editor de código es una herramienta para escribir y modificar
+                archivos de programación. Aquí puedes consultar guías de
+                distintas opciones y comparar sus enfoques antes de elegir.
+              </p>
+            </div>
+
+            <figure class="chapter-aside blueprint-frame" style="margin: 0">
+              <svg
+                class="blueprint-art"
+                viewBox="0 0 360 220"
+                role="img"
+                aria-label="Lámina técnica de editor de código con panel lateral, área de edición y terminal"
+              >
+                <rect class="svg-bg" x="0" y="0" width="360" height="220" />
+                <path class="svg-grid" stroke-width="1" d="M0 40H360 M0 80H360 M0 120H360 M0 160H360 M0 200H360 M40 0V220 M80 0V220 M120 0V220 M160 0V220 M200 0V220 M240 0V220 M280 0V220 M320 0V220" />
+                <rect class="svg-card svg-ink" stroke-width="2" x="24" y="24" width="312" height="172" />
+                <rect class="svg-vermilion" x="24" y="24" width="312" height="10" />
+                <line class="svg-ink" stroke-width="1.5" x1="100" y1="34" x2="100" y2="196" />
+                <line class="svg-ink" stroke-width="1.5" x1="100" y1="146" x2="336" y2="146" />
+                <rect class="svg-bg svg-ink" stroke-width="1" x="36" y="48" width="52" height="10" />
+                <rect class="svg-bg svg-ink" stroke-width="1" x="36" y="66" width="44" height="10" />
+                <rect class="svg-bg svg-ink" stroke-width="1" x="36" y="84" width="48" height="10" />
+                <line class="svg-vermilion" stroke-width="2" x1="116" y1="54" x2="245" y2="54" />
+                <line class="svg-ink" stroke-width="1.5" x1="116" y1="74" x2="290" y2="74" />
+                <line class="svg-ink" stroke-width="1.5" x1="132" y1="94" x2="265" y2="94" />
+                <line class="svg-ink" stroke-width="1.5" x1="116" y1="114" x2="220" y2="114" />
+                <text class="svg-ink-fill" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700" x="116" y="175">&gt;_ TERMINAL / MODOS</text>
+              </svg>
+              <figcaption class="blueprint-caption">
+                <span>FIG. 01 // ANATOMÍA DEL EDITOR</span>
+                <span>08 FICHAS</span>
+              </figcaption>
+            </figure>
+          </div>
+        </header>
+
+        <section aria-labelledby="comparativas" class="band-section">
+          <div class="wrap">
+            <div class="entry-card is-interactive">
+              <div class="mosaic-horizontal">
+                <div style="border: 1.5px solid var(--rule); background: var(--paper-alt); padding: 1rem;">
+                  <span class="entry-code">01.00 // MATRIZ DE DECISIÓN</span>
+                  <p class="entry-verdict" style="margin-top: 0.45rem">
+                    “Contrasta entorno, curva de aprendizaje y extensibilidad
+                    antes de migrar.”
+                  </p>
+                </div>
+                <div class="mosaic-horizontal-content">
+                  <div class="entry-head">
+                    <span class="entry-code">GUÍA DE COMPRA</span>
+                    <span class="entry-tag">VISTA FICHAS + TABLA</span>
+                  </div>
+                  <h2 id="comparativas" class="entry-name">
+                    <a href="/editores-de-codigo/comparativas/">
+                      Comparativas de editores de código
+                    </a>
+                  </h2>
+                  <p class="entry-body">
+                    Consulta criterios y diferencias entre editores para valorar
+                    cuál se adapta mejor a tu sistema, lenguaje y forma de
+                    trabajar.
+                  </p>
+                  <div class="entry-foot">
+                    <a
+                      class="mono-btn is-accent"
+                      href="/editores-de-codigo/comparativas/"
+                    >
+                      Abrir comparativas →
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </section>
-        <section aria-labelledby="listado" class="mt-10">
-          <h2 id="listado" class="mb-5 text-2xl font-bold text-white">
-            Guías de editores
-          </h2>
-          <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            <li>
-              <a
-                class="block rounded-xl border border-slate-800 bg-slate-900 p-4 hover:border-violet-400"
-                href="/editores-de-codigo/visual-studio-code/"
-                >Visual Studio Code</a
-              >
-            </li>
-            <li>
-              <a
-                class="block rounded-xl border border-slate-800 bg-slate-900 p-4 hover:border-violet-400"
-                href="/editores-de-codigo/notepad-plus-plus/"
-                >Notepad++</a
-              >
-            </li>
-            <li>
-              <a
-                class="block rounded-xl border border-slate-800 bg-slate-900 p-4 hover:border-violet-400"
-                href="/editores-de-codigo/vim/"
-                >Vim</a
-              >
-            </li>
-            <li>
-              <a
-                class="block rounded-xl border border-slate-800 bg-slate-900 p-4 hover:border-violet-400"
-                href="/editores-de-codigo/cursor/"
-                >Cursor</a
-              >
-            </li>
-            <li>
-              <a
-                class="block rounded-xl border border-slate-800 bg-slate-900 p-4 hover:border-violet-400"
-                href="/editores-de-codigo/neovim/"
-                >Neovim</a
-              >
-            </li>
-            <li>
-              <a
-                class="block rounded-xl border border-slate-800 bg-slate-900 p-4 hover:border-violet-400"
-                href="/editores-de-codigo/gnu-nano/"
-                >GNU nano</a
-              >
-            </li>
-            <li>
-              <a
-                class="block rounded-xl border border-slate-800 bg-slate-900 p-4 hover:border-violet-400"
-                href="/editores-de-codigo/zed/"
-                >Zed</a
-              >
-            </li>
-            <li>
-              <a
-                class="block rounded-xl border border-slate-800 bg-slate-900 p-4 hover:border-violet-400"
-                href="/editores-de-codigo/sublime-text/"
-                >Sublime Text</a
-              >
-            </li>
-          </ul>
+
+        <section aria-labelledby="listado" class="band-section">
+          <div class="wrap">
+            <div class="band-head">
+              <h2 id="listado" class="band-title">Guías de editores</h2>
+              <span class="band-code">EXPEDIENTES 01.A — 01.H</span>
+            </div>
+
+            <ul class="mosaic-grid">
+              <li class="span-7">
+                <a
+                  class="entry-card entry-card-link"
+                  href="/editores-de-codigo/visual-studio-code/"
+                >
+                  <div class="entry-head">
+                    <span class="entry-code">01.A</span>
+                    <span class="entry-tag">EXTENSIONES</span>
+                  </div>
+                  <div>
+                    <h3 class="entry-name">Visual Studio Code</h3>
+                    <p class="entry-body" style="margin-top: 0.45rem">
+                      Editor de código fuente adaptable a distintos lenguajes con
+                      terminal y Git integrados.
+                    </p>
+                  </div>
+                  <span class="entry-action">Leer ficha →</span>
+                </a>
+              </li>
+
+              <li class="span-5">
+                <a
+                  class="entry-card entry-card-link"
+                  href="/editores-de-codigo/cursor/"
+                >
+                  <div class="entry-head">
+                    <span class="entry-code">01.B</span>
+                    <span class="entry-tag">IA INTEGRADA</span>
+                  </div>
+                  <div>
+                    <h3 class="entry-name">Cursor</h3>
+                    <p class="entry-body" style="margin-top: 0.45rem">
+                      Editor de código con funciones de inteligencia artificial
+                      y control de contexto.
+                    </p>
+                  </div>
+                  <span class="entry-action">Leer ficha →</span>
+                </a>
+              </li>
+
+              <li class="span-4">
+                <a
+                  class="entry-card entry-card-link"
+                  href="/editores-de-codigo/notepad-plus-plus/"
+                >
+                  <div class="entry-head">
+                    <span class="entry-code">01.C</span>
+                    <span class="entry-tag">WINDOWS</span>
+                  </div>
+                  <div>
+                    <h3 class="entry-name">Notepad++</h3>
+                    <p class="entry-body" style="margin-top: 0.45rem">
+                      Editor de texto y código para escritorio Windows.
+                    </p>
+                  </div>
+                  <span class="entry-action">Leer ficha →</span>
+                </a>
+              </li>
+
+              <li class="span-4">
+                <a
+                  class="entry-card entry-card-link"
+                  href="/editores-de-codigo/vim/"
+                >
+                  <div class="entry-head">
+                    <span class="entry-code">01.D</span>
+                    <span class="entry-tag">MODAL</span>
+                  </div>
+                  <div>
+                    <h3 class="entry-name">Vim</h3>
+                    <p class="entry-body" style="margin-top: 0.45rem">
+                      Edición modal centrada en teclado y órdenes directas.
+                    </p>
+                  </div>
+                  <span class="entry-action">Leer ficha →</span>
+                </a>
+              </li>
+
+              <li class="span-4">
+                <a
+                  class="entry-card entry-card-link"
+                  href="/editores-de-codigo/neovim/"
+                >
+                  <div class="entry-head">
+                    <span class="entry-code">01.E</span>
+                    <span class="entry-tag">EXTENSIBLE</span>
+                  </div>
+                  <div>
+                    <h3 class="entry-name">Neovim</h3>
+                    <p class="entry-body" style="margin-top: 0.45rem">
+                      Editor inspirado en Vim con ecosistema propio de
+                      complementos.
+                    </p>
+                  </div>
+                  <span class="entry-action">Leer ficha →</span>
+                </a>
+              </li>
+
+              <li class="span-4">
+                <a
+                  class="entry-card entry-card-link"
+                  href="/editores-de-codigo/gnu-nano/"
+                >
+                  <div class="entry-head">
+                    <span class="entry-code">01.F</span>
+                    <span class="entry-tag">TERMINAL</span>
+                  </div>
+                  <div>
+                    <h3 class="entry-name">GNU nano</h3>
+                    <p class="entry-body" style="margin-top: 0.45rem">
+                      Editor en terminal con atajos visibles en pantalla.
+                    </p>
+                  </div>
+                  <span class="entry-action">Leer ficha →</span>
+                </a>
+              </li>
+
+              <li class="span-4">
+                <a
+                  class="entry-card entry-card-link"
+                  href="/editores-de-codigo/zed/"
+                >
+                  <div class="entry-head">
+                    <span class="entry-code">01.G</span>
+                    <span class="entry-tag">COLABORATIVO</span>
+                  </div>
+                  <div>
+                    <h3 class="entry-name">Zed</h3>
+                    <p class="entry-body" style="margin-top: 0.45rem">
+                      Editor enfocado en rendimiento y colaboración en equipo.
+                    </p>
+                  </div>
+                  <span class="entry-action">Leer ficha →</span>
+                </a>
+              </li>
+
+              <li class="span-4">
+                <a
+                  class="entry-card entry-card-link"
+                  href="/editores-de-codigo/sublime-text/"
+                >
+                  <div class="entry-head">
+                    <span class="entry-code">01.H</span>
+                    <span class="entry-tag">LIGERO</span>
+                  </div>
+                  <div>
+                    <h3 class="entry-name">Sublime Text</h3>
+                    <p class="entry-body" style="margin-top: 0.45rem">
+                      Edición rápida, navegación por archivos y comandos.
+                    </p>
+                  </div>
+                  <span class="entry-action">Leer ficha →</span>
+                </a>
+              </li>
+            </ul>
+          </div>
         </section>
       </article>
     </main>
-    <footer class="border-t border-slate-800">
-      <div
-        class="mx-auto flex max-w-6xl flex-wrap justify-between gap-3 px-6 py-6 text-sm text-slate-400"
-      >
-        <a href="/" class="hover:text-white">Volver a La Caja Dev</a
-        ><a href="/ides/" class="hover:text-white">Explorar IDEs</a>
+
+    <footer class="editorial-footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <a href="/">← Volver a La Caja Dev</a>
+          <a href="/ides/">Explorar IDEs →</a>
+        </div>
+        <div class="footer-legal">
+          <nav aria-label="Información legal" class="footer-legal-links">
+            <a href="/aviso-legal/">Aviso legal</a>
+            <a href="/privacidad/">Privacidad</a>
+            <a href="/cookies/">Cookies</a>
+          </nav>
+          <span class="footer-stamp">LA CAJA DEV · CAPÍTULO 01</span>
+        </div>
       </div>
-      <nav
-        aria-label="Información legal"
-        class="mx-auto flex max-w-6xl flex-wrap gap-5 px-6 pb-6 text-sm text-slate-400"
-      >
-        <a href="/aviso-legal/" class="hover:text-white">Aviso legal</a
-        ><a href="/privacidad/" class="hover:text-white">Privacidad</a
-        ><a href="/cookies/" class="hover:text-white">Cookies</a>
-      </nav>
     </footer>
   </body>
 </html>
