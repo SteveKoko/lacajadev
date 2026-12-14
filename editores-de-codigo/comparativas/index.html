@@ -8,6 +8,26 @@
       name="description"
       content="Compara editores de código según su sistema, personalización, funciones y flujo de trabajo para encontrar una opción adecuada."
     />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="La Caja Dev" />
+    <meta
+      property="og:title"
+      content="Comparativas de editores de código | La Caja Dev"
+    />
+    <meta
+      property="og:description"
+      content="Compara editores de código según su sistema, personalización, funciones y flujo de trabajo para encontrar una opción adecuada."
+    />
+    <meta
+      property="og:url"
+      content="https://lacajadev.vercel.app/editores-de-codigo/comparativas/"
+    />
+    <meta
+      property="og:image"
+      content="https://lacajadev.vercel.app/favicon.svg"
+    />
+    <meta property="og:image:alt" content="Icono de La Caja Dev" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -171,263 +191,63 @@
         <section class="band-section" aria-labelledby="opciones">
           <div class="wrap">
             <div class="band-head">
-              <div>
-                <h2 id="opciones" class="band-title">Editores incluidos</h2>
+              <div id="vista-tabla">
+                <h2 id="opciones" class="band-title">Comparativa interactiva</h2>
                 <p class="entry-body" style="margin-top: 0.35rem; max-width: 66ch">
-                  Consulta las fichas individuales para conocer el enfoque de
-                  cada editor. Las comparaciones y recomendaciones concretas
-                  deben contrastarse con las necesidades de tu proyecto.
+                  Selecciona los editores que quieras comparar. Sus características aparecerán en la tabla.
                 </p>
               </div>
-              <div class="view-toggle-group" role="group" aria-label="Modo de visualización">
-                <button
-                  type="button"
-                  class="mono-btn is-active"
-                  data-view-btn="fichas"
-                  aria-pressed="true"
-                >
-                  [ VISTA FICHAS ]
-                </button>
-                <button
-                  type="button"
-                  class="mono-btn"
-                  data-view-btn="tabla"
-                  aria-pressed="false"
-                >
-                  [ VISTA TABLA ]
-                </button>
+            </div>
+
+            <div>
+              <fieldset class="compare-picker">
+                <legend class="compare-picker-title">Elige los editores que quieres comparar</legend>
+                <p class="compare-picker-help">
+                  Selecciona uno o varios. La tabla mostrará sus características principales.
+                </p>
+                <div class="compare-picker-options">
+                  <label class="compare-option">
+                    <input type="checkbox" value="vscode" data-compare-editor />
+                    <span>Visual Studio Code</span>
+                  </label>
+                  <label class="compare-option">
+                    <input type="checkbox" value="cursor" data-compare-editor />
+                    <span>Cursor</span>
+                  </label>
+                  <label class="compare-option">
+                    <input type="checkbox" value="notepad-plus-plus" data-compare-editor />
+                    <span>Notepad++</span>
+                  </label>
+                  <label class="compare-option">
+                    <input type="checkbox" value="vim" data-compare-editor />
+                    <span>Vim</span>
+                  </label>
+                  <label class="compare-option">
+                    <input type="checkbox" value="neovim" data-compare-editor />
+                    <span>Neovim</span>
+                  </label>
+                  <label class="compare-option">
+                    <input type="checkbox" value="gnu-nano" data-compare-editor />
+                    <span>GNU nano</span>
+                  </label>
+                  <label class="compare-option">
+                    <input type="checkbox" value="zed" data-compare-editor />
+                    <span>Zed</span>
+                  </label>
+                  <label class="compare-option">
+                    <input type="checkbox" value="sublime-text" data-compare-editor />
+                    <span>Sublime Text</span>
+                  </label>
+                </div>
+              </fieldset>
+              <p class="compare-status" data-compare-status aria-live="polite"></p>
+              <div class="table-wrap">
+                <table class="compare-table feature-table">
+                  <caption class="sr-only">Características de los editores seleccionados</caption>
+                  <thead data-compare-head></thead>
+                  <tbody data-compare-body></tbody>
+                </table>
               </div>
-            </div>
-
-            <div id="vista-fichas">
-              <ul class="mosaic-grid">
-                <li class="span-6">
-                  <a
-                    class="entry-card entry-card-link"
-                    href="/editores-de-codigo/visual-studio-code/"
-                  >
-                    <div class="entry-head">
-                      <span class="entry-code">01.A</span>
-                      <span class="entry-tag">ESCRITORIO · EXTENSIONES</span>
-                    </div>
-                    <div>
-                      <h3 class="entry-name">Visual Studio Code</h3>
-                      <p class="entry-body" style="margin-top: 0.4rem">
-                        Editor configurable con soporte para extensiones,
-                        terminal integrado e integración con Git.
-                      </p>
-                    </div>
-                    <span class="entry-action">Ver ficha →</span>
-                  </a>
-                </li>
-
-                <li class="span-6">
-                  <a
-                    class="entry-card entry-card-link"
-                    href="/editores-de-codigo/cursor/"
-                  >
-                    <div class="entry-head">
-                      <span class="entry-code">01.B</span>
-                      <span class="entry-tag">ESCRITORIO · IA</span>
-                    </div>
-                    <div>
-                      <h3 class="entry-name">Cursor</h3>
-                      <p class="entry-body" style="margin-top: 0.4rem">
-                        Editor de código con funciones de inteligencia
-                        artificial integradas y control de contexto.
-                      </p>
-                    </div>
-                    <span class="entry-action">Ver ficha →</span>
-                  </a>
-                </li>
-
-                <li class="span-4">
-                  <a
-                    class="entry-card entry-card-link"
-                    href="/editores-de-codigo/notepad-plus-plus/"
-                  >
-                    <div class="entry-head">
-                      <span class="entry-code">01.C</span>
-                      <span class="entry-tag">WINDOWS</span>
-                    </div>
-                    <div>
-                      <h3 class="entry-name">Notepad++</h3>
-                      <p class="entry-body" style="margin-top: 0.4rem">
-                        Editor de texto y código pensado para escritorio Windows.
-                      </p>
-                    </div>
-                    <span class="entry-action">Ver ficha →</span>
-                  </a>
-                </li>
-
-                <li class="span-4">
-                  <a
-                    class="entry-card entry-card-link"
-                    href="/editores-de-codigo/vim/"
-                  >
-                    <div class="entry-head">
-                      <span class="entry-code">01.D</span>
-                      <span class="entry-tag">MODAL</span>
-                    </div>
-                    <div>
-                      <h3 class="entry-name">Vim</h3>
-                      <p class="entry-body" style="margin-top: 0.4rem">
-                        Edición organizada por modos y comandos desde teclado.
-                      </p>
-                    </div>
-                    <span class="entry-action">Ver ficha →</span>
-                  </a>
-                </li>
-
-                <li class="span-4">
-                  <a
-                    class="entry-card entry-card-link"
-                    href="/editores-de-codigo/neovim/"
-                  >
-                    <div class="entry-head">
-                      <span class="entry-code">01.E</span>
-                      <span class="entry-tag">TERMINAL · EXTENSIBLE</span>
-                    </div>
-                    <div>
-                      <h3 class="entry-name">Neovim</h3>
-                      <p class="entry-body" style="margin-top: 0.4rem">
-                        Edición inspirada en Vim con arquitectura extensible.
-                      </p>
-                    </div>
-                    <span class="entry-action">Ver ficha →</span>
-                  </a>
-                </li>
-
-                <li class="span-4">
-                  <a
-                    class="entry-card entry-card-link"
-                    href="/editores-de-codigo/gnu-nano/"
-                  >
-                    <div class="entry-head">
-                      <span class="entry-code">01.F</span>
-                      <span class="entry-tag">TERMINAL</span>
-                    </div>
-                    <div>
-                      <h3 class="entry-name">GNU nano</h3>
-                      <p class="entry-body" style="margin-top: 0.4rem">
-                        Editor directo en terminal con atajos visibles en
-                        pantalla.
-                      </p>
-                    </div>
-                    <span class="entry-action">Ver ficha →</span>
-                  </a>
-                </li>
-
-                <li class="span-4">
-                  <a
-                    class="entry-card entry-card-link"
-                    href="/editores-de-codigo/zed/"
-                  >
-                    <div class="entry-head">
-                      <span class="entry-code">01.G</span>
-                      <span class="entry-tag">COLABORACIÓN</span>
-                    </div>
-                    <div>
-                      <h3 class="entry-name">Zed</h3>
-                      <p class="entry-body" style="margin-top: 0.4rem">
-                        Editor orientado a rendimiento y edición colaborativa.
-                      </p>
-                    </div>
-                    <span class="entry-action">Ver ficha →</span>
-                  </a>
-                </li>
-
-                <li class="span-4">
-                  <a
-                    class="entry-card entry-card-link"
-                    href="/editores-de-codigo/sublime-text/"
-                  >
-                    <div class="entry-head">
-                      <span class="entry-code">01.H</span>
-                      <span class="entry-tag">ESCRITORIO</span>
-                    </div>
-                    <div>
-                      <h3 class="entry-name">Sublime Text</h3>
-                      <p class="entry-body" style="margin-top: 0.4rem">
-                        Editor personalizable con navegación y edición rápida.
-                      </p>
-                    </div>
-                    <span class="entry-action">Ver ficha →</span>
-                  </a>
-                </li>
-              </ul>
-            </div>
-
-            <div id="vista-tabla" class="table-wrap is-hidden">
-              <table class="compare-table">
-                <thead>
-                  <tr>
-                    <th>Código</th>
-                    <th>Editor</th>
-                    <th>Entorno</th>
-                    <th>Enfoque principal</th>
-                    <th>Guía</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td><span class="entry-code">01.A</span></td>
-                    <td><strong>Visual Studio Code</strong></td>
-                    <td>Escritorio</td>
-                    <td>Ecosistema de extensiones, terminal y Git integrados.</td>
-                    <td><a class="editorial-link" href="/editores-de-codigo/visual-studio-code/">Abrir ficha</a></td>
-                  </tr>
-                  <tr>
-                    <td><span class="entry-code">01.B</span></td>
-                    <td><strong>Cursor</strong></td>
-                    <td>Escritorio</td>
-                    <td>Edición con inteligencia artificial integrada y control de contexto.</td>
-                    <td><a class="editorial-link" href="/editores-de-codigo/cursor/">Abrir ficha</a></td>
-                  </tr>
-                  <tr>
-                    <td><span class="entry-code">01.C</span></td>
-                    <td><strong>Notepad++</strong></td>
-                    <td>Windows</td>
-                    <td>Edición ligera de archivos de texto y código.</td>
-                    <td><a class="editorial-link" href="/editores-de-codigo/notepad-plus-plus/">Abrir ficha</a></td>
-                  </tr>
-                  <tr>
-                    <td><span class="entry-code">01.D</span></td>
-                    <td><strong>Vim</strong></td>
-                    <td>Terminal / GUI</td>
-                    <td>Edición modal con comandos desde teclado.</td>
-                    <td><a class="editorial-link" href="/editores-de-codigo/vim/">Abrir ficha</a></td>
-                  </tr>
-                  <tr>
-                    <td><span class="entry-code">01.E</span></td>
-                    <td><strong>Neovim</strong></td>
-                    <td>Terminal</td>
-                    <td>Modelo inspirado en Vim con configuración y complementos propios.</td>
-                    <td><a class="editorial-link" href="/editores-de-codigo/neovim/">Abrir ficha</a></td>
-                  </tr>
-                  <tr>
-                    <td><span class="entry-code">01.F</span></td>
-                    <td><strong>GNU nano</strong></td>
-                    <td>Terminal</td>
-                    <td>Edición directa con atajos visibles en pantalla.</td>
-                    <td><a class="editorial-link" href="/editores-de-codigo/gnu-nano/">Abrir ficha</a></td>
-                  </tr>
-                  <tr>
-                    <td><span class="entry-code">01.G</span></td>
-                    <td><strong>Zed</strong></td>
-                    <td>Escritorio</td>
-                    <td>Rendimiento y funciones de colaboración.</td>
-                    <td><a class="editorial-link" href="/editores-de-codigo/zed/">Abrir ficha</a></td>
-                  </tr>
-                  <tr>
-                    <td><span class="entry-code">01.H</span></td>
-                    <td><strong>Sublime Text</strong></td>
-                    <td>Escritorio</td>
-                    <td>Interfaz rápida, comandos y edición múltiple.</td>
-                    <td><a class="editorial-link" href="/editores-de-codigo/sublime-text/">Abrir ficha</a></td>
-                  </tr>
-                </tbody>
-              </table>
             </div>
           </div>
         </section>
