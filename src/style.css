@@ -203,6 +203,30 @@ a {
   gap: 0.55rem;
 }
 
+.brand-mark {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  display: block;
+  transition: transform 0.14s ease;
+}
+
+.masthead-title:hover .brand-mark {
+  transform: translate(-1px, -1px);
+}
+
+.brand-mark-card {
+  fill: var(--paper-card);
+}
+
+.brand-mark-lid {
+  fill: var(--signal);
+}
+
+.brand-mark-stroke {
+  stroke: var(--rule);
+}
+
 .masthead-title .rev-tag {
   font-family: var(--font-mono);
   font-size: 0.66rem;
