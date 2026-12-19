@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f3eee4"/>
+  <rect x="48" y="48" width="1104" height="534" rx="24" fill="#fffaf0" stroke="#1f2933" stroke-width="10"/>
+  <rect x="48" y="48" width="1104" height="90" rx="24" fill="#e98c45"/>
+  <rect x="48" y="116" width="1104" height="22" fill="#e98c45"/>
+  <g transform="translate(105 185)" fill="none" stroke="#1f2933" stroke-width="14" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M55 18V0h80v18"/>
+    <rect x="25" y="18" width="140" height="120"/>
+    <rect x="25" y="18" width="140" height="36"/>
+  </g>
+  <text x="320" y="255" fill="#1f2933" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="700">La Caja Dev</text>
+  <text x="320" y="330" fill="#59636e" font-family="Arial, Helvetica, sans-serif" font-size="38">Herramientas para desarrolladores</text>
+  <path d="M320 390h550" stroke="#e98c45" stroke-width="8"/>
+</svg>
