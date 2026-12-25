@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es" data-mode="paper">
+<html lang="es" data-mode="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -11,129 +11,62 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&amp;family=Martian+Mono:wdth,wght@75..112.5,400..800&amp;display=swap"
       rel="stylesheet"
     />
     <script>
-      try{var m=localStorage.getItem('lacajadev-mode');if(m==='phosphor')document.documentElement.setAttribute('data-mode','phosphor');}catch(e){}
+      (function () {
+        var m
+        try { m = localStorage.getItem('lacajadev-mode') } catch (e) {}
+        if (m === 'phosphor') m = 'dark'
+        if (m === 'paper') m = 'light'
+        if (m !== 'dark' && m !== 'light')
+          m = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        document.documentElement.setAttribute('data-mode', m)
+      })()
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="stylesheet" href="/src/style.css" />
     <script type="module" src="/src/main.js"></script>
   </head>
-  <body class="tone-vermilion">
+  <body class="tone-editores">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
     <header class="masthead">
       <div class="wrap masthead-top">
-        <div class="masthead-meta">
-          <span>CAPÍTULO 01</span>
-          <span aria-hidden="true">·</span>
-          <span>EDITORES DE CÓDIGO</span>
-        </div>
-        <div class="masthead-brand-wrap">
-          <a class="masthead-title" href="/">
-            <svg
-              class="brand-mark"
-              width="28"
-              height="28"
-              viewBox="0 0 32 32"
-              aria-hidden="true"
-            >
-              <path
-                class="brand-mark-stroke"
-                d="M11 6V3.2H21V6"
-                fill="none"
-                stroke-width="2.2"
-                stroke-linecap="square"
-              />
-              <rect
-                class="brand-mark-card brand-mark-stroke"
-                x="3"
-                y="6"
-                width="26"
-                height="23"
-                stroke-width="2.2"
-              />
-              <rect
-                class="brand-mark-lid brand-mark-stroke"
-                x="3"
-                y="6"
-                width="26"
-                height="6.2"
-                stroke-width="2.2"
-              />
-              <rect
-                class="brand-mark-card brand-mark-stroke"
-                x="14"
-                y="10.2"
-                width="4"
-                height="3.8"
-                stroke-width="1.8"
-              />
-              <path
-                class="brand-mark-stroke"
-                d="M11.5 18.2L7.8 21.5L11.5 24.8M17.4 17.5L14.6 25.5M20.5 18.2L24.2 21.5L20.5 24.8"
-                fill="none"
-                stroke-width="2"
-                stroke-linecap="square"
-                stroke-linejoin="miter"
-              />
-            </svg>
-            <span>La Caja Dev</span>
-            <span class="rev-tag">REV.26</span>
-          </a>
-        </div>
-        <div class="masthead-right">
-          <nav aria-label="Navegación principal">
-            <ul class="masthead-nav">
-              <li>
-                <a href="/editores-de-codigo/" aria-current="page">Editores</a>
-              </li>
-              <li><a href="/ides/">IDEs</a></li>
-              <li><a href="/herramientas/">Herramientas</a></li>
-            </ul>
-          </nav>
-          <div class="masthead-controls">
-            <button
-              type="button"
-              class="mono-btn"
-              data-mode-toggle
-              aria-pressed="false"
-            >
-              [ FÓSFORO ]
-            </button>
-            <a class="mono-btn is-accent" href="/editores-de-codigo/comparativas/">
-              COMPARAR →
-            </a>
-          </div>
-        </div>
-      </div>
-      <div class="ticker" aria-hidden="true">
-        <div class="ticker-track">
-          <span class="ticker-item"><span class="ticker-dot"></span>01.A VS CODE · 01.B NOTEPAD++ · 01.C VIM · 01.D CURSOR</span>
-          <span class="ticker-item"><span class="ticker-dot"></span>01.E NEOVIM · 01.F GNU NANO · 01.G ZED · 01.H SUBLIME TEXT</span>
-          <span class="ticker-item"><span class="ticker-dot"></span>01.A VS CODE · 01.B NOTEPAD++ · 01.C VIM · 01.D CURSOR</span>
-          <span class="ticker-item"><span class="ticker-dot"></span>01.E NEOVIM · 01.F GNU NANO · 01.G ZED · 01.H SUBLIME TEXT</span>
-        </div>
+        <a class="brand" href="/">
+          <svg class="brand-mark" width="34" height="34" viewBox="0 0 32 32" aria-hidden="true">
+            <rect class="brand-box" x="2" y="5" width="28" height="22" rx="6" />
+            <path class="brand-prompt" d="M8.5 11.5 13 16l-4.5 4.5" />
+            <rect class="brand-caret" x="17" y="10.5" width="4.5" height="11" />
+          </svg>
+          <span>La Caja Dev</span>
+        </a>
+        <nav class="masthead-nav" aria-label="Navegación principal">
+          <ul>
+            <li><a class="tone-editores" href="/editores-de-codigo/" aria-current="page">Editores</a></li>
+            <li><a class="tone-ides" href="/ides/">IDEs</a></li>
+            <li><a class="tone-herramientas" href="/herramientas/">Herramientas</a></li>
+            <li><a class="tone-ia" href="/editores-de-codigo/comparativas/">Comparar</a></li>
+          </ul>
+        </nav>
+        <button type="button" class="mode-btn" data-mode-toggle>Modo oscuro</button>
       </div>
     </header>
 
-    <main>
-      <div class="wrap">
+    <main id="contenido">
+      
+
+      <article>
+        <header class="chapter-hero">
+          <div class="wrap">
         <nav aria-label="Migas de pan" class="breadcrumbs">
           <a href="/">Inicio</a>
           <span aria-hidden="true">/</span>
           <span aria-current="page">Editores de código</span>
         </nav>
-      </div>
-
-      <article>
-        <header class="chapter-hero">
+          </div>
           <div class="wrap chapter-grid">
             <div class="chapter-main">
-              <div class="chapter-num-row">
-                <span class="chapter-num" aria-hidden="true">01</span>
-                <p class="kicker" style="margin: 0">Editores</p>
-              </div>
               <h1 class="chapter-title">
                 Editores de código: encuentra el <em>adecuado</em> para ti
               </h1>
@@ -144,33 +77,15 @@
               </p>
             </div>
 
-            <figure class="chapter-aside blueprint-frame" style="margin: 0">
-              <svg
-                class="blueprint-art"
-                viewBox="0 0 360 220"
-                role="img"
-                aria-label="Lámina técnica de editor de código con panel lateral, área de edición y terminal"
-              >
-                <rect class="svg-bg" x="0" y="0" width="360" height="220" />
-                <path class="svg-grid" stroke-width="1" d="M0 40H360 M0 80H360 M0 120H360 M0 160H360 M0 200H360 M40 0V220 M80 0V220 M120 0V220 M160 0V220 M200 0V220 M240 0V220 M280 0V220 M320 0V220" />
-                <rect class="svg-card svg-ink" stroke-width="2" x="24" y="24" width="312" height="172" />
-                <rect class="svg-vermilion" x="24" y="24" width="312" height="10" />
-                <line class="svg-ink" stroke-width="1.5" x1="100" y1="34" x2="100" y2="196" />
-                <line class="svg-ink" stroke-width="1.5" x1="100" y1="146" x2="336" y2="146" />
-                <rect class="svg-bg svg-ink" stroke-width="1" x="36" y="48" width="52" height="10" />
-                <rect class="svg-bg svg-ink" stroke-width="1" x="36" y="66" width="44" height="10" />
-                <rect class="svg-bg svg-ink" stroke-width="1" x="36" y="84" width="48" height="10" />
-                <line class="svg-vermilion" stroke-width="2" x1="116" y1="54" x2="245" y2="54" />
-                <line class="svg-ink" stroke-width="1.5" x1="116" y1="74" x2="290" y2="74" />
-                <line class="svg-ink" stroke-width="1.5" x1="132" y1="94" x2="265" y2="94" />
-                <line class="svg-ink" stroke-width="1.5" x1="116" y1="114" x2="220" y2="114" />
-                <text class="svg-ink-fill" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700" x="116" y="175">&gt;_ TERMINAL / MODOS</text>
-              </svg>
-              <figcaption class="blueprint-caption">
-                <span>FIG. 01 // ANATOMÍA DEL EDITOR</span>
-                <span>08 FICHAS</span>
-              </figcaption>
-            </figure>
+            <div class="chapter-aside collage" aria-hidden="true">
+              <span class="tone-editores">code .</span>
+              <span class="tone-editores">Tab</span>
+              <span class="tone-editores">.txt</span>
+              <span class="tone-editores">:wq</span>
+              <span class="tone-editores">init.lua</span>
+              <span class="tone-editores">^X</span>
+              <span class="tone-editores">zed .</span>
+            </div>
           </div>
         </header>
 
@@ -178,18 +93,8 @@
           <div class="wrap">
             <div class="entry-card is-interactive">
               <div class="mosaic-horizontal">
-                <div style="border: 1.5px solid var(--rule); background: var(--paper-alt); padding: 1rem;">
-                  <span class="entry-code">01.00 // MATRIZ DE DECISIÓN</span>
-                  <p class="entry-verdict" style="margin-top: 0.45rem">
-                    “Contrasta entorno, curva de aprendizaje y extensibilidad
-                    antes de migrar.”
-                  </p>
-                </div>
+                <div class="entry-head"><span class="glyph" style="--n: 2" aria-hidden="true">==</span><span class="entry-tag">Tabla interactiva</span></div>
                 <div class="mosaic-horizontal-content">
-                  <div class="entry-head">
-                    <span class="entry-code">GUÍA DE COMPRA</span>
-                    <span class="entry-tag">VISTA FICHAS + TABLA</span>
-                  </div>
                   <h2 id="comparativas" class="entry-name">
                     <a href="/editores-de-codigo/comparativas/">
                       Comparativas de editores de código
@@ -199,6 +104,10 @@
                     Consulta criterios y diferencias entre editores para valorar
                     cuál se adapta mejor a tu sistema, lenguaje y forma de
                     trabajar.
+                  </p>
+                  <p class="entry-verdict">
+                    “Contrasta entorno, curva de aprendizaje y extensibilidad
+                    antes de migrar.”
                   </p>
                   <div class="entry-foot">
                     <a
@@ -218,7 +127,6 @@
           <div class="wrap">
             <div class="band-head">
               <h2 id="listado" class="band-title">Guías de editores</h2>
-              <span class="band-code">EXPEDIENTES 01.A — 01.H</span>
             </div>
 
             <ul class="mosaic-grid">
@@ -228,8 +136,8 @@
                   href="/editores-de-codigo/visual-studio-code/"
                 >
                   <div class="entry-head">
-                    <span class="entry-code">01.A</span>
-                    <span class="entry-tag">EXTENSIONES</span>
+                    <span class="glyph" style="--n: 6" aria-hidden="true">code .</span>
+                    <span class="entry-tag">Extensiones</span>
                   </div>
                   <div>
                     <h3 class="entry-name">Visual Studio Code</h3>
@@ -248,8 +156,8 @@
                   href="/editores-de-codigo/cursor/"
                 >
                   <div class="entry-head">
-                    <span class="entry-code">01.B</span>
-                    <span class="entry-tag">IA INTEGRADA</span>
+                    <span class="glyph" style="--n: 3" aria-hidden="true">Tab</span>
+                    <span class="entry-tag">IA integrada</span>
                   </div>
                   <div>
                     <h3 class="entry-name">Cursor</h3>
@@ -268,8 +176,8 @@
                   href="/editores-de-codigo/notepad-plus-plus/"
                 >
                   <div class="entry-head">
-                    <span class="entry-code">01.C</span>
-                    <span class="entry-tag">WINDOWS</span>
+                    <span class="glyph" style="--n: 4" aria-hidden="true">.txt</span>
+                    <span class="entry-tag">Windows</span>
                   </div>
                   <div>
                     <h3 class="entry-name">Notepad++</h3>
@@ -287,8 +195,8 @@
                   href="/editores-de-codigo/vim/"
                 >
                   <div class="entry-head">
-                    <span class="entry-code">01.D</span>
-                    <span class="entry-tag">MODAL</span>
+                    <span class="glyph" style="--n: 3" aria-hidden="true">:wq</span>
+                    <span class="entry-tag">Modal</span>
                   </div>
                   <div>
                     <h3 class="entry-name">Vim</h3>
@@ -306,8 +214,8 @@
                   href="/editores-de-codigo/neovim/"
                 >
                   <div class="entry-head">
-                    <span class="entry-code">01.E</span>
-                    <span class="entry-tag">EXTENSIBLE</span>
+                    <span class="glyph" style="--n: 8" aria-hidden="true">init.lua</span>
+                    <span class="entry-tag">Extensible</span>
                   </div>
                   <div>
                     <h3 class="entry-name">Neovim</h3>
@@ -326,8 +234,8 @@
                   href="/editores-de-codigo/gnu-nano/"
                 >
                   <div class="entry-head">
-                    <span class="entry-code">01.F</span>
-                    <span class="entry-tag">TERMINAL</span>
+                    <span class="glyph" style="--n: 2" aria-hidden="true">^X</span>
+                    <span class="entry-tag">Terminal</span>
                   </div>
                   <div>
                     <h3 class="entry-name">GNU nano</h3>
@@ -345,8 +253,8 @@
                   href="/editores-de-codigo/zed/"
                 >
                   <div class="entry-head">
-                    <span class="entry-code">01.G</span>
-                    <span class="entry-tag">COLABORATIVO</span>
+                    <span class="glyph" style="--n: 5" aria-hidden="true">zed .</span>
+                    <span class="entry-tag">Colaborativo</span>
                   </div>
                   <div>
                     <h3 class="entry-name">Zed</h3>
@@ -364,8 +272,8 @@
                   href="/editores-de-codigo/sublime-text/"
                 >
                   <div class="entry-head">
-                    <span class="entry-code">01.H</span>
-                    <span class="entry-tag">LIGERO</span>
+                    <span class="glyph" style="--n: 4" aria-hidden="true">subl</span>
+                    <span class="entry-tag">Ligero</span>
                   </div>
                   <div>
                     <h3 class="entry-name">Sublime Text</h3>
@@ -394,7 +302,6 @@
             <a href="/privacidad/">Privacidad</a>
             <a href="/cookies/">Cookies</a>
           </nav>
-          <span class="footer-stamp">LA CAJA DEV · CAPÍTULO 01</span>
         </div>
       </div>
     </footer>

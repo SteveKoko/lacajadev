@@ -1,45 +1,115 @@
+import { guides, searchGuides } from './guides.js'
+
 const STORAGE_KEY = 'lacajadev-mode'
 
-function getPreferredMode() {
-  try {
-    const saved = localStorage.getItem(STORAGE_KEY)
-    if (saved === 'phosphor' || saved === 'paper') return saved
-  } catch {
-    // Ignore storage access issues
-  }
-  return document.documentElement.getAttribute('data-mode') === 'phosphor'
-    ? 'phosphor'
-    : 'paper'
-}
-
-function applyMode(mode) {
-  const next = mode === 'phosphor' ? 'phosphor' : 'paper'
-  document.documentElement.setAttribute('data-mode', next)
-  document.querySelectorAll('[data-mode-toggle]').forEach((btn) => {
-    const isPhosphor = next === 'phosphor'
-    btn.textContent = isPhosphor ? '[ PAPEL ]' : '[ FÓSFORO ]'
-    btn.setAttribute('aria-pressed', String(isPhosphor))
-    btn.setAttribute(
-      'aria-label',
-      isPhosphor ? 'Cambiar a modo papel claro' : 'Cambiar a modo fósforo oscuro'
-    )
-  })
-}
+// El modo inicial lo fija el script en línea del <head> para evitar parpadeos.
+const currentMode = () =>
+  document.documentElement.getAttribute('data-mode') === 'dark' ? 'dark' : 'light'
 
 function initModeToggle() {
-  applyMode(getPreferredMode())
-  document.querySelectorAll('[data-mode-toggle]').forEach((btn) => {
+  const buttons = document.querySelectorAll('[data-mode-toggle]')
+  const label = () =>
+    buttons.forEach((btn) => {
+      btn.textContent = currentMode() === 'dark' ? 'Modo claro' : 'Modo oscuro'
+    })
+  buttons.forEach((btn) =>
     btn.addEventListener('click', () => {
-      const current = document.documentElement.getAttribute('data-mode')
-      const next = current === 'phosphor' ? 'paper' : 'phosphor'
+      const next = currentMode() === 'dark' ? 'light' : 'dark'
+      document.documentElement.setAttribute('data-mode', next)
       try {
         localStorage.setItem(STORAGE_KEY, next)
       } catch {
         // Ignore storage errors
       }
-      applyMode(next)
+      label()
     })
+  )
+  label()
+}
+
+function createHit(guide, isFirst) {
+  const item = document.createElement('li')
+  const link = document.createElement('a')
+  link.className = `hit tone-${guide.tone}${isFirst ? ' is-first' : ''}`
+  link.href = guide.href
+  for (const [tag, text] of [['code', guide.glyph], ['b', guide.name], ['span', guide.hint]]) {
+    const el = document.createElement(tag)
+    el.textContent = text
+    link.append(el)
+  }
+  item.append(link)
+  return item
+}
+
+function initFinder() {
+  const form = document.querySelector('[data-finder]')
+  if (!form) return
+  const input = form.querySelector('input')
+  const list = form.querySelector('[data-finder-hits]')
+  const status = form.querySelector('[data-finder-status]')
+  const initialHits = Array.from(list.children)
+  const initialStatus = status.textContent
+  let typing = 0
+
+  const render = () => {
+    const query = input.value.trim()
+    if (!query) {
+      list.replaceChildren(...initialHits)
+      status.textContent = initialStatus
+      return
+    }
+    const found = searchGuides(query)
+    list.replaceChildren(...found.slice(0, 4).map((g, i) => createHit(g, i === 0)))
+    status.textContent = found.length
+      ? `${found.length} de ${guides.length} guías encajan. Pulsa Intro para abrir la primera.`
+      : 'Ninguna guía encaja. Prueba con un lenguaje, como Python, o con «terminal» o «IA».'
+  }
+
+  input.addEventListener('input', () => {
+    clearInterval(typing)
+    render()
   })
+
+  form.addEventListener('submit', (event) => {
+    event.preventDefault()
+    clearInterval(typing)
+    render()
+    const first = input.value.trim() && list.querySelector('a')
+    if (first) window.location.href = first.href
+    else input.focus()
+  })
+
+  // Flechas: igual que el autocompletado de un editor.
+  form.addEventListener('keydown', (event) => {
+    if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return
+    const stops = [input, ...list.querySelectorAll('a')]
+    const at = stops.indexOf(document.activeElement)
+    if (at < 0) return
+    event.preventDefault()
+    const next = at + (event.key === 'ArrowDown' ? 1 : -1)
+    stops[Math.max(0, Math.min(stops.length - 1, next))].focus()
+  })
+
+  document.querySelectorAll('[data-finder-example]').forEach((btn) =>
+    btn.addEventListener('click', () => {
+      const text = btn.textContent
+      clearInterval(typing)
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        input.value = text
+        render()
+        return
+      }
+      let length = 0
+      typing = setInterval(() => {
+        length += 1
+        input.value = text.slice(0, length)
+        if (length >= text.length) {
+          clearInterval(typing)
+          render()
+        }
+      }, 22)
+    })
+  )
 }
 
 function initCopyButtons() {
@@ -50,9 +120,9 @@ function initCopyButtons() {
       try {
         await navigator.clipboard.writeText(text)
         const original = btn.textContent
-        btn.textContent = 'COPIADO'
+        btn.textContent = 'Copiado'
         setTimeout(() => {
-          btn.textContent = original || 'COPIAR'
+          btn.textContent = original || 'Copiar'
         }, 1400)
       } catch {
         // Clipboard unavailable
@@ -248,4 +318,5 @@ function initEditorComparison() {
 
 initModeToggle()
 initCopyButtons()
+initFinder()
 initEditorComparison()

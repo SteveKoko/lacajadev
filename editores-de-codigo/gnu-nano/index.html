@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es" data-mode="paper">
+<html lang="es" data-mode="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -11,100 +11,53 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&amp;family=Martian+Mono:wdth,wght@75..112.5,400..800&amp;display=swap"
       rel="stylesheet"
     />
     <script>
-      try{var m=localStorage.getItem('lacajadev-mode');if(m==='phosphor')document.documentElement.setAttribute('data-mode','phosphor');}catch(e){}
+      (function () {
+        var m
+        try { m = localStorage.getItem('lacajadev-mode') } catch (e) {}
+        if (m === 'phosphor') m = 'dark'
+        if (m === 'paper') m = 'light'
+        if (m !== 'dark' && m !== 'light')
+          m = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        document.documentElement.setAttribute('data-mode', m)
+      })()
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="stylesheet" href="/src/style.css" />
     <script type="module" src="/src/main.js"></script>
   </head>
-  <body class="tone-vermilion">
+  <body class="tone-editores">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
     <header class="masthead">
       <div class="wrap masthead-top">
-        <div class="masthead-meta">
-          <span>EXPEDIENTE 01.F</span>
-          <span aria-hidden="true">·</span>
-          <span>EDITOR DE TERMINAL</span>
-        </div>
-        <div class="masthead-brand-wrap">
-          <a class="masthead-title" href="/">
-            <svg
-              class="brand-mark"
-              width="28"
-              height="28"
-              viewBox="0 0 32 32"
-              aria-hidden="true"
-            >
-              <path
-                class="brand-mark-stroke"
-                d="M11 6V3.2H21V6"
-                fill="none"
-                stroke-width="2.2"
-                stroke-linecap="square"
-              />
-              <rect
-                class="brand-mark-card brand-mark-stroke"
-                x="3"
-                y="6"
-                width="26"
-                height="23"
-                stroke-width="2.2"
-              />
-              <rect
-                class="brand-mark-lid brand-mark-stroke"
-                x="3"
-                y="6"
-                width="26"
-                height="6.2"
-                stroke-width="2.2"
-              />
-              <rect
-                class="brand-mark-card brand-mark-stroke"
-                x="14"
-                y="10.2"
-                width="4"
-                height="3.8"
-                stroke-width="1.8"
-              />
-              <path
-                class="brand-mark-stroke"
-                d="M11.5 18.2L7.8 21.5L11.5 24.8M17.4 17.5L14.6 25.5M20.5 18.2L24.2 21.5L20.5 24.8"
-                fill="none"
-                stroke-width="2"
-                stroke-linecap="square"
-                stroke-linejoin="miter"
-              />
-            </svg>
-            <span>La Caja Dev</span>
-            <span class="rev-tag">REV.26</span>
-          </a>
-        </div>
-        <div class="masthead-right">
-          <nav aria-label="Navegación principal">
-            <ul class="masthead-nav">
-              <li><a href="/editores-de-codigo/">Editores</a></li>
-              <li><a href="/ides/">IDEs</a></li>
-              <li><a href="/herramientas/">Herramientas</a></li>
-            </ul>
-          </nav>
-          <div class="masthead-controls">
-            <button
-              type="button"
-              class="mono-btn"
-              data-mode-toggle
-              aria-pressed="false"
-            >
-              [ FÓSFORO ]
-            </button>
-          </div>
-        </div>
+        <a class="brand" href="/">
+          <svg class="brand-mark" width="34" height="34" viewBox="0 0 32 32" aria-hidden="true">
+            <rect class="brand-box" x="2" y="5" width="28" height="22" rx="6" />
+            <path class="brand-prompt" d="M8.5 11.5 13 16l-4.5 4.5" />
+            <rect class="brand-caret" x="17" y="10.5" width="4.5" height="11" />
+          </svg>
+          <span>La Caja Dev</span>
+        </a>
+        <nav class="masthead-nav" aria-label="Navegación principal">
+          <ul>
+            <li><a class="tone-editores" href="/editores-de-codigo/" aria-current="true">Editores</a></li>
+            <li><a class="tone-ides" href="/ides/">IDEs</a></li>
+            <li><a class="tone-herramientas" href="/herramientas/">Herramientas</a></li>
+            <li><a class="tone-ia" href="/editores-de-codigo/comparativas/">Comparar</a></li>
+          </ul>
+        </nav>
+        <button type="button" class="mode-btn" data-mode-toggle>Modo oscuro</button>
       </div>
     </header>
 
-    <main class="wrap-narrow dossier-wrap">
+    <main id="contenido">
+      <article class="dossier-article">
+        <header class="dossier-header">
+          <div class="wrap dossier-grid">
+            <div class="dossier-intro">
       <nav aria-label="Migas de pan" class="breadcrumbs">
         <a href="/">Inicio</a>
         <span aria-hidden="true">/</span>
@@ -112,13 +65,6 @@
         <span aria-hidden="true">/</span>
         <span aria-current="page">GNU nano</span>
       </nav>
-
-      <article class="dossier-article">
-        <header class="dossier-header">
-          <div class="dossier-meta-bar">
-            <p class="kicker" style="margin: 0">Editor de terminal</p>
-            <span class="entry-tag">FICHA 01.F</span>
-          </div>
           <h1 class="dossier-title">
             GNU nano: cómo editar archivos desde terminal
           </h1>
@@ -128,7 +74,7 @@
             descubrir acciones básicas mientras editas.
           </p>
           <div class="trench-cmd-wrap">
-            <span class="trench-cmd-label">ARRANQUE EN TERMINAL</span>
+            <span class="trench-cmd-label">Arranque en terminal</span>
             <div class="trench-cmd">
               <code>nano archivo.txt</code>
               <button
@@ -136,16 +82,18 @@
                 class="copy-btn"
                 data-copy-cmd="nano archivo.txt"
               >
-                COPIAR
+                Copiar
               </button>
             </div>
+          </div>
+          </div>
+            <div class="dossier-glyph"><span class="glyph" style="--n: 2" aria-hidden="true">^X</span><p>Editor de terminal</p></div>
           </div>
         </header>
 
         <div class="dossier-body">
           <section class="dossier-section" aria-labelledby="primeros-pasos">
             <h2 id="primeros-pasos">
-              <span class="sec-index">01 //</span>
               Primeros pasos con nano
             </h2>
             <p>
@@ -158,7 +106,6 @@
 
           <section class="dossier-section" aria-labelledby="comparar">
             <h2 id="comparar">
-              <span class="sec-index">02 //</span>
               Nano frente a Vim
             </h2>
             <p>
@@ -194,7 +141,6 @@
             <a href="/privacidad/">Privacidad</a>
             <a href="/cookies/">Cookies</a>
           </nav>
-          <span class="footer-stamp">EXPEDIENTE 01.F · GNU NANO</span>
         </div>
       </div>
     </footer>

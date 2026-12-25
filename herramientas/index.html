@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es" data-mode="paper">
+<html lang="es" data-mode="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -11,126 +11,62 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&amp;family=Martian+Mono:wdth,wght@75..112.5,400..800&amp;display=swap"
       rel="stylesheet"
     />
     <script>
-      try{var m=localStorage.getItem('lacajadev-mode');if(m==='phosphor')document.documentElement.setAttribute('data-mode','phosphor');}catch(e){}
+      (function () {
+        var m
+        try { m = localStorage.getItem('lacajadev-mode') } catch (e) {}
+        if (m === 'phosphor') m = 'dark'
+        if (m === 'paper') m = 'light'
+        if (m !== 'dark' && m !== 'light')
+          m = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        document.documentElement.setAttribute('data-mode', m)
+      })()
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="stylesheet" href="/src/style.css" />
     <script type="module" src="/src/main.js"></script>
   </head>
-  <body class="tone-pine">
+  <body class="tone-herramientas">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
     <header class="masthead">
       <div class="wrap masthead-top">
-        <div class="masthead-meta">
-          <span>CAPÍTULO 03</span>
-          <span aria-hidden="true">·</span>
-          <span>FLUJO DE TRABAJO</span>
-        </div>
-        <div class="masthead-brand-wrap">
-          <a class="masthead-title" href="/">
-            <svg
-              class="brand-mark"
-              width="28"
-              height="28"
-              viewBox="0 0 32 32"
-              aria-hidden="true"
-            >
-              <path
-                class="brand-mark-stroke"
-                d="M11 6V3.2H21V6"
-                fill="none"
-                stroke-width="2.2"
-                stroke-linecap="square"
-              />
-              <rect
-                class="brand-mark-card brand-mark-stroke"
-                x="3"
-                y="6"
-                width="26"
-                height="23"
-                stroke-width="2.2"
-              />
-              <rect
-                class="brand-mark-lid brand-mark-stroke"
-                x="3"
-                y="6"
-                width="26"
-                height="6.2"
-                stroke-width="2.2"
-              />
-              <rect
-                class="brand-mark-card brand-mark-stroke"
-                x="14"
-                y="10.2"
-                width="4"
-                height="3.8"
-                stroke-width="1.8"
-              />
-              <path
-                class="brand-mark-stroke"
-                d="M11.5 18.2L7.8 21.5L11.5 24.8M17.4 17.5L14.6 25.5M20.5 18.2L24.2 21.5L20.5 24.8"
-                fill="none"
-                stroke-width="2"
-                stroke-linecap="square"
-                stroke-linejoin="miter"
-              />
-            </svg>
-            <span>La Caja Dev</span>
-            <span class="rev-tag">REV.26</span>
-          </a>
-        </div>
-        <div class="masthead-right">
-          <nav aria-label="Navegación principal">
-            <ul class="masthead-nav">
-              <li><a href="/editores-de-codigo/">Editores</a></li>
-              <li><a href="/ides/">IDEs</a></li>
-              <li>
-                <a href="/herramientas/" aria-current="page">Herramientas</a>
-              </li>
-            </ul>
-          </nav>
-          <div class="masthead-controls">
-            <button
-              type="button"
-              class="mono-btn"
-              data-mode-toggle
-              aria-pressed="false"
-            >
-              [ FÓSFORO ]
-            </button>
-          </div>
-        </div>
-      </div>
-      <div class="ticker" aria-hidden="true">
-        <div class="ticker-track">
-          <span class="ticker-item"><span class="ticker-dot"></span>03.A INTELIGENCIA ARTIFICIAL · 03.B GIT · 03.C HOSTING Y DESPLIEGUE</span>
-          <span class="ticker-item"><span class="ticker-dot"></span>GITHUB COPILOT · CLAUDE CODE · OLLAMA · CONTROL DE VERSIONES</span>
-          <span class="ticker-item"><span class="ticker-dot"></span>03.A INTELIGENCIA ARTIFICIAL · 03.B GIT · 03.C HOSTING Y DESPLIEGUE</span>
-          <span class="ticker-item"><span class="ticker-dot"></span>GITHUB COPILOT · CLAUDE CODE · OLLAMA · CONTROL DE VERSIONES</span>
-        </div>
+        <a class="brand" href="/">
+          <svg class="brand-mark" width="34" height="34" viewBox="0 0 32 32" aria-hidden="true">
+            <rect class="brand-box" x="2" y="5" width="28" height="22" rx="6" />
+            <path class="brand-prompt" d="M8.5 11.5 13 16l-4.5 4.5" />
+            <rect class="brand-caret" x="17" y="10.5" width="4.5" height="11" />
+          </svg>
+          <span>La Caja Dev</span>
+        </a>
+        <nav class="masthead-nav" aria-label="Navegación principal">
+          <ul>
+            <li><a class="tone-editores" href="/editores-de-codigo/">Editores</a></li>
+            <li><a class="tone-ides" href="/ides/">IDEs</a></li>
+            <li><a class="tone-herramientas" href="/herramientas/" aria-current="page">Herramientas</a></li>
+            <li><a class="tone-ia" href="/editores-de-codigo/comparativas/">Comparar</a></li>
+          </ul>
+        </nav>
+        <button type="button" class="mode-btn" data-mode-toggle>Modo oscuro</button>
       </div>
     </header>
 
-    <main>
-      <div class="wrap">
+    <main id="contenido">
+      
+
+      <article>
+        <header class="chapter-hero">
+          <div class="wrap">
         <nav aria-label="Migas de pan" class="breadcrumbs">
           <a href="/">Inicio</a>
           <span aria-hidden="true">/</span>
           <span aria-current="page">Herramientas</span>
         </nav>
-      </div>
-
-      <article>
-        <header class="chapter-hero">
+          </div>
           <div class="wrap chapter-grid">
             <div class="chapter-main">
-              <div class="chapter-num-row">
-                <span class="chapter-num" aria-hidden="true">03</span>
-                <p class="kicker" style="margin: 0">Flujo de trabajo</p>
-              </div>
               <h1 class="chapter-title">
                 Herramientas para <em>desarrollar</em> software
               </h1>
@@ -142,32 +78,13 @@
               </p>
             </div>
 
-            <figure class="chapter-aside blueprint-frame" style="margin: 0">
-              <svg
-                class="blueprint-art"
-                viewBox="0 0 360 220"
-                role="img"
-                aria-label="Diagrama de flujo entre asistencia IA, control de versiones Git y despliegue en hosting"
-              >
-                <rect class="svg-bg" x="0" y="0" width="360" height="220" />
-                <path class="svg-grid" stroke-width="1" d="M0 40H360 M0 80H360 M0 120H360 M0 160H360 M0 200H360 M40 0V220 M80 0V220 M120 0V220 M160 0V220 M200 0V220 M240 0V220 M280 0V220 M320 0V220" />
-                <rect class="svg-card svg-ink" stroke-width="2" x="26" y="64" width="88" height="92" />
-                <rect class="svg-card svg-ink" stroke-width="2" x="136" y="64" width="88" height="92" />
-                <rect class="svg-card svg-ink" stroke-width="2" x="246" y="64" width="88" height="92" />
-                <rect class="svg-pine" x="26" y="64" width="88" height="7" />
-                <rect class="svg-pine" x="136" y="64" width="88" height="7" />
-                <rect class="svg-pine" x="246" y="64" width="88" height="7" />
-                <text class="svg-ink-fill" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" x="40" y="98">03.A IA</text>
-                <text class="svg-ink-fill" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" x="148" y="98">03.B GIT</text>
-                <text class="svg-ink-fill" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" x="256" y="98">03.C WEB</text>
-                <line class="svg-ink" stroke-width="2" x1="114" y1="110" x2="136" y2="110" />
-                <line class="svg-ink" stroke-width="2" x1="224" y1="110" x2="246" y2="110" />
-              </svg>
-              <figcaption class="blueprint-caption">
-                <span>FIG. 03 // PIPELINE BÁSICO</span>
-                <span>03 BLOQUES</span>
-              </figcaption>
-            </figure>
+            <div class="chapter-aside collage" aria-hidden="true">
+              <span class="tone-ia">// …</span>
+              <span class="tone-ia">/init</span>
+              <span class="tone-ia">run</span>
+              <span class="tone-git">git add</span>
+              <span class="tone-herramientas">https://</span>
+            </div>
           </div>
         </header>
 
@@ -175,15 +92,14 @@
           <div class="wrap">
             <div class="band-head">
               <h2 class="band-title">Categorías de herramientas</h2>
-              <span class="band-code">SECCIÓN 03.A — 03.C</span>
             </div>
 
             <div class="mosaic-grid">
-              <article class="entry-card is-interactive span-7 tone-plum">
+              <article class="entry-card is-interactive span-7 tone-ia">
                 <div>
                   <div class="entry-head">
-                    <span class="entry-code">03.A // ASISTENCIA</span>
-                    <span class="entry-tag">3 GUÍAS</span>
+                    <span class="glyph" style="--n: 6" aria-hidden="true">prompt</span>
+                    <span class="entry-tag">3 guías</span>
                   </div>
                   <h2 class="entry-name">
                     <a href="/herramientas/ia/">Inteligencia artificial</a>
@@ -204,11 +120,11 @@
                 </div>
               </article>
 
-              <article class="entry-card is-interactive span-5 tone-ochre">
+              <article class="entry-card is-interactive span-5 tone-git">
                 <div>
                   <div class="entry-head">
-                    <span class="entry-code">03.B // VERSIONADO</span>
-                    <span class="entry-tag">CONCEPTOS</span>
+                    <span class="glyph" style="--n: 7" aria-hidden="true">git add</span>
+                    <span class="entry-tag">Conceptos</span>
                   </div>
                   <h2 class="entry-name">
                     <a href="/herramientas/git/">Git: qué es y cómo funciona</a>
@@ -224,20 +140,10 @@
                 </div>
               </article>
 
-              <article class="entry-card is-interactive span-12 tone-pine">
+              <article class="entry-card is-interactive span-12 tone-herramientas">
                 <div class="mosaic-horizontal">
-                  <div style="border: 1.5px solid var(--rule); background: var(--paper-alt); padding: 1rem;">
-                    <span class="entry-code">03.C // PUBLICACIÓN</span>
-                    <p class="entry-verdict" style="margin-top: 0.45rem">
-                      “Prepara repositorio, compilación, dominio y registros
-                      antes de publicar.”
-                    </p>
-                  </div>
+                  <div class="entry-head"><span class="glyph" style="--n: 8" aria-hidden="true">https://</span><span class="entry-tag">Guía general</span></div>
                   <div class="mosaic-horizontal-content">
-                    <div class="entry-head">
-                      <span class="entry-code">DESPLIEGUE WEB</span>
-                      <span class="entry-tag">GUÍA GENERAL</span>
-                    </div>
                     <h2 class="entry-name">
                       <a href="/herramientas/hosting/">
                         Hosting: dónde y cómo desplegar
@@ -246,7 +152,11 @@
                     <p class="entry-body">
                       Conoce los pasos generales para publicar una web.
                     </p>
-                    <div class="entry-foot">
+                    <p class="entry-verdict">
+                      “Prepara repositorio, compilación, dominio y registros
+                      antes de publicar.”
+                    </p>
+                  <div class="entry-foot">
                       <a class="entry-action" href="/herramientas/hosting/">
                         Explorar hosting <span aria-hidden="true">→</span>
                       </a>
@@ -272,7 +182,6 @@
             <a href="/privacidad/">Privacidad</a>
             <a href="/cookies/">Cookies</a>
           </nav>
-          <span class="footer-stamp">LA CAJA DEV · CAPÍTULO 03</span>
         </div>
       </div>
     </footer>
