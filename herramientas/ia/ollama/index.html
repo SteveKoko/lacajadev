@@ -73,9 +73,10 @@
             Ollama: guía para ejecutar modelos localmente
           </h1>
           <p class="dossier-lead">
-            Ollama permite descargar y ejecutar modelos de lenguaje en un equipo
-            compatible. El rendimiento depende del modelo, el hardware
-            disponible y la configuración local.
+            Ollama es una herramienta para descargar y ejecutar modelos de
+            lenguaje abiertos en tu propio equipo. Se usa desde una aplicación
+            de escritorio, el terminal o una API, y también da acceso a modelos
+            en la nube.
           </p>
           <div class="trench-cmd-wrap">
             <span class="trench-cmd-label">Comando de consulta local</span>
@@ -96,6 +97,173 @@
         </header>
 
         <div class="dossier-body">
+          <section class="dossier-section" aria-labelledby="que-es">
+            <h2 id="que-es">
+              Qué es Ollama
+            </h2>
+            <p>
+              Simplifica una tarea que antes era compleja: con una orden
+              descarga el modelo, lo prepara para tu hardware y abre una
+              conversación. Los modelos locales no necesitan conexión una vez
+              descargados.
+            </p>
+            <p>
+              No es un modelo, sino el programa que los ejecuta. En su
+              biblioteca encontrarás familias como Gemma o gpt-oss, cada una con
+              su tamaño, sus capacidades y su licencia.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="aspecto">
+            <h2 id="aspecto">
+              Así se ve Ollama
+            </h2>
+            <figure class="tool-shot">
+              <a href="/img/capturas/ollama.webp" aria-label="Ampliar la captura de Ollama">
+                <img
+                  src="/img/capturas/ollama.webp"
+                  alt="Aplicación de escritorio de Ollama con un cuadro de chat y el selector de modelo"
+                  width="1600"
+                  height="1163"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <figcaption>
+                La aplicación de escritorio de Ollama, con el cuadro de chat y el selector de modelo.
+                <small>
+                  Imagen: <a class="editorial-link" href="https://ollama.com/blog/new-app" target="_blank" rel="noopener">Ollama</a>.
+                </small>
+              </figcaption>
+            </figure>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="para-que-sirve">
+            <h2 id="para-que-sirve">
+              Qué puedes hacer
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <strong>Modelos locales:</strong> descarga, ejecuta y elimina
+                modelos desde el terminal.
+              </li>
+              <li>
+                <strong>Aplicación de escritorio:</strong> conversa y elige el
+                modelo sin escribir comandos.
+              </li>
+              <li>
+                <strong>API local:</strong> tus programas pueden consultar los
+                modelos en <code>http://localhost:11434</code>.
+              </li>
+              <li>
+                <strong>Compatibilidad:</strong> ofrece interfaces compatibles
+                con las de OpenAI y Anthropic.
+              </li>
+              <li>
+                <strong>Agentes de código:</strong> conecta herramientas como
+                Claude Code, Codex u OpenCode con <code>ollama launch</code>.
+              </li>
+              <li>
+                <strong>Modelos en la nube:</strong> ejecuta modelos grandes sin
+                una tarjeta gráfica potente, con una cuenta y pago por uso.
+              </li>
+            </ul>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="datos">
+            <h2 id="datos">
+              Datos básicos
+            </h2>
+            <dl class="tech-dl">
+              <div class="tech-dl-item">
+                <dt>Sistemas</dt>
+                <dd>
+                  Windows 10 (22H2) o posterior, macOS 14 o posterior y Linux
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Precio</dt>
+                <dd>
+                  Los modelos locales son gratis. Los de la nube se pagan por
+                  uso o con planes desde 20 USD al mes
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Espacio</dt>
+                <dd>
+                  Al menos 4 GB para el programa en Windows. Los modelos pueden
+                  ocupar de decenas a cientos de GB
+                </dd>
+              </div>
+            </dl>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="empezar">
+            <h2 id="empezar">
+              Cómo empezar
+            </h2>
+            <ol class="tech-steps">
+              <li>
+                Descárgalo desde <a class="editorial-link"
+                href="https://ollama.com/download" target="_blank" rel="noopener">ollama.com</a> e instálalo.
+              </li>
+              <li>
+                Elige en la <a class="editorial-link"
+                href="https://ollama.com/library" target="_blank" rel="noopener">biblioteca</a> un modelo que
+                quepa en la memoria de tu equipo.
+              </li>
+              <li>
+                Ejecuta, por ejemplo, <code>ollama run gemma4</code>. La primera
+                vez se descargará el modelo.
+              </li>
+              <li>
+                Escribe tu pregunta. Para salir, usa <code>/bye</code>.
+              </li>
+              <li>
+                Consulta los modelos instalados con <code>ollama list</code> y
+                elimina los que no uses con <code>ollama rm</code> y su nombre.
+              </li>
+            </ol>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="valoracion">
+            <h2 id="valoracion">
+              Ventajas y límites
+            </h2>
+            <div class="pros-cons">
+              <div class="tech-dl-item">
+                <h3>A favor</h3>
+                <ul class="tech-list">
+                  <li>
+                    Con un modelo local, tus consultas se procesan en tu equipo.
+                  </li>
+                  <li>
+                    No hay coste por uso en los modelos locales.
+                  </li>
+                  <li>
+                    Es sencillo integrarlo en aplicaciones propias.
+                  </li>
+                </ul>
+              </div>
+              <div class="tech-dl-item">
+                <h3>Ten en cuenta</h3>
+                <ul class="tech-list">
+                  <li>
+                    El rendimiento depende de la memoria y de la tarjeta gráfica.
+                  </li>
+                  <li>
+                    Los modelos pequeños suelen dar peores resultados que los
+                    grandes servicios en la nube.
+                  </li>
+                  <li>
+                    Los modelos en la nube sí envían tus datos a Ollama: comprueba
+                    cuál estás usando.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
           <section class="dossier-section" aria-labelledby="requisitos">
             <h2 id="requisitos">
               Requisitos y privacidad
@@ -122,6 +290,39 @@
               <a class="editorial-link" href="/herramientas/ia/claude-code/">
                 Claude Code </a
               >.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="fuentes">
+            <h2 id="fuentes">
+              Fuentes
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <a class="editorial-link"
+                href="https://docs.ollama.com/" target="_blank" rel="noopener">Documentación de Ollama</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://docs.ollama.com/windows" target="_blank" rel="noopener">Requisitos en Windows</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://docs.ollama.com/macos" target="_blank" rel="noopener">Requisitos en macOS</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://docs.ollama.com/cloud" target="_blank" rel="noopener">Modelos en la nube</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://ollama.com/pricing" target="_blank" rel="noopener">Precios</a>
+              </li>
+            </ul>
+            <p class="reviewed">
+              Datos revisados el <time datetime="2026-12-25">25 de diciembre de
+              2026</time>. Los precios y requisitos pueden cambiar: confírmalos
+              en la web oficial.
             </p>
           </section>
         </div>

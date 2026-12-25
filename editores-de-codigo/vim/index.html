@@ -67,9 +67,10 @@
       </nav>
           <h1 class="dossier-title">Vim: cómo funciona este editor</h1>
           <p class="dossier-lead">
-            Vim es un editor de texto que organiza la edición mediante modos.
-            Este enfoque permite realizar acciones desde el teclado y requiere
-            aprender comandos y movimientos específicos.
+            Vim es un editor de texto libre que se maneja con el teclado y
+            funciona dentro del terminal. Es una versión mejorada de vi, el
+            editor clásico de Unix, y está pensado para editar con muy pocas
+            pulsaciones.
           </p>
           <div class="trench-cmd-wrap">
             <span class="trench-cmd-label">Arranque en terminal</span>
@@ -90,15 +91,171 @@
         </header>
 
         <div class="dossier-body">
-          <section class="dossier-section" aria-labelledby="modos">
-            <h2 id="modos">
-              La edición modal
+          <section class="dossier-section" aria-labelledby="que-es">
+            <h2 id="que-es">
+              Qué es Vim
             </h2>
             <p>
-              En lugar de tratar cada tecla como texto, Vim cambia entre modos
-              para insertar, navegar o ejecutar órdenes. Aprender primero las
-              operaciones básicas ayuda a entender su modelo de edición.
+              Su rasgo principal es la edición modal: las mismas teclas hacen
+              cosas distintas según el modo en el que estés. Así puedes moverte,
+              borrar o copiar sin usar el ratón ni combinaciones largas.
             </p>
+            <p>
+              Vim, o una versión de vi, está presente en la mayoría de sistemas
+              Unix. Por eso resulta útil conocerlo aunque no sea tu editor
+              principal: te sacará de apuros al entrar en un servidor remoto.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="aspecto">
+            <h2 id="aspecto">
+              Así se ve Vim
+            </h2>
+            <figure class="tool-shot">
+              <a href="/img/capturas/vim.webp" aria-label="Ampliar la captura de Vim">
+                <img
+                  src="/img/capturas/vim.webp"
+                  alt="Vim en un terminal con la pantalla dividida en varias ventanas de código C"
+                  width="1236"
+                  height="735"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <figcaption>
+                Vim en el terminal, con la pantalla dividida para ver varios archivos de código C a la vez.
+                <small>
+                  Imagen: <a class="editorial-link" href="https://commons.wikimedia.org/wiki/File:Vim-(logiciel)-console.png" target="_blank" rel="noopener">Iketsi, Wikimedia Commons</a>
+                  (<a class="editorial-link" href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener">GPL</a>).
+                </small>
+              </figcaption>
+            </figure>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="para-que-sirve">
+            <h2 id="para-que-sirve">
+              Qué puedes hacer
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <strong>Modo normal:</strong> es el modo inicial. Sirve para
+                moverse y dar órdenes, como <code>dd</code> para borrar una
+                línea.
+              </li>
+              <li>
+                <strong>Modo inserción:</strong> se activa con <code>i</code> y
+                permite escribir texto. Con <code>Esc</code> vuelves al modo
+                normal.
+              </li>
+              <li>
+                <strong>Modo visual:</strong> se activa con <code>v</code> y
+                permite seleccionar texto.
+              </li>
+              <li>
+                <strong>Órdenes:</strong> empiezan por <code>:</code>, como
+                <code>:w</code> para guardar o <code>:q</code> para salir.
+              </li>
+              <li>
+                <strong>Deshacer persistente:</strong> guarda un árbol de
+                cambios con varios niveles.
+              </li>
+              <li>
+                <strong>Complementos:</strong> se amplía con scripts y reconoce
+                cientos de lenguajes y formatos.
+              </li>
+            </ul>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="datos">
+            <h2 id="datos">
+              Datos básicos
+            </h2>
+            <dl class="tech-dl">
+              <div class="tech-dl-item">
+                <dt>Sistemas</dt>
+                <dd>
+                  Linux, macOS, Windows y otros sistemas Unix
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Precio</dt>
+                <dd>
+                  Gratis. Sus autores animan a donar para ayudar a niños de
+                  Uganda
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Licencia</dt>
+                <dd>
+                  Licencia Vim, compatible con la GPL
+                </dd>
+              </div>
+            </dl>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="empezar">
+            <h2 id="empezar">
+              Cómo empezar
+            </h2>
+            <ol class="tech-steps">
+              <li>
+                Comprueba si ya lo tienes con <code>vim --version</code>. En
+                Debian y Ubuntu se instala con <code>sudo apt install
+                vim</code>.
+              </li>
+              <li>
+                Ejecuta <code>vimtutor</code>, un tutorial interactivo incluido
+                con el programa.
+              </li>
+              <li>
+                Abre un archivo con <code>vim archivo.txt</code>, pulsa
+                <code>i</code>, escribe y vuelve al modo normal con
+                <code>Esc</code>.
+              </li>
+              <li>
+                Guarda y sal con <code>:wq</code>. Para salir sin guardar,
+                escribe <code>:q!</code>.
+              </li>
+            </ol>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="valoracion">
+            <h2 id="valoracion">
+              Ventajas y límites
+            </h2>
+            <div class="pros-cons">
+              <div class="tech-dl-item">
+                <h3>A favor</h3>
+                <ul class="tech-list">
+                  <li>
+                    Es muy rápido de manejar cuando dominas sus órdenes.
+                  </li>
+                  <li>
+                    Está disponible en casi cualquier servidor.
+                  </li>
+                  <li>
+                    Consume muy pocos recursos.
+                  </li>
+                </ul>
+              </div>
+              <div class="tech-dl-item">
+                <h3>Ten en cuenta</h3>
+                <ul class="tech-list">
+                  <li>
+                    La curva de aprendizaje es pronunciada: los primeros días irás
+                    más lento.
+                  </li>
+                  <li>
+                    Convertirlo en un entorno completo exige configurar
+                    complementos.
+                  </li>
+                  <li>
+                    No es un procesador de textos ni muestra el formato final de un
+                    documento.
+                  </li>
+                </ul>
+              </div>
+            </div>
           </section>
 
           <section class="dossier-section" aria-labelledby="alternativas">
@@ -111,6 +268,27 @@
               Para un editor de terminal con una curva de entrada más directa,
               consulta
               <a class="editorial-link" href="/editores-de-codigo/gnu-nano/">GNU nano</a>.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="fuentes">
+            <h2 id="fuentes">
+              Fuentes
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <a class="editorial-link"
+                href="https://www.vim.org/about.php" target="_blank" rel="noopener">Acerca de Vim</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://www.vim.org/download.php" target="_blank" rel="noopener">Descargas de Vim</a>
+              </li>
+            </ul>
+            <p class="reviewed">
+              Datos revisados el <time datetime="2026-12-25">25 de diciembre de
+              2026</time>. Los precios y requisitos pueden cambiar: confírmalos
+              en la web oficial.
             </p>
           </section>
         </div>

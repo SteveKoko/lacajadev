@@ -71,10 +71,10 @@
             Claude Code: guía para trabajar con código
           </h1>
           <p class="dossier-lead">
-            Claude Code es una herramienta de Anthropic para asistir en tareas
-            de programación. Antes de darle acceso a un repositorio, comprende
-            qué archivos puede leer o modificar y qué acciones requieren
-            aprobación.
+            Claude Code es un agente de programación de Anthropic. Lee tu
+            proyecto, edita archivos y ejecuta comandos a partir de
+            instrucciones en lenguaje natural, desde el terminal, el editor, el
+            escritorio o el navegador.
           </p>
           </div>
             <div class="dossier-glyph"><span class="glyph" style="--n: 5" aria-hidden="true">/init</span><p>Asistente de programación</p></div>
@@ -82,6 +82,174 @@
         </header>
 
         <div class="dossier-body">
+          <section class="dossier-section" aria-labelledby="que-es">
+            <h2 id="que-es">
+              Qué es Claude Code
+            </h2>
+            <p>
+              En lugar de limitarse a sugerir la siguiente línea, trabaja por
+              objetivos. Le describes un cambio o un error, busca los archivos
+              relacionados, aplica la solución y puede ejecutar las pruebas para
+              comprobarla.
+            </p>
+            <p>
+              En el modo manual pide permiso antes de modificar archivos y de
+              ejecutar la mayoría de comandos. Puedes ajustar esas reglas, pero
+              conviene entenderlas antes de darle más autonomía.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="aspecto">
+            <h2 id="aspecto">
+              Así se ve Claude Code
+            </h2>
+            <figure class="tool-shot">
+              <a href="/img/capturas/claude-code.webp" aria-label="Ampliar la captura de Claude Code">
+                <img
+                  src="/img/capturas/claude-code.webp"
+                  alt="Claude Code en un terminal planificando cómo mejorar la cobertura de pruebas de un proyecto"
+                  width="1552"
+                  height="992"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <figcaption>
+                Claude Code 2.0 en el terminal, empezando a revisar las pruebas de un proyecto.
+                <small>
+                  Imagen: <a class="editorial-link" href="https://github.com/anthropics/claude-code" target="_blank" rel="noopener">Anthropic, repositorio de Claude Code</a>.
+                </small>
+              </figcaption>
+            </figure>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="para-que-sirve">
+            <h2 id="para-que-sirve">
+              Qué puedes hacer
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <strong>Entender un proyecto:</strong> explica la estructura y
+                localiza dónde se hace cada cosa.
+              </li>
+              <li>
+                <strong>Crear y corregir:</strong> desarrolla funciones y busca
+                la causa de un error en varios archivos.
+              </li>
+              <li>
+                <strong>Tareas pesadas:</strong> escribe pruebas, actualiza
+                dependencias o resuelve conflictos.
+              </li>
+              <li>
+                <strong>Trabajo con Git:</strong> prepara commits y pull
+                requests.
+              </li>
+              <li>
+                <strong>Instrucciones del proyecto:</strong> el archivo
+                <code>CLAUDE.md</code> guarda normas y contexto que lee en cada
+                sesión.
+              </li>
+              <li>
+                <strong>Conexiones:</strong> se comunica con herramientas
+                externas mediante MCP.
+              </li>
+            </ul>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="datos">
+            <h2 id="datos">
+              Datos básicos
+            </h2>
+            <dl class="tech-dl">
+              <div class="tech-dl-item">
+                <dt>Sistemas</dt>
+                <dd>
+                  macOS 13 o posterior, Windows 10 (1809) o posterior y Linux
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Precio</dt>
+                <dd>
+                  Requiere una suscripción de pago a Claude, una cuenta de
+                  Claude Console con pago por uso o un proveedor de nube
+                  compatible
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Requisitos</dt>
+                <dd>
+                  4 GB de RAM y conexión a internet
+                </dd>
+              </div>
+            </dl>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="empezar">
+            <h2 id="empezar">
+              Cómo empezar
+            </h2>
+            <ol class="tech-steps">
+              <li>
+                En Windows, instálalo con <code>winget install
+                Anthropic.ClaudeCode</code>. Para macOS y Linux, sigue la <a
+                class="editorial-link"
+                href="https://code.claude.com/docs/en/setup" target="_blank" rel="noopener">guía de
+                instalación</a>.
+              </li>
+              <li>
+                Abre un terminal en la carpeta de tu proyecto y ejecuta
+                <code>claude</code>.
+              </li>
+              <li>
+                Inicia sesión y pídele que te explique el proyecto.
+              </li>
+              <li>
+                Usa <code>/init</code> para generar un <code>CLAUDE.md</code>
+                inicial y revísalo.
+              </li>
+              <li>
+                Encárgale un cambio pequeño y comprueba las diferencias antes de
+                guardarlo.
+              </li>
+            </ol>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="valoracion">
+            <h2 id="valoracion">
+              Ventajas y límites
+            </h2>
+            <div class="pros-cons">
+              <div class="tech-dl-item">
+                <h3>A favor</h3>
+                <ul class="tech-list">
+                  <li>
+                    Puede completar tareas que afectan a varios archivos.
+                  </li>
+                  <li>
+                    Funciona en el terminal, VS Code, JetBrains, escritorio y web.
+                  </li>
+                  <li>
+                    Los permisos permiten controlar qué puede hacer.
+                  </li>
+                </ul>
+              </div>
+              <div class="tech-dl-item">
+                <h3>Ten en cuenta</h3>
+                <ul class="tech-list">
+                  <li>
+                    No tiene un plan gratuito para el uso habitual.
+                  </li>
+                  <li>
+                    Puede equivocarse: revisa los cambios y ejecuta las pruebas.
+                  </li>
+                  <li>
+                    El código que consulta se procesa en servicios externos.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
           <section class="dossier-section" aria-labelledby="flujo">
             <h2 id="flujo">
               Un flujo de trabajo controlado
@@ -107,6 +275,33 @@
               <a class="editorial-link" href="/herramientas/ia/ollama/">
                 Ollama para ejecutar modelos localmente </a
               >.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="fuentes">
+            <h2 id="fuentes">
+              Fuentes
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <a class="editorial-link"
+                href="https://code.claude.com/docs/en/overview" target="_blank" rel="noopener">Documentación de
+                Claude Code</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://code.claude.com/docs/en/setup" target="_blank" rel="noopener">Instalación y
+                requisitos</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://code.claude.com/docs/en/permissions" target="_blank" rel="noopener">Permisos</a>
+              </li>
+            </ul>
+            <p class="reviewed">
+              Datos revisados el <time datetime="2026-12-25">25 de diciembre de
+              2026</time>. Los precios y requisitos pueden cambiar: confírmalos
+              en la web oficial.
             </p>
           </section>
         </div>

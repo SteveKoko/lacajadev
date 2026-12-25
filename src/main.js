@@ -131,6 +131,44 @@ function initCopyButtons() {
   })
 }
 
+// Visor de capturas: amplía la imagen sobre la página, sin cambiar de ruta.
+// Sin JavaScript, el enlace sigue abriendo el archivo de la imagen.
+function initLightbox() {
+  const links = document.querySelectorAll('.tool-shot > a')
+  if (!links.length) return
+
+  const dialog = document.createElement('dialog')
+  dialog.className = 'lightbox'
+  const close = document.createElement('button')
+  close.type = 'button'
+  close.className = 'lightbox-close'
+  close.setAttribute('aria-label', 'Cerrar imagen')
+  close.textContent = '×'
+  const image = document.createElement('img')
+  dialog.append(close, image)
+  document.body.append(dialog)
+
+  links.forEach((link) =>
+    link.addEventListener('click', (event) => {
+      // Ctrl, Mayús o Cmd + clic conservan su función del navegador.
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+      event.preventDefault()
+      const thumb = link.querySelector('img')
+      image.src = link.href
+      image.alt = thumb.alt
+      image.width = thumb.getAttribute('width')
+      image.height = thumb.getAttribute('height')
+      dialog.setAttribute('aria-label', thumb.alt)
+      dialog.showModal()
+    })
+  )
+
+  // La X y el fondo cierran; Escape ya lo gestiona <dialog>.
+  dialog.addEventListener('click', (event) => {
+    if (event.target !== image) dialog.close()
+  })
+}
+
 const compareEditors = [
   {
     id: 'vscode',
@@ -318,5 +356,6 @@ function initEditorComparison() {
 
 initModeToggle()
 initCopyButtons()
+initLightbox()
 initFinder()
 initEditorComparison()

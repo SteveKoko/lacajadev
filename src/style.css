@@ -591,6 +591,21 @@ main:has(> .versus) + .editorial-footer { margin-top: 0; }
 .dossier-section p { margin: 0; max-width: 68ch; }
 .dossier-section p + p { margin-top: 0.9rem; }
 
+.tool-shot { margin: 0; }
+.tool-shot > a { display: block; cursor: zoom-in; width: fit-content; max-width: 100%; }
+.tool-shot img { display: block; width: auto; max-width: 100%; height: auto; max-height: 80vh; border: 2px solid var(--line); border-radius: 18px; }
+.tool-shot figcaption { margin-top: 0.9rem; max-width: 68ch; }
+.tool-shot small { display: block; margin-top: 0.3rem; font-size: 0.9rem; color: var(--muted); }
+.tool-shot small .editorial-link { overflow-wrap: anywhere; }
+
+.lightbox { width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 4.5rem 1.25rem 1.25rem; border: 0; background: transparent; }
+.lightbox[open] { display: grid; place-items: center; }
+.lightbox::backdrop { background: rgb(14 8 28 / 0.92); }
+.lightbox img { width: auto; height: auto; max-width: 100%; max-height: calc(100dvh - 5.75rem); border-radius: 12px; }
+.lightbox-close { position: fixed; top: 0.9rem; right: 1.25rem; width: 48px; height: 48px; border: 0; border-radius: 12px; background: #fff; color: #1b1033; font-size: 1.9rem; line-height: 1; cursor: pointer; }
+.lightbox-close:hover { background: #ff5c9a; }
+html:has(.lightbox[open]) { overflow: hidden; }
+
 .editorial-link { font-weight: 650; text-decoration-line: underline; text-decoration-color: var(--caret); text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .editorial-link:hover { background: var(--field); color: var(--on-field); }
 
@@ -602,6 +617,15 @@ main:has(> .versus) + .editorial-footer { margin-top: 0; }
 .tech-dl-item { padding: 1.2rem; border-radius: 18px; background: var(--card); }
 .tech-dl-item dt { font: 750 1.05rem/1.3 var(--font-mono); font-stretch: 75%; letter-spacing: -0.04em; margin-bottom: 0.5rem; }
 .tech-dl-item dd { margin: 0; font-size: 1rem; line-height: 1.5; }
+
+.tech-steps { margin: 0; padding: 0; list-style: none; counter-reset: paso; display: grid; gap: 0.8rem; max-width: 68ch; }
+.tech-steps li { position: relative; padding-left: 2.6rem; counter-increment: paso; }
+.tech-steps li::before { content: counter(paso); position: absolute; left: 0; top: 0; width: 1.8rem; border-radius: 8px; background: var(--field); color: var(--on-field); text-align: center; font: 800 0.9rem/1.8rem var(--font-mono); }
+.dossier-section .tech-list { max-width: 68ch; }
+.dossier-section code { padding: 0.1em 0.35em; border-radius: 6px; background: var(--card); font: 600 0.88em/1.4 var(--font-mono); font-stretch: 75%; letter-spacing: -0.03em; overflow-wrap: anywhere; }
+.pros-cons { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.pros-cons h3 { margin: 0; font: 750 1.05rem/1.3 var(--font-mono); font-stretch: 75%; letter-spacing: -0.04em; }
+.dossier-section .reviewed { margin-top: 1rem; font-size: 0.95rem; color: var(--muted); }
 
 .trench-cmd-wrap { margin-top: 1.5rem; max-width: 560px; }
 .trench-cmd-label { display: block; margin-bottom: 0.4rem; font-weight: 650; }
@@ -676,7 +700,7 @@ main:has(> .versus) + .editorial-footer { margin-top: 0; }
   .span-7, .span-5, .span-4, .span-3 { grid-column: span 6; }
   .chapter-grid { grid-template-columns: 1fr; gap: 1.8rem; }
   .collage span { padding: 0.8rem; font-size: 1.15rem; }
-  .tech-dl { grid-template-columns: 1fr; }
+  .tech-dl, .pros-cons { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 760px) {

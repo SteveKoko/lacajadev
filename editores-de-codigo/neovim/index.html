@@ -67,10 +67,9 @@
       </nav>
           <h1 class="dossier-title">Neovim: guía para conocer el editor</h1>
           <p class="dossier-lead">
-            Neovim es un editor de texto extensible que mantiene un modelo de
-            edición inspirado en Vim. Su configuración permite construir un
-            entorno propio, aunque requiere tiempo para aprender y mantener los
-            complementos.
+            Neovim es un editor de texto libre que continúa y amplía Vim.
+            Conserva su forma de editar y añade configuración en Lua, análisis
+            de código integrado y una base pensada para crear complementos.
           </p>
           <div class="trench-cmd-wrap">
             <span class="trench-cmd-label">Arranque en terminal</span>
@@ -87,16 +86,165 @@
         </header>
 
         <div class="dossier-body">
-          <section class="dossier-section" aria-labelledby="config">
-            <h2 id="config">
-              Configuración y extensiones
+          <section class="dossier-section" aria-labelledby="que-es">
+            <h2 id="que-es">
+              Qué es Neovim
             </h2>
             <p>
-              Antes de instalar complementos, identifica las funciones que
-              necesitas: resaltado de sintaxis, navegación del proyecto o
-              integración con herramientas externas. Una configuración pequeña
-              suele ser más fácil de entender y actualizar.
+              No es una reescritura desde cero, sino una evolución de Vim con el
+              código simplificado. Sus objetivos son facilitar las
+              contribuciones, dar libertad a quienes crean complementos y
+              ofrecer buenos valores por defecto.
             </p>
+            <p>
+              Es compatible con el modelo de edición de Vim y con Vimscript 1,
+              aunque no con Vim9script. Si ya usas Vim, la ayuda <code>:help
+              nvim-from-vim</code> explica cómo dar el salto.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="aspecto">
+            <h2 id="aspecto">
+              Así se ve Neovim
+            </h2>
+            <figure class="tool-shot">
+              <a href="/img/capturas/neovim.webp" aria-label="Ampliar la captura de Neovim">
+                <img
+                  src="/img/capturas/neovim.webp"
+                  alt="Neovim con un archivo Lua, menú de autocompletado y árbol de archivos a la derecha"
+                  width="1600"
+                  height="889"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <figcaption>
+                Neovim personalizado con complementos: autocompletado y árbol de archivos. Recién instalado es más austero.
+                <small>
+                  Imagen: <a class="editorial-link" href="https://commons.wikimedia.org/wiki/File:Neovim_v0.10.0-dev.png" target="_blank" rel="noopener">Alexander Davronov, Wikimedia Commons</a>
+                  (<a class="editorial-link" href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>).
+                </small>
+              </figcaption>
+            </figure>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="para-que-sirve">
+            <h2 id="para-que-sirve">
+              Qué puedes hacer
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <strong>Configuración en Lua:</strong> tus ajustes viven en el
+                archivo <code>init.lua</code>.
+              </li>
+              <li>
+                <strong>Cliente LSP integrado:</strong> diagnósticos, salto a
+                definiciones y refactorización mediante servidores de lenguaje.
+              </li>
+              <li>
+                <strong>Tree-sitter:</strong> analiza la estructura del código
+                para resaltarlo con más precisión.
+              </li>
+              <li>
+                <strong>Terminal integrado:</strong> se abre con
+                <code>:terminal</code> dentro del propio editor.
+              </li>
+              <li>
+                <strong>Multicursor:</strong> la versión 0.13 permite repetir
+                órdenes en varios puntos a la vez.
+              </li>
+              <li>
+                <strong>Interfaces externas:</strong> se puede usar desde
+                aplicaciones gráficas como Neovide o dentro de VS Code.
+              </li>
+            </ul>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="datos">
+            <h2 id="datos">
+              Datos básicos
+            </h2>
+            <dl class="tech-dl">
+              <div class="tech-dl-item">
+                <dt>Sistemas</dt>
+                <dd>
+                  Linux, macOS y Windows
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Precio</dt>
+                <dd>
+                  Gratis, financiado con patrocinios
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Licencia</dt>
+                <dd>
+                  Código abierto. Versión estable revisada: 0.13
+                </dd>
+              </div>
+            </dl>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="empezar">
+            <h2 id="empezar">
+              Cómo empezar
+            </h2>
+            <ol class="tech-steps">
+              <li>
+                Instálalo desde <a class="editorial-link"
+                href="https://neovim.io/" target="_blank" rel="noopener">neovim.io</a> o con el gestor de
+                paquetes de tu sistema.
+              </li>
+              <li>
+                Ábrelo con <code>nvim</code> y completa el tutorial con
+                <code>:Tutor</code>.
+              </li>
+              <li>
+                Ejecuta <code>:checkhealth</code> para detectar dependencias que
+                falten.
+              </li>
+              <li>
+                Crea un <code>init.lua</code> pequeño y añade complementos de
+                uno en uno, solo cuando los necesites.
+              </li>
+            </ol>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="valoracion">
+            <h2 id="valoracion">
+              Ventajas y límites
+            </h2>
+            <div class="pros-cons">
+              <div class="tech-dl-item">
+                <h3>A favor</h3>
+                <ul class="tech-list">
+                  <li>
+                    Ofrece la agilidad de Vim con funciones modernas de serie.
+                  </li>
+                  <li>
+                    Se personaliza casi por completo.
+                  </li>
+                  <li>
+                    Tiene una comunidad activa de complementos.
+                  </li>
+                </ul>
+              </div>
+              <div class="tech-dl-item">
+                <h3>Ten en cuenta</h3>
+                <ul class="tech-list">
+                  <li>
+                    Tienes que aprender la edición modal.
+                  </li>
+                  <li>
+                    Crear y mantener tu configuración lleva tiempo.
+                  </li>
+                  <li>
+                    Las actualizaciones pueden obligarte a ajustar complementos.
+                  </li>
+                </ul>
+              </div>
+            </div>
           </section>
 
           <section class="dossier-section" aria-labelledby="vim">
@@ -110,6 +258,32 @@
               <a class="editorial-link" href="/editores-de-codigo/vim/">Vim</a>
               y la
               <a class="editorial-link" href="/editores-de-codigo/comparativas/">comparativa de editores</a>.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="fuentes">
+            <h2 id="fuentes">
+              Fuentes
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <a class="editorial-link" href="https://neovim.io/" target="_blank" rel="noopener">Web oficial
+                de Neovim</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://neovim.io/charter/" target="_blank" rel="noopener">Objetivos del proyecto</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://github.com/neovim/neovim/releases/latest" target="_blank" rel="noopener">Última
+                versión</a>
+              </li>
+            </ul>
+            <p class="reviewed">
+              Datos revisados el <time datetime="2026-12-25">25 de diciembre de
+              2026</time>. Los precios y requisitos pueden cambiar: confírmalos
+              en la web oficial.
             </p>
           </section>
         </div>

@@ -71,9 +71,10 @@
             Oracle SQL Developer: guía para trabajar con SQL
           </h1>
           <p class="dossier-lead">
-            Oracle SQL Developer es una herramienta gráfica para trabajar con
-            bases de datos y código SQL. Verifica qué sistemas de base de datos
-            y versiones admite la distribución que vayas a utilizar.
+            Oracle SQL Developer es un entorno gratuito para trabajar con bases
+            de datos Oracle. Permite escribir consultas SQL, programar en
+            PL/SQL, examinar tablas y administrar la base de datos desde una
+            interfaz gráfica.
           </p>
           </div>
             <div class="dossier-glyph"><span class="glyph" style="--n: 6" aria-hidden="true">SELECT</span><p>Herramienta SQL</p></div>
@@ -81,16 +82,167 @@
         </header>
 
         <div class="dossier-body">
-          <section class="dossier-section" aria-labelledby="uso-sql">
-            <h2 id="uso-sql">
-              Conexiones y consultas
+          <section class="dossier-section" aria-labelledby="que-es">
+            <h2 id="que-es">
+              Qué es SQL Developer
             </h2>
             <p>
-              Para empezar, prepara una conexión con los datos proporcionados
-              por el administrador, comprueba los permisos y ejecuta consultas
-              de prueba sobre un entorno seguro. No compartas credenciales en
-              archivos públicos.
+              Es una aplicación de escritorio hecha en Java. Sirve tanto a quien
+              empieza con consultas como a quien desarrolla procedimientos o
+              administra servidores Oracle.
             </p>
+            <p>
+              Oracle ofrece también una extensión de SQL Developer para VS Code,
+              la herramienta de terminal SQLcl y Database Actions, que funciona
+              en el navegador. Las cuatro comparten propósito, pero son
+              productos distintos.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="aspecto">
+            <h2 id="aspecto">
+              Así se ve SQL Developer
+            </h2>
+            <figure class="tool-shot">
+              <a href="/img/capturas/sql-developer.webp" aria-label="Ampliar la captura de SQL Developer">
+                <img
+                  src="/img/capturas/sql-developer.webp"
+                  alt="Ventana principal de Oracle SQL Developer con el panel de conexiones y la página de inicio"
+                  width="1280"
+                  height="760"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <figcaption>
+                Oracle SQL Developer con el panel de conexiones a la izquierda. Es una versión antigua: la actual puede variar.
+                <small>
+                  Imagen: <a class="editorial-link" href="https://commons.wikimedia.org/wiki/File:Sql_developer_main_window.png" target="_blank" rel="noopener">Ludriff, Wikimedia Commons</a>
+                  (<a class="editorial-link" href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a>).
+                </small>
+              </figcaption>
+            </figure>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="para-que-sirve">
+            <h2 id="para-que-sirve">
+              Qué puedes hacer
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <strong>Hoja de trabajo SQL:</strong> escribe y ejecuta
+                consultas y scripts, y revisa los resultados en una tabla.
+              </li>
+              <li>
+                <strong>Desarrollo PL/SQL:</strong> compila, depura y prueba
+                procedimientos, funciones y paquetes.
+              </li>
+              <li>
+                <strong>Explorador de objetos:</strong> navega por tablas,
+                vistas, índices y usuarios.
+              </li>
+              <li>
+                <strong>Modelado de datos:</strong> crea diagramas
+                entidad-relación y genera el SQL correspondiente.
+              </li>
+              <li>
+                <strong>Administración:</strong> consola para gestionar
+                almacenamiento, seguridad y rendimiento.
+              </li>
+              <li>
+                <strong>Importar, exportar y migrar:</strong> mueve datos y
+                traslada bases de datos de otros fabricantes a Oracle.
+              </li>
+            </ul>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="datos">
+            <h2 id="datos">
+              Datos básicos
+            </h2>
+            <dl class="tech-dl">
+              <div class="tech-dl-item">
+                <dt>Sistemas</dt>
+                <dd>
+                  Windows, macOS y Linux
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Precio</dt>
+                <dd>
+                  Gratis
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Compatibilidad</dt>
+                <dd>
+                  Oracle Database 11gR2, 19c, 21c y 23ai. Requiere JDK 17,
+                  incluido en algunas descargas
+                </dd>
+              </div>
+            </dl>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="empezar">
+            <h2 id="empezar">
+              Cómo empezar
+            </h2>
+            <ol class="tech-steps">
+              <li>
+                Descárgalo desde <a class="editorial-link"
+                href="https://www.oracle.com/database/sqldeveloper/technologies/download/" target="_blank" rel="noopener">oracle.com</a>.
+                En Windows, elige el paquete que incluye el JDK.
+              </li>
+              <li>
+                Descomprime el archivo y abre la aplicación.
+              </li>
+              <li>
+                Crea una conexión con el usuario, la contraseña, el servidor, el
+                puerto y el nombre del servicio.
+              </li>
+              <li>
+                Pulsa «Probar» y, si funciona, conéctate y ejecuta <code>SELECT
+                * FROM dual;</code> para comprobarlo.
+              </li>
+            </ol>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="valoracion">
+            <h2 id="valoracion">
+              Ventajas y límites
+            </h2>
+            <div class="pros-cons">
+              <div class="tech-dl-item">
+                <h3>A favor</h3>
+                <ul class="tech-list">
+                  <li>
+                    Es gratuito y no necesita instalar el cliente de Oracle.
+                  </li>
+                  <li>
+                    Cubre consultas, desarrollo, modelado y administración.
+                  </li>
+                  <li>
+                    Funciona con bases de datos locales y en la nube.
+                  </li>
+                </ul>
+              </div>
+              <div class="tech-dl-item">
+                <h3>Ten en cuenta</h3>
+                <ul class="tech-list">
+                  <li>
+                    Está centrado en Oracle: para MySQL o PostgreSQL conviene otra
+                    herramienta.
+                  </li>
+                  <li>
+                    La interfaz es densa para quien empieza.
+                  </li>
+                  <li>
+                    Las órdenes afectan a datos reales: practica en un entorno de
+                    pruebas y no guardes contraseñas en archivos compartidos.
+                  </li>
+                </ul>
+              </div>
+            </div>
           </section>
 
           <section class="dossier-section" aria-labelledby="recursos">
@@ -103,6 +255,29 @@
                 Visual Studio para C#
               </a>
               y <a class="editorial-link" href="/ides/">otros IDEs</a>.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="fuentes">
+            <h2 id="fuentes">
+              Fuentes
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <a class="editorial-link"
+                href="https://www.oracle.com/database/sqldeveloper/" target="_blank" rel="noopener">Web oficial
+                de SQL Developer</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://www.oracle.com/database/sqldeveloper/technologies/download/" target="_blank" rel="noopener">Descargas
+                y requisitos</a>
+              </li>
+            </ul>
+            <p class="reviewed">
+              Datos revisados el <time datetime="2026-12-25">25 de diciembre de
+              2026</time>. Los precios y requisitos pueden cambiar: confírmalos
+              en la web oficial.
             </p>
           </section>
         </div>

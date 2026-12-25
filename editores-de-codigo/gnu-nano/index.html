@@ -69,9 +69,9 @@
             GNU nano: cómo editar archivos desde terminal
           </h1>
           <p class="dossier-lead">
-            GNU nano es un editor de texto que funciona dentro de la terminal.
-            Su interfaz muestra atajos de teclado en pantalla, lo que facilita
-            descubrir acciones básicas mientras editas.
+            GNU nano es un editor de texto sencillo para el terminal. Muestra
+            los atajos en la parte inferior de la pantalla, así que puedes abrir
+            un archivo, cambiarlo y guardarlo sin aprender órdenes antes.
           </p>
           <div class="trench-cmd-wrap">
             <span class="trench-cmd-label">Arranque en terminal</span>
@@ -92,16 +92,166 @@
         </header>
 
         <div class="dossier-body">
-          <section class="dossier-section" aria-labelledby="primeros-pasos">
-            <h2 id="primeros-pasos">
-              Primeros pasos con nano
+          <section class="dossier-section" aria-labelledby="que-es">
+            <h2 id="que-es">
+              Qué es GNU nano
             </h2>
             <p>
-              Abre el archivo desde la terminal, edita su contenido y consulta
-              las combinaciones mostradas en la parte inferior para guardar o
-              salir. Las teclas exactas pueden variar según el terminal y la
-              distribución.
+              Nació como sustituto libre de Pico, el editor del programa de
+              correo Pine, y forma parte del proyecto GNU. Mantiene esa idea de
+              sencillez con funciones añadidas.
             </p>
+            <p>
+              Es una buena elección para tareas puntuales: editar un archivo de
+              configuración, corregir un script en un servidor o escribir el
+              mensaje de un commit.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="aspecto">
+            <h2 id="aspecto">
+              Así se ve GNU nano
+            </h2>
+            <figure class="tool-shot">
+              <a href="/img/capturas/gnu-nano.webp" aria-label="Ampliar la captura de GNU nano">
+                <img
+                  src="/img/capturas/gnu-nano.webp"
+                  alt="GNU nano 8.4 con un archivo README abierto y los atajos de teclado en la parte inferior"
+                  width="1042"
+                  height="648"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <figcaption>
+                GNU nano 8.4 con los atajos siempre visibles abajo. En esta captura la interfaz está en neerlandés.
+                <small>
+                  Imagen: <a class="editorial-link" href="https://commons.wikimedia.org/wiki/File:Screenshot_of_nano-8.4.png" target="_blank" rel="noopener">Kopernagel, Wikimedia Commons</a>
+                  (<a class="editorial-link" href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>).
+                </small>
+              </figcaption>
+            </figure>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="para-que-sirve">
+            <h2 id="para-que-sirve">
+              Qué puedes hacer
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <strong>Atajos visibles:</strong> el símbolo <code>^</code>
+                representa la tecla Ctrl, de modo que <code>^X</code> significa
+                <code>Ctrl+X</code>.
+              </li>
+              <li>
+                <strong>Edición directa:</strong> escribes nada más abrir el
+                archivo, sin cambiar de modo.
+              </li>
+              <li>
+                <strong>Buscar y reemplazar:</strong> localiza texto y admite
+                expresiones regulares.
+              </li>
+              <li>
+                <strong>Resaltado de sintaxis:</strong> colorea distintos
+                lenguajes y formatos.
+              </li>
+              <li>
+                <strong>Deshacer y rehacer:</strong> con <code>Alt+U</code> y
+                <code>Alt+E</code>.
+              </li>
+              <li>
+                <strong>Configuración:</strong> los ajustes personales se
+                guardan en el archivo <code>.nanorc</code>.
+              </li>
+            </ul>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="datos">
+            <h2 id="datos">
+              Datos básicos
+            </h2>
+            <dl class="tech-dl">
+              <div class="tech-dl-item">
+                <dt>Sistemas</dt>
+                <dd>
+                  Linux y otros sistemas Unix. Suele venir incluido en muchas
+                  distribuciones
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Precio</dt>
+                <dd>
+                  Gratis
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Licencia</dt>
+                <dd>
+                  Software libre (GPL)
+                </dd>
+              </div>
+            </dl>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="empezar">
+            <h2 id="empezar">
+              Cómo empezar
+            </h2>
+            <ol class="tech-steps">
+              <li>
+                Comprueba si está instalado con <code>nano --version</code>. En
+                Debian y Ubuntu se instala con <code>sudo apt install
+                nano</code>.
+              </li>
+              <li>
+                Abre o crea un archivo con <code>nano archivo.txt</code> y
+                escribe con normalidad.
+              </li>
+              <li>
+                Pulsa <code>Ctrl+O</code> y después Intro para guardar.
+              </li>
+              <li>
+                Pulsa <code>Ctrl+X</code> para salir. Si hay cambios sin
+                guardar, nano te preguntará qué hacer.
+              </li>
+            </ol>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="valoracion">
+            <h2 id="valoracion">
+              Ventajas y límites
+            </h2>
+            <div class="pros-cons">
+              <div class="tech-dl-item">
+                <h3>A favor</h3>
+                <ul class="tech-list">
+                  <li>
+                    Apenas necesita aprendizaje.
+                  </li>
+                  <li>
+                    Funciona por SSH y en equipos con pocos recursos.
+                  </li>
+                  <li>
+                    Los atajos principales están siempre a la vista.
+                  </li>
+                </ul>
+              </div>
+              <div class="tech-dl-item">
+                <h3>Ten en cuenta</h3>
+                <ul class="tech-list">
+                  <li>
+                    No tiene depurador, integración con Git ni análisis de código.
+                  </li>
+                  <li>
+                    Resulta lento para cambios grandes o repetitivos.
+                  </li>
+                  <li>
+                    Los atajos se diferencian de los habituales en escritorio, y
+                    algunos varían según la versión.
+                  </li>
+                </ul>
+              </div>
+            </div>
           </section>
 
           <section class="dossier-section" aria-labelledby="comparar">
@@ -114,6 +264,33 @@
               <a class="editorial-link" href="/editores-de-codigo/vim/">Vim</a>
               o explora nuestra
               <a class="editorial-link" href="/editores-de-codigo/comparativas/">comparativa de editores</a>.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="fuentes">
+            <h2 id="fuentes">
+              Fuentes
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <a class="editorial-link"
+                href="https://www.nano-editor.org/" target="_blank" rel="noopener">Web oficial de GNU nano</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://www.nano-editor.org/dist/latest/faq.html" target="_blank" rel="noopener">Preguntas
+                frecuentes</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://www.nano-editor.org/dist/latest/nano.html" target="_blank" rel="noopener">Manual
+                de nano</a>
+              </li>
+            </ul>
+            <p class="reviewed">
+              Datos revisados el <time datetime="2026-12-25">25 de diciembre de
+              2026</time>. Los precios y requisitos pueden cambiar: confírmalos
+              en la web oficial.
             </p>
           </section>
         </div>

@@ -67,9 +67,9 @@
       </nav>
           <h1 class="dossier-title">PyCharm para Python: guía para elegirlo</h1>
           <p class="dossier-lead">
-            PyCharm es un entorno de desarrollo integrado orientado a proyectos
-            Python. Antes de instalarlo, compara sus ediciones y confirma qué
-            herramientas necesitas para el tipo de proyecto que vas a crear.
+            PyCharm es el IDE de JetBrains para Python. Reúne editor, depurador,
+            pruebas, gestión de entornos virtuales y Git en una sola aplicación,
+            con una versión gratuita y una suscripción Pro.
           </p>
           </div>
             <div class="dossier-glyph"><span class="glyph" style="--n: 3" aria-hidden="true">def</span><p>IDE para Python</p></div>
@@ -77,16 +77,166 @@
         </header>
 
         <div class="dossier-body">
-          <section class="dossier-section" aria-labelledby="funciones">
-            <h2 id="funciones">
-              Funciones a valorar en PyCharm
+          <section class="dossier-section" aria-labelledby="que-es">
+            <h2 id="que-es">
+              Qué es PyCharm
             </h2>
             <p>
-              Revisa la navegación del proyecto, el soporte para entornos
-              Python, la depuración y la integración con control de versiones.
-              La disponibilidad de algunas funciones puede depender de la
-              edición y la versión.
+              A diferencia de un editor con extensiones, PyCharm viene preparado
+              para Python desde el primer arranque. Analiza todo el proyecto
+              para detectar errores, completar código y cambiar nombres con
+              seguridad.
             </p>
+            <p>
+              Desde la versión 2025.1 ya no hay ediciones Community y
+              Professional separadas: existe un único PyCharm con funciones
+              básicas gratuitas y funciones avanzadas de pago.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="aspecto">
+            <h2 id="aspecto">
+              Así se ve PyCharm
+            </h2>
+            <figure class="tool-shot">
+              <a href="/img/capturas/pycharm.webp" aria-label="Ampliar la captura de PyCharm">
+                <img
+                  src="/img/capturas/pycharm.webp"
+                  alt="Ventana de PyCharm con un proyecto Python, el depurador abierto y un menú contextual"
+                  width="1600"
+                  height="1214"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <figcaption>
+                PyCharm con un proyecto de Python y el depurador abierto. Los números señalan las zonas de la interfaz.
+                <small>
+                  Imagen: <a class="editorial-link" href="https://www.jetbrains.com/help/pycharm/guided-tour-around-the-user-interface.html" target="_blank" rel="noopener">JetBrains, documentación de PyCharm</a>.
+                </small>
+              </figcaption>
+            </figure>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="para-que-sirve">
+            <h2 id="para-que-sirve">
+              Qué puedes hacer
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <strong>Análisis del código:</strong> resuelve tipos, usos y
+                dependencias, también dentro de los entornos virtuales.
+              </li>
+              <li>
+                <strong>Depurador:</strong> ejecuta paso a paso y examina el
+                valor de cada variable.
+              </li>
+              <li>
+                <strong>Pruebas:</strong> lanza pytest o unittest y muestra los
+                resultados junto al código.
+              </li>
+              <li>
+                <strong>Entornos:</strong> crea y selecciona intérpretes y
+                dependencias para cada proyecto.
+              </li>
+              <li>
+                <strong>Jupyter:</strong> la versión gratuita permite ejecutar y
+                depurar cuadernos. Pro añade herramientas completas.
+              </li>
+              <li>
+                <strong>Web y datos (Pro):</strong> soporte avanzado para
+                Django, Flask y FastAPI, bases de datos y desarrollo remoto.
+              </li>
+            </ul>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="datos">
+            <h2 id="datos">
+              Datos básicos
+            </h2>
+            <dl class="tech-dl">
+              <div class="tech-dl-item">
+                <dt>Sistemas</dt>
+                <dd>
+                  Windows 10 u 11, macOS y Linux
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Precio</dt>
+                <dd>
+                  Funciones básicas gratis, también para uso comercial. Pro es
+                  una suscripción con 30 días de prueba
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Requisitos</dt>
+                <dd>
+                  8 GB de RAM y 10 GB de disco como mínimo
+                </dd>
+              </div>
+            </dl>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="empezar">
+            <h2 id="empezar">
+              Cómo empezar
+            </h2>
+            <ol class="tech-steps">
+              <li>
+                Instala <a class="editorial-link"
+                href="https://www.python.org/downloads/" target="_blank" rel="noopener">Python</a> y descarga
+                PyCharm desde <a class="editorial-link"
+                href="https://www.jetbrains.com/pycharm/" target="_blank" rel="noopener">jetbrains.com</a>.
+              </li>
+              <li>
+                Crea un proyecto y deja que PyCharm prepare un entorno virtual.
+              </li>
+              <li>
+                Escribe un archivo <code>.py</code> y ejecútalo con el botón
+                verde.
+              </li>
+              <li>
+                Haz clic junto al número de una línea para poner un punto de
+                interrupción y pulsa el icono de depuración.
+              </li>
+            </ol>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="valoracion">
+            <h2 id="valoracion">
+              Ventajas y límites
+            </h2>
+            <div class="pros-cons">
+              <div class="tech-dl-item">
+                <h3>A favor</h3>
+                <ul class="tech-list">
+                  <li>
+                    Trae lo necesario para Python sin buscar extensiones.
+                  </li>
+                  <li>
+                    La refactorización y la navegación son muy completas.
+                  </li>
+                  <li>
+                    Pro es gratis para estudiantes y docentes.
+                  </li>
+                </ul>
+              </div>
+              <div class="tech-dl-item">
+                <h3>Ten en cuenta</h3>
+                <ul class="tech-list">
+                  <li>
+                    Consume más memoria que un editor ligero.
+                  </li>
+                  <li>
+                    La primera vez tarda en indexar los proyectos grandes.
+                  </li>
+                  <li>
+                    El soporte avanzado de frameworks web y bases de datos es de
+                    pago.
+                  </li>
+                </ul>
+              </div>
+            </div>
           </section>
 
           <section class="dossier-section" aria-labelledby="alternativa">
@@ -105,6 +255,34 @@
               <a class="editorial-link" href="/ides/">
                 IDEs para distintos lenguajes </a
               >.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="fuentes">
+            <h2 id="fuentes">
+              Fuentes
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <a class="editorial-link"
+                href="https://www.jetbrains.com/pycharm/" target="_blank" rel="noopener">Web oficial de
+                PyCharm</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://www.jetbrains.com/help/pycharm/unified-pycharm.html" target="_blank" rel="noopener">PyCharm
+                unificado</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://www.jetbrains.com/help/pycharm/installation-guide.html" target="_blank" rel="noopener">Instalación
+                y requisitos</a>
+              </li>
+            </ul>
+            <p class="reviewed">
+              Datos revisados el <time datetime="2026-12-25">25 de diciembre de
+              2026</time>. Los precios y requisitos pueden cambiar: confírmalos
+              en la web oficial.
             </p>
           </section>
         </div>

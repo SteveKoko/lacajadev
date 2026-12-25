@@ -67,10 +67,10 @@
       </nav>
           <h1 class="dossier-title">Visual Studio para C#: guía del IDE</h1>
           <p class="dossier-lead">
-            Visual Studio es un entorno de desarrollo integrado que incluye
-            herramientas para trabajar con C# y .NET. Sus capacidades dependen de
-            la versión y las cargas de trabajo seleccionadas durante la
-            instalación.
+            Visual Studio es el IDE completo de Microsoft para Windows. Es una
+            de las opciones principales para C#, .NET y C++, y permite crear,
+            depurar, probar y publicar aplicaciones de escritorio, web, móviles
+            y juegos.
           </p>
           </div>
             <div class="dossier-glyph"><span class="glyph" style="--n: 5" aria-hidden="true">using</span><p>IDE para C#</p></div>
@@ -78,15 +78,166 @@
         </header>
 
         <div class="dossier-body">
-          <section class="dossier-section" aria-labelledby="instalacion">
-            <h2 id="instalacion">
-              Elige las herramientas que necesitas
+          <section class="dossier-section" aria-labelledby="que-es">
+            <h2 id="que-es">
+              Qué es Visual Studio
             </h2>
             <p>
-              Antes de instalarlo, identifica el tipo de aplicación y los
-              componentes que requiere. Comprueba los requisitos oficiales y
-              selecciona solo las cargas de trabajo adecuadas para el proyecto.
+              No debe confundirse con Visual Studio Code. VS Code es un editor
+              ligero y multiplataforma. Visual Studio incluye compiladores,
+              diseñadores visuales y herramientas de diagnóstico para proyectos
+              completos, y solo funciona en Windows.
             </p>
+            <p>
+              El instalador se organiza por cargas de trabajo. Eliges, por
+              ejemplo, «Desarrollo web» o «Escritorio de .NET», y se descargan
+              solo los componentes de ese tipo de proyecto.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="aspecto">
+            <h2 id="aspecto">
+              Así se ve Visual Studio
+            </h2>
+            <figure class="tool-shot">
+              <a href="/img/capturas/visual-studio.webp" aria-label="Ampliar la captura de Visual Studio">
+                <img
+                  src="/img/capturas/visual-studio.webp"
+                  alt="Visual Studio con una aplicación de consola en C#, el Explorador de soluciones y el panel de salida"
+                  width="1356"
+                  height="814"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <figcaption>
+                Visual Studio con una aplicación de consola en C# y el Explorador de soluciones a la derecha.
+                <small>
+                  Imagen: <a class="editorial-link" href="https://learn.microsoft.com/en-us/visualstudio/ide/quickstart-ide-orientation" target="_blank" rel="noopener">Microsoft Learn</a>.
+                </small>
+              </figcaption>
+            </figure>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="para-que-sirve">
+            <h2 id="para-que-sirve">
+              Qué puedes hacer
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <strong>Varios lenguajes:</strong> C#, C++, Visual Basic, F#,
+                Python, JavaScript y TypeScript.
+              </li>
+              <li>
+                <strong>Depuración avanzada:</strong> puntos de interrupción,
+                inspección de variables y análisis de rendimiento.
+              </li>
+              <li>
+                <strong>Diseñadores visuales:</strong> construye interfaces de
+                escritorio arrastrando controles.
+              </li>
+              <li>
+                <strong>Pruebas:</strong> ejecuta pruebas unitarias y consulta
+                sus resultados.
+              </li>
+              <li>
+                <strong>Git integrado:</strong> crea ramas, sube cambios y
+                resuelve conflictos.
+              </li>
+              <li>
+                <strong>GitHub Copilot:</strong> sugerencias, chat y ayuda para
+                depurar dentro del IDE.
+              </li>
+            </ul>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="datos">
+            <h2 id="datos">
+              Datos básicos
+            </h2>
+            <dl class="tech-dl">
+              <div class="tech-dl-item">
+                <dt>Sistemas</dt>
+                <dd>
+                  Windows 11 y Windows Server, de 64 bits. La versión para Mac
+                  se retiró en 2024
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Precio</dt>
+                <dd>
+                  Community es gratuita. Professional y Enterprise son de pago
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Versión actual</dt>
+                <dd>
+                  Visual Studio 2026
+                </dd>
+              </div>
+            </dl>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="empezar">
+            <h2 id="empezar">
+              Cómo empezar
+            </h2>
+            <ol class="tech-steps">
+              <li>
+                Descarga Community desde <a class="editorial-link"
+                href="https://visualstudio.microsoft.com/vs/community/" target="_blank" rel="noopener">visualstudio.microsoft.com</a>.
+              </li>
+              <li>
+                En el instalador, marca solo las cargas de trabajo que
+                necesites.
+              </li>
+              <li>
+                Crea un proyecto de «Aplicación de consola» en C#.
+              </li>
+              <li>
+                Pulsa <code>F5</code> para ejecutarlo con el depurador o
+                <code>Ctrl+F5</code> para hacerlo sin él.
+              </li>
+            </ol>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="valoracion">
+            <h2 id="valoracion">
+              Ventajas y límites
+            </h2>
+            <div class="pros-cons">
+              <div class="tech-dl-item">
+                <h3>A favor</h3>
+                <ul class="tech-list">
+                  <li>
+                    Ofrece uno de los entornos más completos para .NET y C++.
+                  </li>
+                  <li>
+                    Community incluye casi todo lo necesario para aprender y crear
+                    proyectos propios.
+                  </li>
+                  <li>
+                    El depurador y las herramientas de diagnóstico son muy potentes.
+                  </li>
+                </ul>
+              </div>
+              <div class="tech-dl-item">
+                <h3>Ten en cuenta</h3>
+                <ul class="tech-list">
+                  <li>
+                    Solo está disponible para Windows.
+                  </li>
+                  <li>
+                    La instalación puede ocupar mucho espacio y agradece un equipo
+                    potente.
+                  </li>
+                  <li>
+                    Community limita su uso en empresas: revisa la licencia antes de
+                    usarla en el trabajo.
+                  </li>
+                </ul>
+              </div>
+            </div>
           </section>
 
           <section class="dossier-section" aria-labelledby="alternativas">
@@ -102,6 +253,34 @@
               <a class="editorial-link" href="/ides/pycharm/">PyCharm</a>. Vuelve
               al índice para ver todas las
               <a class="editorial-link" href="/ides/">guías de IDEs</a>.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="fuentes">
+            <h2 id="fuentes">
+              Fuentes
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <a class="editorial-link"
+                href="https://learn.microsoft.com/en-us/visualstudio/get-started/visual-studio-ide" target="_blank" rel="noopener">Qué
+                es Visual Studio</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://visualstudio.microsoft.com/vs/compare/" target="_blank" rel="noopener">Comparación
+                de ediciones</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://learn.microsoft.com/en-us/visualstudio/releases/2026/vs-system-requirements" target="_blank" rel="noopener">Requisitos
+                de Visual Studio 2026</a>
+              </li>
+            </ul>
+            <p class="reviewed">
+              Datos revisados el <time datetime="2026-12-25">25 de diciembre de
+              2026</time>. Los precios y requisitos pueden cambiar: confírmalos
+              en la web oficial.
             </p>
           </section>
         </div>

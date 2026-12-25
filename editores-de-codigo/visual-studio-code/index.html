@@ -67,9 +67,10 @@
       </nav>
           <h1 class="dossier-title">Visual Studio Code: guía para empezar</h1>
           <p class="dossier-lead">
-            Visual Studio Code (VS Code) es un editor de código fuente con
-            soporte para extensiones. Su configuración se puede adaptar a
-            distintos lenguajes y tareas de desarrollo.
+            Visual Studio Code (VS Code) es un editor de código gratuito de
+            Microsoft para Windows, macOS y Linux. De serie incluye depuración,
+            terminal y Git, y se adapta a casi cualquier lenguaje mediante
+            extensiones.
           </p>
           <div class="trench-cmd-wrap">
             <span class="trench-cmd-label">Arranque desde terminal</span>
@@ -86,16 +87,174 @@
         </header>
 
         <div class="dossier-body">
-          <section class="dossier-section" aria-labelledby="funciones">
-            <h2 id="funciones">
-              Funciones que puedes explorar
+          <section class="dossier-section" aria-labelledby="que-es">
+            <h2 id="que-es">
+              Qué es Visual Studio Code
             </h2>
             <p>
-              Al evaluar VS Code, revisa el editor, la integración con Git, el
-              terminal integrado y las extensiones disponibles para tu lenguaje.
-              Las funciones concretas pueden variar según las extensiones
-              instaladas.
+              VS Code se sitúa entre un editor de texto sencillo y un IDE
+              completo. Abre carpetas en lugar de proyectos cerrados, arranca
+              con poco y deja que añadas solo lo que necesitas. Microsoft lo
+              plantea para el ciclo rápido de escribir, ejecutar y depurar, y
+              reserva los flujos más complejos para Visual Studio, que es otro
+              producto.
             </p>
+            <p>
+              Se desarrolla en abierto: el código base, Code - OSS, tiene
+              licencia MIT. La versión que descargas añade componentes propios
+              de Microsoft y se distribuye con una licencia de producto
+              distinta.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="aspecto">
+            <h2 id="aspecto">
+              Así se ve Visual Studio Code
+            </h2>
+            <figure class="tool-shot">
+              <a href="/img/capturas/visual-studio-code.webp" aria-label="Ampliar la captura de Visual Studio Code">
+                <img
+                  src="/img/capturas/visual-studio-code.webp"
+                  alt="Ventana de Visual Studio Code con el explorador de archivos, dos grupos de editores y el terminal integrado"
+                  width="1200"
+                  height="796"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <figcaption>
+                La interfaz de VS Code con sus zonas señaladas: barra de actividad, barra lateral, editores, panel y barra de estado.
+                <small>
+                  Imagen: <a class="editorial-link" href="https://code.visualstudio.com/docs/editing/getting-started/userinterface" target="_blank" rel="noopener">Microsoft, documentación de VS Code</a>.
+                </small>
+              </figcaption>
+            </figure>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="para-que-sirve">
+            <h2 id="para-que-sirve">
+              Qué puedes hacer
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <strong>Autocompletado y navegación:</strong> sugerencias según
+                el lenguaje, salto a la definición y cambio de nombre en todo el
+                proyecto.
+              </li>
+              <li>
+                <strong>Depuración:</strong> puntos de interrupción, inspección
+                de variables y consola sin salir del editor.
+              </li>
+              <li>
+                <strong>Git integrado:</strong> revisa diferencias, prepara
+                archivos y crea commits desde el panel de control de código
+                fuente.
+              </li>
+              <li>
+                <strong>Terminal integrado:</strong> ejecuta comandos en la
+                misma ventana en la que editas.
+              </li>
+              <li>
+                <strong>Extensiones:</strong> añade lenguajes, temas,
+                formateadores y herramientas desde el Marketplace.
+              </li>
+              <li>
+                <strong>IA opcional:</strong> se integra con GitHub Copilot. Si
+                no la quieres, puedes ocultarla con el ajuste
+                <code>chat.disableAIFeatures</code>.
+              </li>
+            </ul>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="datos">
+            <h2 id="datos">
+              Datos básicos
+            </h2>
+            <dl class="tech-dl">
+              <div class="tech-dl-item">
+                <dt>Sistemas</dt>
+                <dd>
+                  Windows, macOS y Linux
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Precio</dt>
+                <dd>
+                  Gratis, también para uso comercial
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Requisitos</dt>
+                <dd>
+                  Se recomienda 1 GB de RAM y un procesador de 1,6 GHz. Ocupa
+                  menos de 500 MB
+                </dd>
+              </div>
+            </dl>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="empezar">
+            <h2 id="empezar">
+              Cómo empezar
+            </h2>
+            <ol class="tech-steps">
+              <li>
+                Descárgalo desde <a class="editorial-link"
+                href="https://code.visualstudio.com/" target="_blank" rel="noopener">code.visualstudio.com</a>.
+                No necesitas crear una cuenta.
+              </li>
+              <li>
+                Abre la carpeta de tu proyecto con «Archivo &gt; Abrir carpeta»
+                o escribe <code>code .</code> en el terminal.
+              </li>
+              <li>
+                Instala la extensión de tu lenguaje desde la vista de
+                extensiones (<code>Ctrl+Shift+X</code>).
+              </li>
+              <li>
+                Pulsa <code>Ctrl+Shift+P</code> para abrir la paleta de
+                comandos, desde la que puedes buscar cualquier acción.
+              </li>
+            </ol>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="valoracion">
+            <h2 id="valoracion">
+              Ventajas y límites
+            </h2>
+            <div class="pros-cons">
+              <div class="tech-dl-item">
+                <h3>A favor</h3>
+                <ul class="tech-list">
+                  <li>
+                    Es gratuito y funciona igual en los tres sistemas.
+                  </li>
+                  <li>
+                    Sirve para muchos lenguajes sin cambiar de programa.
+                  </li>
+                  <li>
+                    Hay mucha documentación y extensiones.
+                  </li>
+                </ul>
+              </div>
+              <div class="tech-dl-item">
+                <h3>Ten en cuenta</h3>
+                <ul class="tech-list">
+                  <li>
+                    Para algunos lenguajes hay que instalar y configurar extensiones
+                    antes de empezar.
+                  </li>
+                  <li>
+                    Acumular extensiones puede hacerlo más lento y difícil de
+                    mantener.
+                  </li>
+                  <li>
+                    Cada extensión tiene su propia licencia y su autor: revisa ambos
+                    antes de instalarla.
+                  </li>
+                </ul>
+              </div>
+            </div>
           </section>
 
           <section class="dossier-section" aria-labelledby="elegir">
@@ -109,6 +268,29 @@
               <a class="editorial-link" href="/editores-de-codigo/cursor/">Cursor</a>
               y
               <a class="editorial-link" href="/editores-de-codigo/sublime-text/">Sublime Text</a>.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="fuentes">
+            <h2 id="fuentes">
+              Fuentes
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <a class="editorial-link"
+                href="https://code.visualstudio.com/docs/supporting/faq" target="_blank" rel="noopener">Preguntas
+                frecuentes de VS Code</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://code.visualstudio.com/docs/supporting/requirements" target="_blank" rel="noopener">Requisitos
+                de VS Code</a>
+              </li>
+            </ul>
+            <p class="reviewed">
+              Datos revisados el <time datetime="2026-12-25">25 de diciembre de
+              2026</time>. Los precios y requisitos pueden cambiar: confírmalos
+              en la web oficial.
             </p>
           </section>
         </div>

@@ -69,9 +69,10 @@
             Hosting: dónde y cómo desplegar una web
           </h1>
           <p class="dossier-lead">
-            El hosting almacena y sirve los archivos o servicios que componen
-            una web. La opción adecuada depende de si tu proyecto es estático,
-            necesita un servidor o utiliza una base de datos.
+            El hosting o alojamiento web es el servicio que guarda tu página en
+            un servidor conectado a internet para que cualquiera pueda
+            visitarla. Aquí verás qué tipos hay, qué ofrecen algunas opciones
+            gratuitas y cómo publicar tu web.
           </p>
           </div>
             <div class="dossier-glyph"><span class="glyph" style="--n: 8" aria-hidden="true">https://</span><p>Publicación web</p></div>
@@ -79,6 +80,175 @@
         </header>
 
         <div class="dossier-body">
+          <section class="dossier-section" aria-labelledby="que-es">
+            <h2 id="que-es">
+              Qué es el hosting
+            </h2>
+            <p>
+              Mientras desarrollas, tu web solo existe en tu equipo. Al
+              publicarla, un proveedor guarda los archivos y responde a cada
+              visita. El dominio es algo distinto: es la dirección, como
+              <code>ejemplo.com</code>, que apunta a ese servidor.
+            </p>
+            <p>
+              El tipo de proyecto decide el alojamiento. Una web estática,
+              formada por HTML, CSS y JavaScript, es fácil y barata de publicar.
+              Una aplicación con código de servidor o base de datos necesita un
+              servicio que pueda ejecutarla.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="aspecto">
+            <h2 id="aspecto">
+              Así se ve un panel de hosting
+            </h2>
+            <figure class="tool-shot">
+              <a href="/img/capturas/hosting.webp" aria-label="Ampliar la captura de un panel de hosting">
+                <img
+                  src="/img/capturas/hosting.webp"
+                  alt="Panel de Vercel con las funciones y los archivos estáticos de un despliegue"
+                  width="1600"
+                  height="837"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <figcaption>
+                Ejemplo de panel de hosting: los recursos de un despliegue en Vercel. Cada proveedor tiene el suyo.
+                <small>
+                  Imagen: <a class="editorial-link" href="https://vercel.com/docs/deployments" target="_blank" rel="noopener">Vercel, documentación</a>.
+                </small>
+              </figcaption>
+            </figure>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="para-que-sirve">
+            <h2 id="para-que-sirve">
+              Tipos de alojamiento
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <strong>Estático:</strong> publica archivos ya generados. Es
+                ideal para portfolios, documentación y webs como esta.
+              </li>
+              <li>
+                <strong>Compartido:</strong> varias webs usan el mismo servidor.
+                Es habitual para WordPress y PHP.
+              </li>
+              <li>
+                <strong>VPS:</strong> un servidor virtual que administras tú,
+                con más control y más responsabilidad.
+              </li>
+              <li>
+                <strong>Funciones o serverless:</strong> ejecuta código cuando
+                llega una petición, sin mantener un servidor.
+              </li>
+              <li>
+                <strong>Gestionado:</strong> el proveedor se ocupa de
+                actualizaciones, copias y escalado.
+              </li>
+            </ul>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="proveedores">
+            <h2 id="proveedores">
+              Opciones con plan gratuito
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <strong><a class="editorial-link"
+                href="https://docs.github.com/en/pages" target="_blank" rel="noopener">GitHub
+                Pages</a>:</strong> webs estáticas desde un repositorio. Hasta 1
+                GB por sitio y unos 100 GB de tráfico al mes. No admite tiendas
+                ni negocios en línea.
+              </li>
+              <li>
+                <strong><a class="editorial-link"
+                href="https://developers.cloudflare.com/pages/" target="_blank" rel="noopener">Cloudflare
+                Pages</a>:</strong> 500 compilaciones al mes y hasta 20.000
+                archivos por sitio, con un máximo de 25 MiB por archivo.
+              </li>
+              <li>
+                <strong><a class="editorial-link"
+                href="https://www.netlify.com/pricing/" target="_blank" rel="noopener">Netlify</a>:</strong>
+                despliegues con vista previa y dominio propio. El plan gratuito
+                incluye 300 créditos al mes.
+              </li>
+              <li>
+                <strong><a class="editorial-link"
+                href="https://vercel.com/docs/plans/hobby" target="_blank" rel="noopener">Vercel</a>:</strong>
+                muy usado con Next.js. El plan Hobby incluye 100 GB de
+                transferencia al mes. Revisa sus condiciones si tu web es
+                comercial.
+              </li>
+            </ul>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="empezar">
+            <h2 id="empezar">
+              Cómo publicar tu web
+            </h2>
+            <ol class="tech-steps">
+              <li>
+                Guarda el proyecto en un repositorio de Git y súbelo a GitHub o
+                GitLab.
+              </li>
+              <li>
+                Crea una cuenta en el proveedor y conecta el repositorio.
+              </li>
+              <li>
+                Indica el comando de compilación y la carpeta de salida. En un
+                proyecto con Vite suelen ser <code>npm run build</code> y
+                <code>dist</code>.
+              </li>
+              <li>
+                Publica y abre la dirección que te asigna el proveedor.
+              </li>
+              <li>
+                Si tienes un dominio, añádelo en el panel, configura los DNS y
+                comprueba que funciona con HTTPS.
+              </li>
+            </ol>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="valoracion">
+            <h2 id="valoracion">
+              Ventajas y límites
+            </h2>
+            <div class="pros-cons">
+              <div class="tech-dl-item">
+                <h3>A favor</h3>
+                <ul class="tech-list">
+                  <li>
+                    Puedes publicar una web estática sin coste.
+                  </li>
+                  <li>
+                    Con Git conectado, cada cambio puede desplegarse de forma
+                    automática.
+                  </li>
+                  <li>
+                    Muchos proveedores incluyen HTTPS y red de distribución.
+                  </li>
+                </ul>
+              </div>
+              <div class="tech-dl-item">
+                <h3>Ten en cuenta</h3>
+                <ul class="tech-list">
+                  <li>
+                    Los planes gratuitos tienen límites que pueden cambiar.
+                  </li>
+                  <li>
+                    El dominio propio suele pagarse aparte y cada año.
+                  </li>
+                  <li>
+                    Las claves y contraseñas deben ir en variables de entorno, nunca
+                    en el repositorio.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
           <section class="dossier-section" aria-labelledby="elegir-hosting">
             <h2 id="elegir-hosting">
               Qué tener en cuenta al elegir hosting
@@ -98,15 +268,35 @@
             </ul>
           </section>
 
-          <section class="dossier-section" aria-labelledby="despliegue">
-            <h2 id="despliegue">
-              Pasos generales para desplegar
+          <section class="dossier-section" aria-labelledby="fuentes">
+            <h2 id="fuentes">
+              Fuentes
             </h2>
-            <p>
-              Sube el código al repositorio, configura el proveedor con el
-              comando de compilación y la carpeta de salida, y verifica la
-              versión publicada. Revisa los registros del despliegue y prueba las
-              rutas principales tras cada cambio.
+            <ul class="tech-list">
+              <li>
+                <a class="editorial-link"
+                href="https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits" target="_blank" rel="noopener">Límites
+                de GitHub Pages</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://developers.cloudflare.com/pages/platform/limits/" target="_blank" rel="noopener">Límites
+                de Cloudflare Pages</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://www.netlify.com/pricing/" target="_blank" rel="noopener">Precios de Netlify</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://vercel.com/docs/plans/hobby" target="_blank" rel="noopener">Plan Hobby de
+                Vercel</a>
+              </li>
+            </ul>
+            <p class="reviewed">
+              Datos revisados el <time datetime="2026-12-25">25 de diciembre de
+              2026</time>. Los precios y requisitos pueden cambiar: confírmalos
+              en la web oficial.
             </p>
           </section>
         </div>

@@ -67,10 +67,10 @@
       </nav>
           <h1 class="dossier-title">Zed: guía para conocer el editor</h1>
           <p class="dossier-lead">
-            Zed es un editor de código que puedes evaluar por su rendimiento,
-            experiencia de edición y herramientas para colaborar. Comprueba en
-            su sitio oficial los sistemas operativos y requisitos actualmente
-            admitidos.
+            Zed es un editor de código abierto centrado en la velocidad, la
+            colaboración en tiempo real y la IA. Está escrito en Rust por los
+            creadores de Atom y Tree-sitter, y funciona en macOS, Windows y
+            Linux.
           </p>
           </div>
             <div class="dossier-glyph"><span class="glyph" style="--n: 5" aria-hidden="true">zed .</span><p>Editor de código</p></div>
@@ -78,15 +78,168 @@
         </header>
 
         <div class="dossier-body">
-          <section class="dossier-section" aria-labelledby="evaluacion">
-            <h2 id="evaluacion">
-              Qué revisar antes de instalarlo
+          <section class="dossier-section" aria-labelledby="que-es">
+            <h2 id="que-es">
+              Qué es Zed
             </h2>
             <p>
-              Verifica la compatibilidad con tu equipo, el soporte para tus
-              lenguajes y las funciones que requiere tu proyecto. Prueba tus
-              tareas habituales antes de migrar un flujo de trabajo completo.
+              Su propuesta es ofrecer una experiencia fluida sin renunciar a
+              funciones modernas. Incluye terminal, Git y soporte para muchos
+              lenguajes, y el resto se añade con extensiones.
             </p>
+            <p>
+              También permite que varias personas editen el mismo proyecto a la
+              vez. La IA es opcional: puedes usar los modelos de Zed, tus
+              propias claves o agentes externos.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="aspecto">
+            <h2 id="aspecto">
+              Así se ve Zed
+            </h2>
+            <figure class="tool-shot">
+              <a href="/img/capturas/zed.webp" aria-label="Ampliar la captura de Zed">
+                <img
+                  src="/img/capturas/zed.webp"
+                  alt="Pantalla de bienvenida de Zed con accesos para crear archivos, abrir proyectos y configurar el editor"
+                  width="1112"
+                  height="910"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <figcaption>
+                Pantalla de bienvenida de Zed, con los accesos para abrir un proyecto y configurar el editor.
+                <small>
+                  Imagen: <a class="editorial-link" href="https://commons.wikimedia.org/wiki/File:Zed_(text_editor)_version_1.30.png" target="_blank" rel="noopener">매일 누군가가 도둑맞을 때마다, Wikimedia Commons</a>
+                  (<a class="editorial-link" href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>).
+                </small>
+              </figcaption>
+            </figure>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="para-que-sirve">
+            <h2 id="para-que-sirve">
+              Qué puedes hacer
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <strong>Edición rápida:</strong> la interfaz se ha diseñado para
+                responder con agilidad.
+              </li>
+              <li>
+                <strong>Colaboración:</strong> comparte un proyecto, ve los
+                cursores de los demás y habla por voz en canales.
+              </li>
+              <li>
+                <strong>Panel de agentes:</strong> conversa con la IA y pídele
+                cambios en el código.
+              </li>
+              <li>
+                <strong>Predicción de ediciones:</strong> sugiere el siguiente
+                cambio mientras escribes.
+              </li>
+              <li>
+                <strong>Modos Vim y Helix:</strong> activa sus atajos desde los
+                ajustes.
+              </li>
+              <li>
+                <strong>Migración sencilla:</strong> puede importar ajustes de
+                VS Code y tiene guías para quienes vienen de los IDEs de
+                JetBrains.
+              </li>
+            </ul>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="datos">
+            <h2 id="datos">
+              Datos básicos
+            </h2>
+            <dl class="tech-dl">
+              <div class="tech-dl-item">
+                <dt>Sistemas</dt>
+                <dd>
+                  macOS 12 o posterior, Windows y Linux
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Precio</dt>
+                <dd>
+                  El editor es gratis. El plan Pro, con IA incluida, cuesta 10
+                  USD al mes
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Licencia</dt>
+                <dd>
+                  Código abierto
+                </dd>
+              </div>
+            </dl>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="empezar">
+            <h2 id="empezar">
+              Cómo empezar
+            </h2>
+            <ol class="tech-steps">
+              <li>
+                Descárgalo desde <a class="editorial-link"
+                href="https://zed.dev/" target="_blank" rel="noopener">zed.dev</a>. En Windows también puedes
+                usar <code>winget install -e --id ZedIndustries.Zed</code>.
+              </li>
+              <li>
+                Abre tu proyecto con <code>Ctrl+O</code> (<code>Cmd+O</code> en
+                macOS).
+              </li>
+              <li>
+                Si falta tu lenguaje, busca su extensión con
+                <code>Ctrl+Shift+X</code>.
+              </li>
+              <li>
+                Cambia el tema, la fuente y el formato al guardar desde los
+                ajustes (<code>Ctrl+,</code>).
+              </li>
+            </ol>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="valoracion">
+            <h2 id="valoracion">
+              Ventajas y límites
+            </h2>
+            <div class="pros-cons">
+              <div class="tech-dl-item">
+                <h3>A favor</h3>
+                <ul class="tech-list">
+                  <li>
+                    Es ágil incluso en proyectos grandes.
+                  </li>
+                  <li>
+                    La colaboración viene integrada.
+                  </li>
+                  <li>
+                    Puedes usarlo gratis con tus propias claves de IA.
+                  </li>
+                </ul>
+              </div>
+              <div class="tech-dl-item">
+                <h3>Ten en cuenta</h3>
+                <ul class="tech-list">
+                  <li>
+                    Tiene menos extensiones que VS Code.
+                  </li>
+                  <li>
+                    Al compartir un proyecto das acceso a sus archivos: invita solo
+                    a personas de confianza.
+                  </li>
+                  <li>
+                    Superar el crédito de IA incluido en Pro genera un coste por
+                    uso.
+                  </li>
+                </ul>
+              </div>
+            </div>
           </section>
 
           <section class="dossier-section" aria-labelledby="mas-editores">
@@ -106,6 +259,36 @@
                 Sublime Text
               </a>
               para contrastar distintos enfoques.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="fuentes">
+            <h2 id="fuentes">
+              Fuentes
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <a class="editorial-link"
+                href="https://zed.dev/docs/" target="_blank" rel="noopener">Documentación de Zed</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://zed.dev/docs/installation" target="_blank" rel="noopener">Instalación y
+                requisitos</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://zed.dev/pricing" target="_blank" rel="noopener">Precios</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://zed.dev/docs/collaboration/overview" target="_blank" rel="noopener">Colaboración</a>
+              </li>
+            </ul>
+            <p class="reviewed">
+              Datos revisados el <time datetime="2026-12-25">25 de diciembre de
+              2026</time>. Los precios y requisitos pueden cambiar: confírmalos
+              en la web oficial.
             </p>
           </section>
         </div>

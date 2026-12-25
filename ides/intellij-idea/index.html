@@ -69,10 +69,9 @@
             IntelliJ IDEA para Java: guía del entorno
           </h1>
           <p class="dossier-lead">
-            IntelliJ IDEA es un IDE de JetBrains utilizado para desarrollar con
-            Java y otros lenguajes. Revisa las versiones actuales y los
-            requisitos oficiales para determinar qué edición se adapta al
-            proyecto.
+            IntelliJ IDEA es el IDE de JetBrains para Java y Kotlin. Entiende la
+            estructura completa del proyecto y ofrece navegación,
+            refactorización, depuración y pruebas en un mismo entorno.
           </p>
           </div>
             <div class="dossier-glyph"><span class="glyph" style="--n: 5" aria-hidden="true">class</span><p>IDE para Java</p></div>
@@ -80,15 +79,165 @@
         </header>
 
         <div class="dossier-body">
-          <section class="dossier-section" aria-labelledby="herramientas">
-            <h2 id="herramientas">
-              Herramientas para proyectos Java
+          <section class="dossier-section" aria-labelledby="que-es">
+            <h2 id="que-es">
+              Qué es IntelliJ IDEA
             </h2>
             <p>
-              Al evaluar el IDE, comprueba el soporte para el JDK y los sistemas
-              de construcción que utiliza tu proyecto, además de las funciones
-              de navegación y depuración que necesitas.
+              Está pensado para aplicaciones con muchas clases y dependencias.
+              Al analizar todo el código, puede encontrar usos, avisar de
+              errores y aplicar cambios en decenas de archivos sin recurrir a
+              una búsqueda de texto.
             </p>
+            <p>
+              Desde la versión 2025.3, las ediciones Community y Ultimate se han
+              unido en una sola aplicación. Lo esencial es gratuito y la
+              suscripción Ultimate desbloquea las herramientas avanzadas.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="aspecto">
+            <h2 id="aspecto">
+              Así se ve IntelliJ IDEA
+            </h2>
+            <figure class="tool-shot">
+              <a href="/img/capturas/intellij-idea.webp" aria-label="Ampliar la captura de IntelliJ IDEA">
+                <img
+                  src="/img/capturas/intellij-idea.webp"
+                  alt="Ventana de IntelliJ IDEA con el panel de proyecto, el editor y dos menús abiertos"
+                  width="1600"
+                  height="1254"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <figcaption>
+                La ventana principal de IntelliJ IDEA. Los números señalan las zonas de la interfaz.
+                <small>
+                  Imagen: <a class="editorial-link" href="https://www.jetbrains.com/help/idea/guided-tour-around-the-user-interface.html" target="_blank" rel="noopener">JetBrains, documentación de IntelliJ IDEA</a>.
+                </small>
+              </figcaption>
+            </figure>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="para-que-sirve">
+            <h2 id="para-que-sirve">
+              Qué puedes hacer
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <strong>Refactorización segura:</strong> cambia nombres, extrae
+                métodos o mueve clases y actualiza todas las referencias.
+              </li>
+              <li>
+                <strong>Inspecciones:</strong> detecta errores y propone
+                arreglos rápidos mientras escribes.
+              </li>
+              <li>
+                <strong>Maven y Gradle:</strong> importa el proyecto, sus
+                dependencias y sus tareas.
+              </li>
+              <li>
+                <strong>Depurador y pruebas:</strong> ejecuta paso a paso y
+                lanza pruebas desde el editor.
+              </li>
+              <li>
+                <strong>Git integrado:</strong> ramas, commits, comparación y
+                resolución de conflictos.
+              </li>
+              <li>
+                <strong>Frameworks:</strong> soporte para Spring, Jakarta EE,
+                Micronaut o Quarkus, más amplio con Ultimate.
+              </li>
+            </ul>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="datos">
+            <h2 id="datos">
+              Datos básicos
+            </h2>
+            <dl class="tech-dl">
+              <div class="tech-dl-item">
+                <dt>Sistemas</dt>
+                <dd>
+                  Windows 10 u 11, macOS y Linux
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Precio</dt>
+                <dd>
+                  Funciones esenciales gratis, también para uso comercial.
+                  Ultimate es una suscripción con 30 días de prueba
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Requisitos</dt>
+                <dd>
+                  8 GB de RAM y 10 GB de disco como mínimo
+                </dd>
+              </div>
+            </dl>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="empezar">
+            <h2 id="empezar">
+              Cómo empezar
+            </h2>
+            <ol class="tech-steps">
+              <li>
+                Descárgalo desde <a class="editorial-link"
+                href="https://www.jetbrains.com/idea/" target="_blank" rel="noopener">jetbrains.com</a>.
+              </li>
+              <li>
+                Crea un proyecto Java. Para compilar necesitas un JDK, que es
+                independiente del entorno Java que trae el IDE.
+              </li>
+              <li>
+                Abre la clase con el método <code>main</code> y ejecútala con el
+                icono verde del margen.
+              </li>
+              <li>
+                Pulsa Mayús dos veces para buscar cualquier archivo, clase o
+                acción.
+              </li>
+            </ol>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="valoracion">
+            <h2 id="valoracion">
+              Ventajas y límites
+            </h2>
+            <div class="pros-cons">
+              <div class="tech-dl-item">
+                <h3>A favor</h3>
+                <ul class="tech-list">
+                  <li>
+                    Comprende muy bien proyectos Java grandes.
+                  </li>
+                  <li>
+                    La versión gratuita es suficiente para aprender y para muchos
+                    proyectos.
+                  </li>
+                  <li>
+                    Reúne compilación, pruebas y control de versiones.
+                  </li>
+                </ul>
+              </div>
+              <div class="tech-dl-item">
+                <h3>Ten en cuenta</h3>
+                <ul class="tech-list">
+                  <li>
+                    Necesita un equipo con memoria suficiente.
+                  </li>
+                  <li>
+                    La cantidad de opciones puede abrumar al principio.
+                  </li>
+                  <li>
+                    Las herramientas empresariales avanzadas requieren Ultimate.
+                  </li>
+                </ul>
+              </div>
+            </div>
           </section>
 
           <section class="dossier-section" aria-labelledby="opciones">
@@ -104,6 +253,29 @@
               <a class="editorial-link" href="/ides/webstorm/">
                 WebStorm para JavaScript </a
               >.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="fuentes">
+            <h2 id="fuentes">
+              Fuentes
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <a class="editorial-link"
+                href="https://www.jetbrains.com/idea/" target="_blank" rel="noopener">Web oficial de IntelliJ
+                IDEA</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://www.jetbrains.com/help/idea/installation-guide.html" target="_blank" rel="noopener">Instalación,
+                ediciones y requisitos</a>
+              </li>
+            </ul>
+            <p class="reviewed">
+              Datos revisados el <time datetime="2026-12-25">25 de diciembre de
+              2026</time>. Los precios y requisitos pueden cambiar: confírmalos
+              en la web oficial.
             </p>
           </section>
         </div>

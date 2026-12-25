@@ -5,7 +5,7 @@ const H = '/herramientas/'
 
 export const guides = [
   { href: `${E}visual-studio-code/`, name: 'Visual Studio Code', glyph: 'code .', tone: 'editores', hint: 'Editor adaptable con extensiones', words: 'vscode vs code editor extensiones git terminal ia javascript web microsoft' },
-  { href: `${E}cursor/`, name: 'Cursor', glyph: 'Tab', tone: 'editores', hint: 'Editor con IA integrada', words: 'editor ia inteligencia artificial asistente git extensiones' },
+  { href: `${E}cursor/`, name: 'Cursor', glyph: 'Tab', tone: 'editores', hint: 'Editor con IA integrada', words: 'grok build editor ia inteligencia artificial asistente git extensiones' },
   { href: `${E}notepad-plus-plus/`, name: 'Notepad++', glyph: '.txt', tone: 'editores', hint: 'Texto y código en Windows', words: 'notepad editor windows ligero texto sencillo' },
   { href: `${E}vim/`, name: 'Vim', glyph: ':wq', tone: 'editores', hint: 'Edición modal con teclado', words: 'vi editor terminal modal teclado comandos linux' },
   { href: `${E}neovim/`, name: 'Neovim', glyph: 'init.lua', tone: 'editores', hint: 'Inspirado en Vim, muy configurable', words: 'nvim vim lua editor terminal modal teclado configurable complementos' },

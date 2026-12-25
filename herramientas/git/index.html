@@ -69,9 +69,10 @@
       </nav>
           <h1 class="dossier-title">Git: qué es y cómo funciona</h1>
           <p class="dossier-lead">
-            Git es un sistema de control de versiones distribuido. Permite
-            guardar el historial de cambios de un proyecto y colaborar sobre el
-            mismo código con repositorios locales y remotos.
+            Git es un sistema de control de versiones libre y distribuido.
+            Guarda el historial de un proyecto, permite volver a un estado
+            anterior y ayuda a que varias personas trabajen sobre el mismo
+            código.
           </p>
           <div class="trench-cmd-wrap">
             <span class="trench-cmd-label">Revisión de estado</span>
@@ -92,6 +93,173 @@
         </header>
 
         <div class="dossier-body">
+          <section class="dossier-section" aria-labelledby="que-es">
+            <h2 id="que-es">
+              Qué es Git
+            </h2>
+            <p>
+              Cada commit es una instantánea del proyecto con autor, fecha y
+              mensaje. Como cada copia del repositorio contiene el historial
+              completo, puedes consultar cambios y crear commits sin conexión.
+            </p>
+            <p>
+              Git no es lo mismo que GitHub. Git es el programa que gestiona las
+              versiones en tu equipo. GitHub y GitLab son servicios que alojan
+              repositorios y añaden revisiones, incidencias y automatizaciones.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="aspecto">
+            <h2 id="aspecto">
+              Así se ve Git
+            </h2>
+            <figure class="tool-shot">
+              <a href="/img/capturas/git.webp" aria-label="Ampliar la captura de Git">
+                <img
+                  src="/img/capturas/git.webp"
+                  alt="Panel de control de código fuente de VS Code con archivos preparados y las diferencias de un archivo"
+                  width="1491"
+                  height="742"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <figcaption>
+                Git se usa desde el terminal o desde una interfaz. Aquí, los cambios preparados para un commit en VS Code.
+                <small>
+                  Imagen: <a class="editorial-link" href="https://code.visualstudio.com/docs/sourcecontrol/overview" target="_blank" rel="noopener">Microsoft, documentación de VS Code</a>.
+                </small>
+              </figcaption>
+            </figure>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="para-que-sirve">
+            <h2 id="para-que-sirve">
+              Qué puedes hacer
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <strong>Historial:</strong> consulta quién cambió qué, cuándo y
+                por qué.
+              </li>
+              <li>
+                <strong>Ramas:</strong> prueba una idea sin afectar a la versión
+                principal.
+              </li>
+              <li>
+                <strong>Fusión:</strong> combina el trabajo de varias ramas y
+                señala los conflictos.
+              </li>
+              <li>
+                <strong>Trabajo distribuido:</strong> cada persona tiene una
+                copia completa del historial.
+              </li>
+              <li>
+                <strong>Recuperación:</strong> deshaz cambios o rescata una
+                versión anterior.
+              </li>
+              <li>
+                <strong>Sincronización:</strong> envía y recibe commits con un
+                repositorio remoto.
+              </li>
+            </ul>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="datos">
+            <h2 id="datos">
+              Datos básicos
+            </h2>
+            <dl class="tech-dl">
+              <div class="tech-dl-item">
+                <dt>Sistemas</dt>
+                <dd>
+                  Windows, macOS y Linux
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Precio</dt>
+                <dd>
+                  Gratis
+                </dd>
+              </div>
+              <div class="tech-dl-item">
+                <dt>Licencia</dt>
+                <dd>
+                  Código abierto (GPL 2.0)
+                </dd>
+              </div>
+            </dl>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="empezar">
+            <h2 id="empezar">
+              Cómo empezar
+            </h2>
+            <ol class="tech-steps">
+              <li>
+                Instálalo desde <a class="editorial-link"
+                href="https://git-scm.com/" target="_blank" rel="noopener">git-scm.com</a> y compruébalo con
+                <code>git --version</code>.
+              </li>
+              <li>
+                Indica tu nombre y tu correo con <code>git config --global
+                user.name "Tu nombre"</code> y <code>git config --global
+                user.email "tu@correo.com"</code>.
+              </li>
+              <li>
+                Entra en la carpeta del proyecto y ejecuta <code>git
+                init</code>.
+              </li>
+              <li>
+                Prepara los archivos con <code>git add .</code> y guarda el
+                primer commit con <code>git commit -m "Primer commit"</code>.
+              </li>
+              <li>
+                Conecta un repositorio remoto y sube tu trabajo con <code>git
+                push</code>.
+              </li>
+            </ol>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="valoracion">
+            <h2 id="valoracion">
+              Ventajas y límites
+            </h2>
+            <div class="pros-cons">
+              <div class="tech-dl-item">
+                <h3>A favor</h3>
+                <ul class="tech-list">
+                  <li>
+                    Es el estándar en el desarrollo de software.
+                  </li>
+                  <li>
+                    Es rápido y funciona sin conexión.
+                  </li>
+                  <li>
+                    Está integrado en la mayoría de editores e IDEs.
+                  </li>
+                </ul>
+              </div>
+              <div class="tech-dl-item">
+                <h3>Ten en cuenta</h3>
+                <ul class="tech-list">
+                  <li>
+                    Algunos conceptos, como las ramas o los conflictos, requieren
+                    práctica.
+                  </li>
+                  <li>
+                    No es adecuado para archivos binarios muy grandes sin
+                    herramientas adicionales.
+                  </li>
+                  <li>
+                    Una contraseña incluida en un commit permanece en el historial:
+                    usa <code>.gitignore</code> y revisa antes de subir.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
           <section class="dossier-section" aria-labelledby="conceptos">
             <h2 id="conceptos">
               Conceptos básicos de Git
@@ -130,6 +298,28 @@
               un commit descriptivo y sincroniza los cambios con el repositorio
               remoto. Antes de trabajar en equipo, acuerda cómo resolver
               conflictos y proteger credenciales.
+            </p>
+          </section>
+
+          <section class="dossier-section" aria-labelledby="fuentes">
+            <h2 id="fuentes">
+              Fuentes
+            </h2>
+            <ul class="tech-list">
+              <li>
+                <a class="editorial-link"
+                href="https://git-scm.com/about" target="_blank" rel="noopener">Acerca de Git</a>
+              </li>
+              <li>
+                <a class="editorial-link"
+                href="https://git-scm.com/book/es/v2" target="_blank" rel="noopener">Libro Pro Git en
+                español</a>
+              </li>
+            </ul>
+            <p class="reviewed">
+              Datos revisados el <time datetime="2026-12-25">25 de diciembre de
+              2026</time>. Los precios y requisitos pueden cambiar: confírmalos
+              en la web oficial.
             </p>
           </section>
         </div>
